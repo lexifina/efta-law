@@ -28,7 +28,7 @@ Das Königreich Schweden, in Anbetracht der Tatsache, dass das Abkommen über de
 
 in Anbetracht der Tatsache, dass das Abkommen betreffend einen Ständigen Ausschuss der EFTA-Staaten, nachstehend "das Abkommen betreffend den Ständigen Ausschuss" genannt, am 2. Mai 1992 in Porto unterzeichnet wurde;
 
-in Anbetracht des zu Tage getretenen Umstandes, dass einer der Unter-zeichner des EWR-Abkommens, nämlich die Schweizerische Eidgenossenschaft, nicht in der Lage ist, das EWR-Abkommen und das Abkommen betreffend den Ständigen Ausschuss zu ratifizieren, und dass diese Abkommen daher auf die Schweiz nicht anzuwenden sind;
+in Anbetracht des zu Tage getretenen Umstandes, dass einer der Unterzeichner des EWR-Abkommens, nämlich die Schweizerische Eidgenossenschaft, nicht in der Lage ist, das EWR-Abkommen und das Abkommen betreffend den Ständigen Ausschuss zu ratifizieren, und dass diese Abkommen daher auf die Schweiz nicht anzuwenden sind;
 
 0.112.01 (Original) in Anbetracht der Tatsache, dass ein Anpassungsprotokoll zum EWR-Abkommen am gleichen Tag wie dieses Protokoll unterzeichnet wird; in Anbetracht der Tatsache, dass ein neuer Zeitpunkt für das Inkrafttreten des Abkommens betreffend den Ständigen Ausschuss festgelegt werden muss;
 
