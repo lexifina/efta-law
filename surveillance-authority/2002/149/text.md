@@ -48,7 +48,7 @@ The Authority stressed that, in the absence of any concrete proposals, commitmen
 
 By letter from the Ministry of Finance dated 15 May 2002, received and registered by the Authority on 24 May 2002 (Doc. No 02-3995-A), the Norwegian Government submitted additional information. The Norwegian Government informed the Authority, inter alia, of the mandate of a working group which was established in order to assess the consequences of the new Environmental Guidelines for the Norwegian electricity tax system. This working group was asked to deliver a preliminary report by 1 July 2002. Against this background, the Norwegian Government asked the Authority to allow for additional time in order to comply with the requirements laid down in the new Environmental Guidelines.
 
-By email dated 5 July 2002, the Norwegian authorities sent the Authority a copy (in Norwegian) of a preliminary report of the working group.
+By e-mail dated 5 July 2002, the Norwegian authorities sent the Authority a copy (in Norwegian) of a preliminary report of the working group.
 
 The Authority notes that it has not been formally informed by the Norwegian Government about that report, nor has the Norwegian Government expressed its views on the conclusions presented in the report or explained its further approach regarding the findings of the report. It should also be noted that this report reached the Authority after the deadline for submitting information and proposals had expired. In light of these circumstances, the Authority has not taken the content of this preliminary report into consideration when assessing the various tax measures.
 
