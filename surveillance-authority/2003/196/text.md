@@ -148,9 +148,9 @@ I.1. Surname and forename of complainant, or corporate name
 
 I.2. Address or Registered Office:
 
-I.3. Telephone, fax, email address:
+I.3. Telephone, fax, e-mail address:
 
-I.4. Name, address, telephone, fax, email address of a contact person:
+I.4. Name, address, telephone, fax, e-mail address of a contact person:
 
 I.5. If the complainant is an enterprise, a brief description of the complainant and its field(s) and place(s) of activity:
 
@@ -158,7 +158,7 @@ I.6. Please summarise briefly how the award of the alleged aid affects the compl
 
 I.B. Information regarding the representative of the complainant
 
-I.7. If the complaint is submitted on behalf of someone else (a person or a firm), please also provide the name, address, fax, email address of the representative and attach written proof that the representative is authorized to act.
+I.7. If the complaint is submitted on behalf of someone else (a person or a firm), please also provide the name, address, fax, e-mail address of the representative and attach written proof that the representative is authorized to act.
 
 II. Information regarding the EFTA State
 
