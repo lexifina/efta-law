@@ -14,7 +14,7 @@ THE EFTA SURVEILLANCE AUTHORITY,
 
 Having regard to the Agreement on the European Economic Area, as adjusted by the Protocol Adjusting the Agreement on the European Economic Area, in particular Article 17 and Protocol 1 (4) (d) thereof,
 
-Having regard to the Act referred to in Point 34c of Chapter I of Annex I to the Agreement on the European Economic Area concerning measures for protection against specified zoonoses and specified zoonotic agents in animals and products of animal origin in order to prevent outbreaks of foodborne infections and intoxications (Council Directive 92/117/EEC; hereinafter referred to as the Zoonoses Act) and in particular Article 8 (3) thereof,
+Having regard to the Act referred to in Point 34c of Chapter I of Annex I to the Agreement on the European Economic Area concerning measures for protection against specified zoonoses and specified zoonotic agents in animals and products of animal origin in order to prevent outbreaks of food-borne infections and intoxications (Council Directive 92/117/EEC; hereinafter referred to as the Zoonoses Act) and in particular Article 8 (3) thereof,
 
 Having regard to the Agreement between the EFTA States on the establishment of a Surveillance Authority and a Court of Justice, as adjusted by the Protocol Adjusting the Agreement between the EFTA States on the establishment of a Surveillance Authority and a Court of Justice, and in particular Article 5 (2) (d) and Protocol 1, Article 1 (e) thereof,
 
