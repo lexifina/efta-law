@@ -56,7 +56,7 @@ own or control and register aircraft and vessels other than fishing vessels in I
 
 —
 
-own or control and register aircraft or vessels other than fishing vessels in Iceland, and lease or sublease to foreign entities for transport outside Icelandic jurisdiction;
+own or control and register aircraft or vessels other than fishing vessels in Iceland, and lease or sub-lease to foreign entities for transport outside Icelandic jurisdiction;
 
 —
 
