@@ -6,7 +6,7 @@ No. 5266. CONVENTION ESTABLISH-
 
 ING THE EUROPEAN FREE TRADE ASSOCIATION. SIGNED AT STOCK-HOLM ON 4 JANUARY 1960'
 
-ACCESSION to the above-mentioned Convention and to the related Protocol relat-ing to the application of the Convention to the Principality of Liechtenstein, signed at Stockholm on 4 January 1960' Instrument deposited with the Govern-ment of Sweden on:
+ACCESSION to the abovementioned Convention and to the related Protocol relat-ing to the application of the Convention to the Principality of Liechtenstein, signed at Stockholm on 4 January 1960' Instrument deposited with the Govern-ment of Sweden on:
 
 22 January 1970
 
@@ -16,7 +16,7 @@ ICELAND
 
 The Council of the European Free Trade Association adopted, on 4 December 1969, the following Decision No. 17, with the record of understandings:
 
-The Council, Having regard to the application for mem-bership made by Iceland on 12th November 1968,
+The Council, Having regard to the application for membership made by Iceland on 12th November 1968,
 
 Conscious of the importance of removing barriers to trade over as wide an area as possible, Desiring to facilitate the development and diversification of the economy of Iceland, Having regard to paragraph 1 of article 41 and to paragraph 6 of article 32 of the Convention,
 
@@ -106,7 +106,7 @@ Date of Date d'en-entry into trie en vi-force of the gueur de ta Convention Conv
 
 2. In the case of Iceland sub-paragraph (b) of paragraph 2 of article 3 of the Convention shall apply as if the date referred to in that sub-paragraph were "1st January 1980".
 
-3.(a) Notwithstanding the provisions of paragraph 2 of article 3 of the Convention, as made applicable to Iceland by para-graphs 1 and 2 of this Decision, Iceland may at any time before 1st January 1975, increase the existing import duty on a product not then produced in Iceland in significant quantities, or introduce a new import duty on a product, the production of which started in Iceland after 1st January 1970, provided that the import duty so applied
+3.(a) Notwithstanding the provisions of paragraph 2 of article 3 of the Convention, as made applicable to Iceland by paragraphs 1 and 2 of this Decision, Iceland may at any time before 1st January 1975, increase the existing import duty on a product not then produced in Iceland in significant quantities, or introduce a new import duty on a product, the production of which started in Iceland after 1st January 1970, provided that the import duty so applied
 
 (i) is necessary to help to promote the development of a specific production;
 
@@ -138,9 +138,9 @@ ii) N'ait pas une incidence ad valorem plus 6lev6e que le niveau normal des droi
 
 (b) Iceland shall notify to the Council any duty to be applied in accordance with paragraph 3(a) of this Decision not less than thirty days before its introduction. If any Member State so requests, the Council shall examine whether the conditions in that paragraph are fulfilled.
 
-(c) Iceland shall, before 1st January 1980, eliminate new and increased import duties applied in accordance with paragraph 3(a) of this Decision. Such duties shall be re-duced at an even and progressive rate. Iceland shall notify to the Council the programme of reduction to be applied. The Council shall, at the request of any Member State, examine the programme notified, and may decide to modify it.
+(c) Iceland shall, before 1st January 1980, eliminate new and increased import duties applied in accordance with paragraph 3(a) of this Decision. Such duties shall be reduced at an even and progressive rate. Iceland shall notify to the Council the programme of reduction to be applied. The Council shall, at the request of any Member State, examine the programme notified, and may decide to modify it.
 
-(d) At the request of any Member State, the Council may examine at annual inter-vals the increase in exports from Iceland of any product to which a new or increased duty in accordance with paragraph 3(a) of this Decision has been applied, and may in the light of this examination decide that the duty so applied shall be eliminated by a faster programme than a programme established in accordance with paragraph 3(c) of this Decision.
+(d) At the request of any Member State, the Council may examine at annual intervals the increase in exports from Iceland of any product to which a new or increased duty in accordance with paragraph 3(a) of this Decision has been applied, and may in the light of this examination decide that the duty so applied shall be eliminated by a faster programme than a programme established in accordance with paragraph 3(c) of this Decision.
 
 (Art. 3, para. 3)
 
@@ -166,7 +166,7 @@ b) L'Islande notifie au Conseil trente jours au moins avant son introduction, to
 
 c) L'Islande 61imine, avant le 1er janvier 1980, les nouveaux droits de douane ii l'importation et les droits de douane aug-ment6s appliqu6s conform6ment au paragraphe 3 a de la prisente Decision. Lesdits droits de douane sont r6duits h un rythme rdgulier et progressif. L'Islande notifie au Conseil le programme de r6duction qu'elle entend appliquer. A la requate de tout Etat membre, le Conseil examine le programme qui lui est notifi6 et peut d6cider de le modifier.
 
-d) A la demande de tout Etat membre, le Conseil peut examiner d'ann6e en an-n6e l'accroissement des exportations en pro-venance d'Islande de toute marchandise A laquelle a R6 appliqu6 un droit de douane nouveau ou augment6 conform6ment au paragraphe 3 a de la pr6sente Decision et, h la lumi~re dudit examen, il peut d6cider que le droit de douane ainsi appliqu6 doit tre 61imin6 selon un programme plus rapide que celui qui avait 6t6 6tabli conform6-ment au paragraphe 3 c de la pr6sente DNcision.
+d) A la demande de tout Etat membre, le Conseil peut examiner d'ann6e en an-n6e l'accroissement des exportations en provenance d'Islande de toute marchandise A laquelle a R6 appliqu6 un droit de douane nouveau ou augment6 conform6ment au paragraphe 3 a de la pr6sente Decision et, h la lumi~re dudit examen, il peut d6cider que le droit de douane ainsi appliqu6 doit tre 61imin6 selon un programme plus rapide que celui qui avait 6t6 6tabli conform6-ment au paragraphe 3 c de la pr6sente DNcision.
 
 (art. 3, para. 3)
 
@@ -204,11 +204,11 @@ United Nations - Treaty Series
 
 (Art. 10, para. 6)
 
-(e) the words "Member States shall en-sure that the quota to be established on 1st July 1960 ...." appearing in the first sen-tence of paragraph 6 read "Iceland shall ensure that the quota to be established at the date of the entry into force of the Convention in relation to Iceland...";
+(e) the words "Member States shall ensure that the quota to be established on 1st July 1960 ...." appearing in the first sentence of paragraph 6 read "Iceland shall ensure that the quota to be established at the date of the entry into force of the Convention in relation to Iceland...";
 
 (Art. 10, para. 7)
 
-(f) the words "On 1st July 1961, and on 1st July in each succeeding year, Member States shall..." appearing at the be-ginning of paragraph 7 read "On 1st January 1971, and on 1st January in each succeeding year, Iceland shall..."; and
+(f) the words "On 1st July 1961, and on 1st July in each succeeding year, Member States shall..." appearing at the beginning of paragraph 7 read "On 1st January 1971, and on 1st January in each succeeding year, Iceland shall..."; and
 
 (Art. 10, para. 11(b))
 
@@ -244,11 +244,11 @@ d) L'annie indiqu6e h la fin du paragraphe 5 itait v, 1969 c;
 
 (art. 10, para. 6)
 
-e) Les termes ,, les Etats membres veil-lent A ce que le contingent qui doit 6tre itabli le Ier juillet 1960... *, qui figurent h la premiere phrase du paragraphe 6, 6taient ,, L'Islande veille i ce que le contingent qui doit 6tre 6tabli le jour de l'entr6e en vigueur de la Convention en ce qui concerne l'Islande... >;
+e) Les termes ,, les Etats membres veillent A ce que le contingent qui doit 6tre itabli le Ier juillet 1960... *, qui figurent h la premiere phrase du paragraphe 6, 6taient ,, L'Islande veille i ce que le contingent qui doit 6tre 6tabli le jour de l'entr6e en vigueur de la Convention en ce qui concerne l'Islande... >;
 
 (art. 10, para. 7)
 
-f) Les termes (, Le Iet juillet 1961 et par la suite chaque annie h la m~me date, les Etats membres augmentent... ,>, qui figurent au d6but du paragraphe 7, 6taient ,, Le [1]er janvier 1971 et par la suite, cha-que ann6e h la m~me date, l'Islande aug-mente... ,,; et comme si
+f) Les termes (, Le Iet juillet 1961 et par la suite chaque annie h la m~me date, les Etats membres augmentent... ,>, qui figurent au d6but du paragraphe 7, 6taient ,, Le [1]er janvier 1971 et par la suite, chaque ann6e h la m~me date, l'Islande augmente... ,,; et comme si
 
 (art. 10, para. 11 b)
 
@@ -274,9 +274,9 @@ b) La date mentionn6e au paragraphe 4 6tait , le ler janvier 1970 o.
 
 RECORD OF UNDERSTANDINGS REACHED DURING THE NEGOTIATIONS LEADING TO THE ACCESSION OF ICELAND TO THE CON-VENTION ESTABLISHING THE EUROPEAN FREE TRADE ASSOCIATION AND TO THE AGREEMENT CREATING AN ASSOCIATION BETWEEN THE MEMBER STATES OF THE EUROPEAN FREE TRADE ASSOCIATION AND THE REPUBLIC OF FINLAND'
 
-1. When used in connection with the accession of Iceland the words "Convention" and "Agreement" shall be understood to include all amendments made and inter-pretations and understandings reached up to 1st January 1970.
+1. When used in connection with the accession of Iceland the words "Convention" and "Agreement" shall be understood to include all amendments made and interpretations and understandings reached up to 1st January 1970.
 
-2. In relation to article 5 of the Convention: In view of the wide range of Icelandic revenue duties and Iceland's wish to develop export industries and intention to grant drawback in respect of the non-protective element in revenue duties while claiming EFTA treatment, it is understood that, in the event of any Member State representing that the granting by Iceland of drawback in respect of the non-protective element of revenue duties gives rise to a deflection of trade, the Icelandic Govern-ment will be prepared to enter into consul-tations with a view to remedying the situa-tion. Failing agreement, the matter shall be reported to the Council with a view to finding a solution.
+2. In relation to article 5 of the Convention: In view of the wide range of Icelandic revenue duties and Iceland's wish to develop export industries and intention to grant drawback in respect of the non-protective element in revenue duties while claiming EFTA treatment, it is understood that, in the event of any Member State representing that the granting by Iceland of drawback in respect of the non-protective element of revenue duties gives rise to a deflection of trade, the Icelandic Govern-ment will be prepared to enter into consultations with a view to remedying the situation. Failing agreement, the matter shall be reported to the Council with a view to finding a solution.
 
 I United Nations, Treaty Series, vol. 420, p. 109.
 
@@ -302,7 +302,7 @@ TION ENTRE LES ETATS MEMBRES DE L'ASSOCIATION EUROPINNE DE LIBRE-PCHANGE ET LA R
 
 1. Lorsqu'ils sont utilisis t propos de I'adh~sion de l'Islande, les termes , Convention ,, et o Accord * s'entendent comme comprenant tous les amendements, inter-pritations et arrangements adoptrs au ler janvier 1970.
 
-2. S'agissant de 'article 5 de la Convention : 6tant donn6 la vaste gamme de droits fiscaux islandais, le drsir de l'Islande de drvelopper ses industries d'exportation et son intention d'accorder des ristournes de droits de douane au titre de l'616ment autre que de protection contenu dans les droits fiscaux tout en demandant A b6nrfi-cier du regime tarifaire de l'Association europrenne de libre-6change, il est entendu qu'au cas oi l'un quelconque des Etats membres ferait valoir que l'octroi par l'Islande de ristournes de droits de douane au titre de l'6lment autre que de protection contenu dans les droits fiscaux donne lieu un d6tournement de trafic, le Gouverne-ment islandais se declare dispos6 h enta-mer des consultations en vue de rem6dier i
+2. S'agissant de 'article 5 de la Convention : 6tant donn6 la vaste gamme de droits fiscaux islandais, le drsir de l'Islande de drvelopper ses industries d'exportation et son intention d'accorder des ristournes de droits de douane au titre de l'616ment autre que de protection contenu dans les droits fiscaux tout en demandant A b6nrfi-cier du regime tarifaire de l'Association europrenne de libre-6change, il est entendu qu'au cas oi l'un quelconque des Etats membres ferait valoir que l'octroi par l'Islande de ristournes de droits de douane au titre de l'6lment autre que de protection contenu dans les droits fiscaux donne lieu un d6tournement de trafic, le Gouverne-ment islandais se declare dispos6 h entamer des consultations en vue de rem6dier i
 
 I Nations Unies,Recueildes Traitis, vol. 420, p. 109.
 
@@ -330,7 +330,7 @@ ex BN 27.10 Residual fuel oils. Quantitative restrictions on these goods shall b
 
 ex BN 17.04 Sweetened liquorice preparations;
 
-ex BN 17.04 Sugar confectionery, not containing cocoa, excluding the follow-Nations- Unies - Recuell des Traitis 473 la situation. S'il n'est pas possible de par-venir un accord, la question peut itre soumise au Conseil en vue de trouver une solution.
+ex BN 17.04 Sugar confectionery, not containing cocoa, excluding the follow-Nations- Unies - Recuell des Traitis 473 la situation. S'il n'est pas possible de parvenir un accord, la question peut itre soumise au Conseil en vue de trouver une solution.
 
 3. S'agissant de I'article 8 de la Convention : il est indiqu6 que les exportations de produits halieutiques islandais sont assujettis k des droits destines k financer divers fonds et d6penses devant profiter exclusivement 4 l'industrie elle-m~me et que le Conseil examinera la question si l'un quelconque des Etats membres lui en fait la demande.
 
@@ -360,7 +360,7 @@ BN 25.23 Portland cement, ciment fondu, slag cement, supersulphate cement and si
 
 global quotas will not be established by Iceland until Ist January, 1972. There-after the quantitative import restrictions on those goods shall be relaxed more rapidly and be eliminated not later than 31st December 1974.
 
-5. In relation to article I I of the Convention: It is noted that the export licence system operated by Iceland in accordance with Act No. 30 of 27th May 1960, does not involve any restrictions on, or prohibi-tion of, Icelandic exports to Member States.
+5. In relation to article I I of the Convention: It is noted that the export licence system operated by Iceland in accordance with Act No. 30 of 27th May 1960, does not involve any restrictions on, or prohibition of, Icelandic exports to Member States.
 
 6. It is understood:
 
@@ -370,7 +370,7 @@ global quotas will not be established by Iceland until Ist January, 1972. There-
 
 Vol. 956. A-5266 Nations Unies - Recueli des Traites 1974 sucr6es base de r6glisse, pate d'aman-des, en poudre et sucre ou massepain en pains de 10 kg ou plus;
 
-ex NB 18.06. Chocolat et autres pr6-parations alimentaires contenant du ca-cao, l'exception de la pate d'amandes en poudre et sucre ou massepain en pains de 10 kg ou plus;
+ex NB 18.06. Chocolat et autres pr6-parations alimentaires contenant du cacao, l'exception de la pate d'amandes en poudre et sucre ou massepain en pains de 10 kg ou plus;
 
 NB 22.03. Biires;
 
@@ -378,8 +378,8 @@ NB 25.23. Ciments hydrauliques (y compris les ciments non pulv6ris6s dits ,, cli
 
 les contingents globaux ne seront pas 6ta-blis par l'Islande avant le lerjanvier 1972. Par la suite, les restrictions quantitatives h l'importation de ces marchandises seront assouplies plus rapidement et 6limi-n6es au plus tard le 31 d6cembre 1974.
 
-5. En ce qui concerne l'article 11 de ia Convention : il est pris acte du fait que le syst~me de licences d'exportations oc-troy6es par l'Islande conform6ment i la loi no 30 du 27 mai 1960 n'implique aucune restriction aux exportations islandaises vers les Etats membres, ni aucune interdic-tion desdites exportations.
+5. En ce qui concerne l'article 11 de ia Convention : il est pris acte du fait que le syst~me de licences d'exportations oc-troy6es par l'Islande conform6ment i la loi no 30 du 27 mai 1960 n'implique aucune restriction aux exportations islandaises vers les Etats membres, ni aucune interdiction desdites exportations.
 
 6. I1 est entendu :
 
-a) Que le proc~s-verbal d'interpr6tation adopt6 lors des n6gociations ayant abouti k la Convention instituant l'Association euro-p6enne de libre-6change, et le proc~s-verbal d'interprdtation relatif aux exportations de filets de poissons con-gel6s au Royaume-Uni apr~s le Ier janvier 1970 ainsi que son annexe, dont des exem-plaires sont joints au pr6sent document, sont applicables aux relations entre les Etats membres actuels et i'Islande, et b) Que le procis-verbal d'interpr6tation adopt6 lors des n6gociations ayant abouti A l'Accord portant cr6ation d'une association entre les Etats membres de l'Association europ~enne de libre-6change et la R~pu-blique de Finlande, dont un exemplaire est joint au pr6sent document, est applicable aux relations entre les par-ties h l'Accord et l'Islande.
+a) Que le proc~s-verbal d'interpr6tation adopt6 lors des n6gociations ayant abouti k la Convention instituant l'Association euro-p6enne de libre-6change, et le proc~s-verbal d'interprdtation relatif aux exportations de filets de poissons con-gel6s au Royaume-Uni apr~s le Ier janvier 1970 ainsi que son annexe, dont des exemplaires sont joints au pr6sent document, sont applicables aux relations entre les Etats membres actuels et i'Islande, et b) Que le procis-verbal d'interpr6tation adopt6 lors des n6gociations ayant abouti A l'Accord portant cr6ation d'une association entre les Etats membres de l'Association europ~enne de libre-6change et la R~publique de Finlande, dont un exemplaire est joint au pr6sent document, est applicable aux relations entre les parties h l'Accord et l'Islande.
