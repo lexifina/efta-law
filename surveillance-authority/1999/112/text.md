@@ -110,7 +110,7 @@ ANNEX I
 
 4. A 'module' or a 'sub-system' means a set of primary components intended for a vehicle or engine which is produced, assembled or fitted by a first-tier component supplier and supplied through a computerised ordering system or on a just-in-time basis.
 
-5. Logistical supply and storage systems and subcontracted complete operations which form part of the production chain, such as the painting of sub-assemblies, should likewise be classified among these modules and sub-systems.
+5. Logistical supply and storage systems and subcontracted complete operations which form part of the production chain, such as the painting of subassemblies, should likewise be classified among these modules and sub-systems.
 
 (d) First-tier component suppliers
 
@@ -454,7 +454,7 @@ The cost-benefit analysis takes into account the following factors:
 
 - Investment cost differences
 
-Differences in additional investment cost(9) arising for the automotive group between the two locations must be identified in detail. The analysis considers at least five categories of cost: land, building and infrastructure, machinery and equipment, tools and dies and vendor tooling. Other categories may be identified when they correspond to assets that will be depreciated over their lifetime. These cost differences must be explained by the automotive company to the Authority and all available supporting documentation (including technical lay-outs of the plant before and after investment) must be submitted.
+Differences in additional investment cost(9) arising for the automotive group between the two locations must be identified in detail. The analysis considers at least five categories of cost: land, building and infrastructure, machinery and equipment, tools and dies and vendor tooling. Other categories may be identified when they correspond to assets that will be depreciated over their lifetime. These cost differences must be explained by the automotive company to the Authority and all available supporting documentation (including technical layouts of the plant before and after investment) must be submitted.
 
 Usually, the differences in investment between the two plants of comparison requires an onsite visit by the Authority's experts. The examination of these elements is also a crucial element to detect the capacity bottlenecks of the aided plant in cases where production capacity increases are at stake.
 
