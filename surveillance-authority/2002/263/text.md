@@ -608,11 +608,11 @@ Information on notifying public authority:
 
 1.1.2. Name and address of notifying authority;
 
-1.1.3. Name, telephone, fax and email address of, and position held by, the person(s) to be contacted in case of further inquiry.
+1.1.3. Name, telephone, fax and e-mail address of, and position held by, the person(s) to be contacted in case of further inquiry.
 
 Information of contact in permanent representation:
 
-1.2.1. Name, telephone, fax and email address of, and position held by, the person to be contacted in case of further inquiry.
+1.2.1. Name, telephone, fax and e-mail address of, and position held by, the person to be contacted in case of further inquiry.
 
 SECTION 2 — AID RECIPIENT
 
