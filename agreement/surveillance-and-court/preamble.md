@@ -272,7 +272,9 @@ of this Agreement or the provisions of the EEA
 
 Agreement, fail to act, an EFTA State may bring an
 
-Article 39 action before the EFTA Court to have the infringement established.
+Article 39
+
+action before the EFTA Court to have the infringement established.
 
 Save as otherwise provided for in Protocol 7 to this The action shall be admissible only if the EFTA Agreement, the EFTA Court shall have jurisdiction in Surveillance Authority has first been called upon to act. actions against the EFTA Surveillance Authority relating If, within two months of being so called upon, the EFTA to compensation for damage provided for in Article 46, second paragraph.
 
