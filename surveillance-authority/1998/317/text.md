@@ -222,11 +222,11 @@ EFTA STATE
 
 1.1.2. name and address of notifying authority;
 
-1.1.3. name, telephone, fax and email address of, and position held by, the person(s) to be contacted in case of further inquiry.
+1.1.3. name, telephone, fax and e-mail address of, and position held by, the person(s) to be contacted in case of further inquiry.
 
 1.2. Information of contact in Permanent Representation
 
-1.2.1. Name, telephone, fax and email address of, and position held by, the person to be contacted in case of further inquiry.
+1.2.1. Name, telephone, fax and e-mail address of, and position held by, the person to be contacted in case of further inquiry.
 
 SECTION 2
 
