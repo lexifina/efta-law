@@ -34,8 +34,8 @@ im Bestreben, die Vorbereitung der vom EWR-Rat und vom Gemeinsamen EWR-Ausschuss
 
 in der Überlegung, dass für den Zweck des EWR unter den EFTA-Staaten verschiedene Aufgaben in den Bereichen der Entscheidungsfin-dung, des Verwaltens und des Führens zu erfüllen und Beratungen durchzuführen sind;
 
-eingedenk des Übereinkommens zur Errichtung der Europäischen Frei-handelsassoziation;
+eingedenk des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation;
 
-in der Überlegung, dass nichts in diesem Abkommen die Befugnisse der Überwachungsbehörde gemäss dem Abkommen der EFTA-Staaten zur Einsetzung einer Überwachungsbehörde und eines Gerichtshofs berüh-ren soll;
+in der Überlegung, dass nichts in diesem Abkommen die Befugnisse der Überwachungsbehörde gemäss dem Abkommen der EFTA-Staaten zur Einsetzung einer Überwachungsbehörde und eines Gerichtshofs berühren soll;
 
 haben beschlossen, folgendes Abkommen zu schliessen:
