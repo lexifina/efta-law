@@ -562,13 +562,13 @@ The term “motor vehicle engines” means compression and spark ignition engine
 
 Modules and sub-systems
 
-A “module” or a “sub-syste” means a set of primary components intended for a vehicle or engine which is produced, assembled or fitted by a first-tier component supplier and supplied through a computerized ordering system or on a just-in-time basis. Logistical supply and storage systems and subcontracted complete operations which form part of the production chain, such as the painting of sub-assemblies, should likewise be classified among these modules and sub-systems.
+A “module” or a “sub-syste” means a set of primary components intended for a vehicle or engine which is produced, assembled or fitted by a first-tier component supplier and supplied through a computerized ordering system or on a just-in-time basis. Logistical supply and storage systems and subcontracted complete operations which form part of the production chain, such as the painting of subassemblies, should likewise be classified among these modules and sub-systems.
 
 (d)
 
 First-tier component suppliers
 
-A “first-tier component supplier” means a supplier, whether independent or not, supplying a manufacturer, sharing responsibility for design and development (12), and manufacturing, assembling or supplying a vehicle manufacturer during the manufacturing or assembly stage with sub-assemblies or modules. As industrial partners, such suppliers are often linked to a manufacturer by a contract of approximately the same duration as the life of the model (for example, until the model is restyled). A first-tier component supplier may also supply services, especially logistical services, such as the management of a supply centre.
+A “first-tier component supplier” means a supplier, whether independent or not, supplying a manufacturer, sharing responsibility for design and development (12), and manufacturing, assembling or supplying a vehicle manufacturer during the manufacturing or assembly stage with subassemblies or modules. As industrial partners, such suppliers are often linked to a manufacturer by a contract of approximately the same duration as the life of the model (for example, until the model is restyled). A first-tier component supplier may also supply services, especially logistical services, such as the management of a supply centre.
 
 (e)
 
