@@ -6456,7 +6456,7 @@ More than 20 001 NT: …
 
 For (b) (c) (d) (e):
 
-3.4. What is the aid intensity in terms of percentage of the social/fiscal contributions or of the tax or fees that the seafarer or the shipowner should have normally been subject to? … %
+3.4. What is the aid intensity in terms of percentage of the social/fiscal contributions or of the tax or fees that the seafarer or the ship-owner should have normally been subject to? … %
 
 3.5. Or to what level in absolute terms these contributions, fees or taxes have been limited?
 
