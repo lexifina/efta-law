@@ -46,6 +46,6 @@ Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen, di
 
 14. überzeugt, dass dieses Abkommen einen geeigneten Rahmen bildet für den Austausch von Informationen und Meinungen über wirtschaftliche Entwicklung und Handel sowie damit verwandte Fragen, 15. ferner überzeugt, dass dieses Abkommen die Voraussetzungen schaffen wird, um die bilateralen und multilateralen Beziehungen im Wirt-schaftsbereich, insbesondere bezüglich Handel und Investitionen, zu fördern,
 
-16. in Anerkennung der Tatsache, dass dieses Abkommen und seine Umsetzung im Lichte weiterer Entwicklungen der internationalen wirtschaftlichen Beziehungen und des Nahost-Friedensprozesses überprüft werden sollte,
+16. in Anerkennung der Tatsache, dass dieses Abkommen und seine Umsetzung im Lichte weiterer Entwicklungen der internationalen wirtschaftlichen Beziehungen und des Nahost-Friedensprozesses ü-berprüft werden sollte,
 
 17. haben zur Erreichung dieser Ziele folgendes Interim-Abkommen (im Folgenden Abkommen genannt) abgeschlossen:
