@@ -6868,7 +6868,7 @@ Viernes 29 de junio de 2001 DIARIO OFICIAL (Tercera Sección) 133
 
 2934.90.46 Acido 7-amino-desacetoxi-cefalosporánico o ácido 6-amino- 15 A penicilánico.
 
-2934.90.48 2-Amino-1,9-dihidro-9-((2-hidroxietoxi)metil)- 6H-purin-6-ona. Ex. A 2934.90.49 3-Amino-5-metil-isoxazol. Ex. A 2934.90.50 Acido dihidrotio-p-toluidín disulfónico. 10 A 2934.90.51 4-Hidroxi-2-metil-2H-1,2-benzotiazin-1,1- dióxido-3-carboxílico- Ex. A éster-metílico.
+2934.90.48 2-Amino-1,9-dihidro-9-((2-hidroxietoxi)metil)- 6H-purin-6-ona. Ex. A 2934.90.49 3-Amino-5-metilisoxazol. Ex. A 2934.90.50 Acido dihidrotio-p-toluidín disulfónico. 10 A 2934.90.51 4-Hidroxi-2-metil-2H-1,2-benzotiazin-1,1- dióxido-3-carboxílico- Ex. A éster-metílico.
 
 2934.90.52 Dinitroso-pentametilentetramina. 15 A 2934.90.53 Acidos nucléicos y sus sales. 10 A 2934.90.54 3'-Azido-3' deoxitimidina (Zidovudina). Ex. A 2934.90.55 4'-Cloro-3,5-dimetoxi-4-(2-morfolinoetoxi) benzofenona. 10 A 2934.90.99 Los demás. Ex. A 29.35 Sulfonamidas.
 
@@ -8546,9 +8546,9 @@ Viernes 29 de junio de 2001 DIARIO OFICIAL (Tercera Sección) 133
 
 3910.00.99 Los demás. 15 A 39.11 Resinas de petróleo, resinas de cumaronaindeno, politerpenos, polisulfuros, polisulfonas y demás productos previstos en la Nota 3 de este Capítulo, no expresados ni comprendidos en otra parte, en formas primarias.
 
-3911.10 - Resinas de petróleo, resinas de cumarona, resinas de indeno, resinas de cumaronaindeno y politerpenos.
+3911.10 - Resinas de petróleo, resinas de cumarona, resinas de indeno, resinas de cumarona-indeno y politerpenos.
 
-3911.10.01 Resinas de petróleo, resinas de cumarona, resinas de indeno, 10 A resinas de cumaronaindeno y politerpenos.
+3911.10.01 Resinas de petróleo, resinas de cumarona, resinas de indeno, 10 A resinas de cumarona-indeno y politerpenos.
 
 3911.90 - Los demás.
 
@@ -9634,9 +9634,9 @@ Fracción Descripción Tasa Base Categoría 41.06 Cueros y pieles, de caprino de
 
 4417.00.01 Esbozos para hormas. 15 B+ 4417.00.99 Los demás. 20 B+ 44.18 Obras y piezas de carpintería para construcciones, incluidos los tableros celulares, los tableros para parqués y tablillas para cubierta de tejados o fachadas ("shingles" y "shakes"), de madera.
 
-4418.10 - Ventanas, contraventanas, y sus marcos y contramarcos.
+4418.10 - Ventanas, contra-ventanas, y sus marcos y contramarcos.
 
-4418.10.01 Ventanas, contraventanas, y sus marcos y contramarcos. 20 C 4418.20 - Puertas y sus marcos, contramarcos y umbrales.
+4418.10.01 Ventanas, contra-ventanas, y sus marcos y contramarcos. 20 C 4418.20 - Puertas y sus marcos, contramarcos y umbrales.
 
 4418.20.01 Puertas y sus marcos, contramarcos y umbrales. 20 C 4418.30 - Tableros para parqués.
 
