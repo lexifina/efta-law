@@ -1664,7 +1664,7 @@ PART V RULES ON SECTORAL AID
 
 23.4.4. Aid for research and development
 
-(1) The EFTA Surveillance Authority has a positive attitude towards aid for precompetitive R& D. Nevertheless, the EFTA Surveillance Authority endeavours to ensure, in keeping with the rules on State aid for R& D (see Chapter 14), that a clear distinction is established between genuine research and development and the introduction of new technologies inherent to production investment (modernization).
+(1) The EFTA Surveillance Authority has a positive attitude towards aid for pre-competitive R& D. Nevertheless, the EFTA Surveillance Authority endeavours to ensure, in keeping with the rules on State aid for R& D (see Chapter 14), that a clear distinction is established between genuine research and development and the introduction of new technologies inherent to production investment (modernization).
 
 23.4.5. Aid for environmental and energy saving
 
