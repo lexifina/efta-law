@@ -54,7 +54,7 @@ The Icelandic authorities have notified two maps of assisted areas that is based
 
 3.1. Proposed map for period 1 January 2007-31 December 2007
 
-3.1.1. M e t h o d o l o g y a n d c o v e r a g e
+3.1.1. Methodology and coverage
 
 In Iceland, six NUTS IV regions have less than 12,5 inhabitants per square kilometre: Austurland, Norðurland eystra, Norðurland vestra, Suðurland, Vestfirðir and Vesturland. All those NUTS IV regions are proposed eligible for national regional aid.
 
@@ -68,7 +68,7 @@ The proposed map of assisted areas for 1 January 2007-31 December 2007 consists 
 
 An overview of the municipalities covered by the regional aid map for the period 1 January 2007-31 December 2007 is given in Annex 2 to this Decision.
 
-3.1.2. A i d c e i l i n g s
+3.1.2. Aid ceilings
 
 The Icelandic authorities propose that all areas included in the map should benefit from the maximum aid intensities as provided in the Authority’s guidelines on regional aid.
 
@@ -88,7 +88,7 @@ All eligible areas 15 % 10 % 20 %
 
 3.2. Proposed map for period 1 January 2008-31 December 2013
 
-3.2.1. M e t h o d o l o g y a n d c o v e r a g e
+3.2.1. Methodology and coverage
 
 By letter of 9 June 2006, the Icelandic authorities have formally requested that Eurostat adopt a new NUTS classification for Iceland as two NUTS III regions. Those two NUTS III regions are the Capital region (Höfuðborgarsvæði) on the one hand, and Iceland outside of the capital region (Landsbyggð) on the other hand. The NUTS III region ‘Iceland outside the Capital region’ corresponds to the North West, North East and South electoral districts.
 
@@ -100,7 +100,7 @@ The proposed map of assisted areas for 2008-2013 consists of the three rural ele
 
 An overview of the municipalities covered by the regional aid map for the period 1 January 2008-31 December 2013 is given in Annex 4 to this decision.
 
-3.2.2. A i d c e i l i n g s
+3.2.2. Aid ceilings
 
 The Icelandic authorities propose that all areas included in the map should benefit from the maximum aid intensities.
 
@@ -138,7 +138,7 @@ The Authority’s examination of the notification is based on the criteria set o
 
 2.1. Regional aid map 1 January 2007-31 December 2007
 
-2.1.1. M e t h o d o l o g y a n d c o v e r a g e
+2.1.1. Methodology and coverage
 
 In accordance with Chapter 25.B.3.3.2 of the State Aid Guidelines, the Icelandic authorities have proposed a method based on NUTS IV geographic regions with a population density of less than 12,5 inhabitants per square kilometre.
 
@@ -146,7 +146,7 @@ The Authority notes that the proposed assisted area has a total population of 96
 
 The Authority finds that this part of the proposal meets the relevant criteria of Chapter 25 of the State Aid Guidelines.
 
-2.1.2. A i d c e i l i n g s
+2.1.2. Aid ceilings
 
 The Icelandic authorities have proposed general maximal aid ceilings for all the areas covered by the regional aid map to be 15 % GGE for large enterprises with a supplement of 10 % for medium-sized enterprises and 20 % for small enterprises. Such approach is in line with the terms of Chapter 25.B.4.1.2 of the State Aid Guidelines ([14]) which provides: ‘The low population density regions (corresponding to NUTS III level or smaller) and NUTS III regions or parts thereof which share a land border with a country which is not a Member State of the European Economic Area or EFTA, are always eligible for an aid intensity of 15 % GGE’. (emphasis added)
 
@@ -156,7 +156,7 @@ The Authority therefore concludes that the maximum aid intensities for regional 
 
 2.2. Regional aid map 1 January 2008-31 December 2013
 
-2.2.1. M e t h o d o l o g y a n d c o v e r a g e
+2.2.1. Methodology and coverage
 
 In accordance with Chapter 25.B.3.3.2 of the State Aid Guidelines, the Icelandic authorities have proposed a method based on NUTS III geographic regions with a population density of less than 12,5 inhabitants per square kilometre.
 
@@ -164,7 +164,7 @@ The Authority notes that the proposed assisted area has a total population of 11
 
 The Authority finds that this part of the proposal meets the relevant criteria of Chapter 25 of the State Aid Guidelines.
 
-2.2.2. A i d c e i l i n g s
+2.2.2. Aid ceilings
 
 The Icelandic authorities have proposed general maximal aid ceilings for all the areas covered by the regional aid map to be 15 % GGE for large enterprises with a supplement of 10 % for medium-sized enterprises and 20 % for small enterprises.
 
