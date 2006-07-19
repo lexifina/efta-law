@@ -58,7 +58,7 @@ Oppland Gran, Lunner, Jevnaker, Vestre Toten, Østre Toten, Gjøvik, Lillehammer
 
 Hedmark Elverum, Sør-Odal, Nord-Odal, Stange, Løten, Norway has nine NUTS level III regions with less than 12,5 Ringsaker, Hamar inhabitants per square kilometre. These are the following counties: Finnmark, Troms, Nordland, Nord-Trøndelag, Sogn og Fjordane, Hedmark, Oppland, Telemark and Aust-Agder. The areas excluded have a total population of 445 006 inhabitants.
 
-A r e a s i n h i g h p o p u l a t i o n d e n s i t y c o u n t i e s i n c l u d e d i n t h e r e g i o n a l a i d m a p The four entire NUTS level III regions Finnmark, Troms,
+Areas in high population density counties included in the regional aid map The four entire NUTS level III regions Finnmark, Troms,
 
 Nordland and Sogn og Fjordane are proposed eligible for Table 2 below shows in counties with more than 12,5 inha-national regional aid. bitants per square kilometre the areas that the Norwegian authorities have included in the regional aid map on the basis of the flexibility rules.
 
@@ -92,7 +92,7 @@ Sigdal, Hol, Ål, Hemsedal, Gol, Nes, Flå
 
 Østfold Rømskog, Marker, Aremark
 
-The areas included have a total population of 374 739 inha-A r e a s i n l o w p o p u l a t i o n d e n s i t y c o u n t i e s bitants and an average population density of 5,8 inhabitants per e x c l u d e d f r o m t h e r e g i o n a l a i d m a p square kilometre.
+The areas included have a total population of 374 739 inha-A r e a s i n l o w p o p u l a t i o n d e n s i t y c o u n t i e s bitants and an average population density of 5,8 inhabitants per excluded from the regional aid map square kilometre.
 
 Table 1 below shows the areas that the Norwegian authorities have excluded from the NUTS level III regions satisfying the low population density test. Table 3 below indicates the population and population density in all the NUTS level III regions/NUTS III parts proposed eligible ([7]) The population data hereafter is that on 1 January 2005. for regional aid.
 
@@ -144,7 +144,7 @@ The Authority’s examination of the notification is based on the criteria set o
 
 Table 4 below shows the notified aid intensities.
 
-T h e c o u n t i e s o f F i n n m a r k , T r o m s , N o r d l a n d a n d S o g n o g F j o r d a n e ( l o w p o p u l a t i o n d e n s i t y c o u n t i e s n o t i f i e d i n t h e i r e n t i r e t y ) Table 4
+The counties of Finnmark, Troms, N o r d l a n d a n d S o g n o g F j o r d a n e (low population density counties notified in their entirety) Table 4
 
 The Norwegian authorities have notified the counties Finnmark,
 
@@ -182,7 +182,7 @@ Finnmark has a population density of 1,5 inhabitants per km[2] (total population
 
 The Authority therefore finds that this part of the proposal meets the criteria of Chapter 25.B.3.3.2.
 
-T h e o t h e r n o t i f i e d a r e a s
+The other notified areas
 
 Paragraph (22)(a) of Chapter 25.B.3.3.2 of the State Aid Guidelines continues:
 
