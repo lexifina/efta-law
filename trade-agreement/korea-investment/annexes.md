@@ -8,7 +8,7 @@ RESERVATIONS BY KOREA
 
 Sector: All Sectors
 
-Subsector:
+Sub-sector:
 
 Legal source Law No. 7281, Articles 4, 5, 6 and 7 of the Foreign Investment or authority Promotion Act, Dec. 31, 2004 of the measure: Presidential Decree No. 18736, Articles 6, 7 and 8 of its
 
@@ -36,7 +36,7 @@ KOREA
 
 Sector: All Sectors
 
-Subsector:
+Sub-sector:
 
 Legal source Not applicable or authority of the measure:
 
@@ -56,7 +56,7 @@ KOREA
 
 Sector: All Sectors
 
-Subsector:
+Sub-sector:
 
 Legal source Law No. 7297, Articles 4, 5 and 6 of the Foreigner’s Land or authority Acquisition Act, Dec. 31, 2004 of the measure:
 
@@ -78,7 +78,7 @@ the measure:
 
 KOREA
 
-Sector: All sectors Subsector: Capital Transactions of Non-Residents Legal source Law No. 6316, Foreign Exchange Transaction Act, Dec. 29, or authority 2000 of the measure:
+Sector: All sectors Sub-sector: Capital Transactions of Non-Residents Legal source Law No. 6316, Foreign Exchange Transaction Act, Dec. 29, or authority 2000 of the measure:
 
 A non-resident is subject to authorization from the Minister of Succinct description of Finance and Economy or the Governor of the Bank of Korea in the measure: the following cases:
 
@@ -98,7 +98,7 @@ KOREA
 
 Sector: All Sectors
 
-Subsector:
+Sub-sector:
 
 Legal source Not applicable or authority of the measure:
 
@@ -108,7 +108,7 @@ Purpose or Protection of public interest, cultural diversity and identity, and n
 
 KOREA
 
-Sector: Agriculture, Forestry, Livestock and related Manufacturing Subsector:
+Sector: Agriculture, Forestry, Livestock and related Manufacturing Sub-sector:
 
 Legal source Law No. 7281, Article 4 of the Foreign Investment Promotion or authority Act, Dec. 31, 2004 of the measure: Presidential Decree No. 18736, Article 5 of its Enforcement
 
@@ -134,7 +134,7 @@ KOREA
 
 Sector: Air Transport Service
 
-Subsector: CPC 731, 732 Air Transport Services
+Sub-sector: CPC 731, 732 Air Transport Services
 
 Includes glider towing, parachute jumping, aerial construction, heli-logging, aerial sightseeing, etc.
 
@@ -160,7 +160,7 @@ Purpose or Measures affecting trade in services included in the above motivation
 
 Sector: Air Transport Service
 
-Subsector: Aircraft Use Business
+Sub-sector: Aircraft Use Business
 
 CPC 734* Rental Services of aircraft with operator [* Includes aerial fire-fighting, forestry fire management, aerial advertising, flight training, aerial map production, aerial investigation, aerial spraying, aerial photographing and other aerial agricultural activities, aerial inspections and observations, etc.]
 
@@ -182,7 +182,7 @@ Purpose or Measures affecting trade in services included in the above motivation
 
 Sector: Defense Industry
 
-Subsector:
+Sub-sector:
 
 Legal source Law No. 7281, Article 6 of the Foreign Investment Promotion or authority Act, Dec. 31, 2004 of the measure:
 
@@ -200,7 +200,7 @@ KOREA
 
 Sector: Electric Energy
 
-Electric Power Generation other than Nuclear Power Generation Subsector:
+Electric Power Generation other than Nuclear Power Generation Sub-sector:
 
 Electric Power Transmission and Distribution
 
@@ -226,7 +226,7 @@ KOREA
 
 Sector: Financial Services
 
-Korea Development Bank and Export-Import Bank of Korea Subsector:
+Korea Development Bank and Export-Import Bank of Korea Sub-sector:
 
 Legal source Law No. 6679, Article 4 of the Korea Development Bank Act, Mar. 30, 2002 or authority of the measure: Law No. 7527, Article 4 of the Korea EXIM Bank Act, May 31, 2005
 
@@ -240,7 +240,7 @@ KOREA
 
 Sector: Financial Services
 
-Investments in financial products and capital transactions Subsector:
+Investments in financial products and capital transactions Sub-sector:
 
 through new financial services etc.
 
@@ -252,7 +252,7 @@ Purpose or Financial system stability motivation of the measure:
 
 KOREA
 
-Sector: Firearms, Swords, Explosives Subsector:
+Sector: Firearms, Swords, Explosives Sub-sector:
 
 Legal source Law No. 7428, Articles 4, 6, 9, 11, 12, 17, 18, 21, 24, 25, 26, or authority 28, 41, 42, and 47 of the Control of Firearms, Swords, of the measure: Explosives, etc. Act, Mar. 31, 2005
 
@@ -264,7 +264,7 @@ KOREA
 
 Sector: Fishing Industry
 
-Subsector:
+Sub-sector:
 
 Legal source Law No. 5809, Articles 4, 5, 6 and 8 of the Law of the Exercise or authority of Jurisdictional Rights over Fishing by Foreigners in the EEZ, of the measure: etc., Feb. 5, 1999
 
@@ -278,7 +278,7 @@ Purpose or With weak competitiveness, the fishery industry of the Republic motiv
 
 Sector: Gas Industry
 
-Subsector:
+Sub-sector:
 
 Legal source Law No. 6836, Article 19 of the Act on Improvement of or authority Management Structure and Privatization of Public Corporation, Dec. 30, 2002 of the measure:
 
@@ -298,7 +298,7 @@ KOREA
 
 Sector: Nuclear Industry
 
-Subsector: Nuclear Power Generation Manufacturing and Supply of Nuclear Fuel Radioactive Waste Disposal Law No. 7508, Article 12 of the Electricity Business Act, May 26, Legal source or authority 2005 of the measure: Law No. 7281, Article 4 of the Foreign Investment Promotion Act, Dec. 31, 2004
+Sub-sector: Nuclear Power Generation Manufacturing and Supply of Nuclear Fuel Radioactive Waste Disposal Law No. 7508, Article 12 of the Electricity Business Act, May 26, Legal source or authority 2005 of the measure: Law No. 7281, Article 4 of the Foreign Investment Promotion Act, Dec. 31, 2004
 
 Presidential Decree No. 18736, Article 5 of its Enforcement Decree, Mar. 8, 2005
 
@@ -322,7 +322,7 @@ RESERVATIONS BY ICELAND
 
 Sector: All sectors
 
-Subsector:
+Sub-sector:
 
 Legal source or authority Law No. 138/1994 Respecting Private Limited Companies, of the measure: Law No. 2/1995 Respecting Public Limited Companies, Law No. 34/1991 on Investment by Non-Residents in Business Enterprises
 
@@ -336,7 +336,7 @@ ICELAND
 
 Sector: All sectors
 
-Subsector:
+Sub-sector:
 
 Legal source or authority Law No. 19/1966 on the Right to Own and Use Real Estate, Law of the measure: No. 34/1991 on Investment by Non-Residents in Business Enterprises
 
@@ -348,7 +348,7 @@ ICELAND
 
 Sector: Fisheries
 
-Subsector: Fishing, whaling
+Sub-sector: Fishing, whaling
 
 Legal source or authority Law No. 22/1998 on the Fishing and Fish processing of Foreign of the measure: Vessels in Iceland’s Economic Zone, Law No. 34/1991 on Investment by Non-Residents in Business Enterprises, Law No. 26/1949 on Whaling
 
@@ -362,7 +362,7 @@ ICELAND
 
 Sector: Fisheries
 
-Subsector: Fish Processing
+Sub-sector: Fish Processing
 
 Legal source or authority Law No. 34/1991 on Investment by Non-Residents in Business of the measure: Enterprises
 
@@ -386,7 +386,7 @@ ICELAND
 
 Sector: Aviation
 
-Subsector: Air transport
+Sub-sector: Air transport
 
 Legal source or authority Law No. 34/1991 on Investment by Non-Residents in Business of the measure: Enterprises
 
@@ -398,7 +398,7 @@ ICELAND
 
 Sector: Energy
 
-Subsector: Energy production and distribution
+Sub-sector: Energy production and distribution
 
 Legal source or authority Law No. 34/1991 on Investment by Non-Residents in Business of the measure: Enterprises
 
@@ -416,7 +416,7 @@ RESERVATIONS BY LIECHTENSTEIN
 
 Sector: All sectors
 
-Subsector:
+Sub-sector:
 
 Legal source or authority Gewerbegesetz (Act on Commercial Law) of 10 December 1969, of the measure: LR (Systematic Collection of Liechtenstein Law) 930.1, and relevant laws as mentioned in Article 2, paragraph 1 of that Act, as well as relevant Parliament or Government decisions. Succinct description of The establishment of a commercial presence by a juridical person the measure: (including branches) is subject to the requirement that no objection for reasons of national economy is made (balanced proportion of national and foreign capital; balanced ratio of foreigners in comparison with the number of resident population; balanced ratio of total number of jobs in the economy in comparison with the number of the resident population; balanced geographic situation; balanced development of the national economy, between and within the sectors).
 
@@ -426,7 +426,7 @@ LIECHTENSTEIN
 
 Sector: All sectors
 
-Subsector:
+Sub-sector:
 
 Legal source or authority Gewerbegesetz (Commercial Law Act) of 10 December 1969, of the measure: LR 930.1;
 
@@ -482,7 +482,7 @@ estate for the resident population and maintenance of a balanced geographic situ
 
 LIECHTENSTEIN
 
-Sector: Power and Energy sector Subsector: -
+Sector: Power and Energy sector Sub-sector: -
 
 Legal source or authority Not Applicable of the measure:
 
@@ -492,7 +492,7 @@ LIECHTENSTEIN
 
 Sector: Air Transport
 
-Subsector: Air Registration
+Sub-sector: Air Registration
 
 Legal source or authority Aviation Act of 15 Mai 2002, LR 748.0 and Agreement between of the measure: Liechtenstein and Switzerland on civil aviation of 27 January
 
@@ -506,7 +506,7 @@ LIECHTENSTEIN
 
 Sector: Air Transport
 
-Subsector: Holdings in Liechtenstein air transport companies Legal source or authority Aviation Act of 15 Mai 2002, LR 748.0 and Agreement between of the measure: Liechtenstein and Switzerland concerning civil aviation of 27 January 2003, LR 0.748.091.11
+Sub-sector: Holdings in Liechtenstein air transport companies Legal source or authority Aviation Act of 15 Mai 2002, LR 748.0 and Agreement between of the measure: Liechtenstein and Switzerland concerning civil aviation of 27 January 2003, LR 0.748.091.11
 
 Succinct description of Access of foreign firms to commercial transport of persons and the measure: goods is governed by international agreements. In the absence of such an agreement, foreign firms may be granted concessions to operate certain commercial transport routes. To obtain such a concession, a foreign enterprise must, inter alia, have a legal residence in Liechtenstein. A foreign holding in a Liechtenstein air transport company may normally not exceed 40 per cent of the latter’s share capital.
 
@@ -518,7 +518,7 @@ LIECHTENSTEIN
 
 Sector: Air Transport
 
-Subsector: Assistance Services
+Sub-sector: Assistance Services
 
 Legal source or authority Aviation Act of 15 Mai 2002, LR (Systematic Collection of of the measure: Liechtenstein Law) 748.0
 
@@ -534,7 +534,7 @@ RESERVATIONS BY SWITZERLAND
 
 Sector: All sectors
 
-Subsector: -
+Sub-sector: -
 
 Legal source or authority Federal Act of 30 March 1911 (Code of Obligations) supple-of the measure: menting the Swiss Civil Code (Systematic Collection of Federal Laws and Regulations [RS], No. 220)
 
@@ -552,7 +552,7 @@ SWITZERLAND
 
 Sector: All sectors
 
-Subsector:
+Sub-sector:
 
 Legal source or authority Federal Act of 16 December 1983 on the Acquisition of Real of the measure: Estate by Persons Abroad (RS 211.412.41)
 
@@ -564,7 +564,7 @@ SWITZERLAND
 
 Sector: Energy
 
-Subsector: Oil Prospection and Exploitation Legal source or authority Concordat of 24 September 1955 on Oil Prospecting and of the measure: Exploitation (RS 931.1)
+Sub-sector: Oil Prospection and Exploitation Legal source or authority Concordat of 24 September 1955 on Oil Prospecting and of the measure: Exploitation (RS 931.1)
 
 Succinct description of The inter-cantonal agreement (among 10 cantons) stipulates that the measure: oil concessions may be granted only to companies that are at least 75 percent Swiss-owned. Other cantons apply similar restrictions. Purpose or motivation of Energy policy considerations and national security the measure:
 
@@ -572,7 +572,7 @@ SWITZERLAND
 
 Sector: Energy
 
-Subsector: Nuclear energy
+Sub-sector: Nuclear energy
 
 Legal source or authority Federal Act of 23 December 1959 on the Peaceful Uses of of the measure: Atomic Energy (RS 732.0); Federal Decree of 8 October 1978 relative to the Atomic Energy Act (RS 732.01)
 
@@ -584,7 +584,7 @@ SWITZERLAND
 
 Sector: Energy
 
-Subsector: Hydroelectric power
+Sub-sector: Hydroelectric power
 
 Legal source or authority Federal Act of 22 December 1916 on the Uses of Hydroelectric of the measure: Power (RS 721.80)
 
@@ -596,7 +596,7 @@ SWITZERLAND
 
 Sector: Energy
 
-Subsector: Pipelines
+Sub-sector: Pipelines
 
 Legal source or authority Federal Act of 4 October 1963 on Pipelines for Liquid or Gaseous of the measure: Fuels (RS 746.1)
 
@@ -608,7 +608,7 @@ SWITZERLAND
 
 Sector: Air Transport
 
-Subsector: Aircraft Registration
+Sub-sector: Aircraft Registration
 
 Legal source or authority Federal Aviation Act of 21 December 1948 (RS 748.0) of the measure:
 
@@ -620,7 +620,7 @@ SWITZERLAND
 
 Sector: Air Transport
 
-Subsector: Holdings in Swiss air transport companies Legal source or authority Federal Aviation Act of 21 December 1948 (RS 748.0) of the measure:
+Sub-sector: Holdings in Swiss air transport companies Legal source or authority Federal Aviation Act of 21 December 1948 (RS 748.0) of the measure:
 
 Succinct description of Access of foreign firms to commercial transport of persons and the measure: goods is governed by international agreements. In the absence of such an agreement, foreign firms may be granted concessions to operate certain commercial transport routes. To obtain such a concession, a foreign enterprise must, inter alia, have a legal residence in Switzerland. A foreign holding in a Swiss air transport company may normally not exceed 40 per cent of the latter’s share capital.
 
@@ -630,7 +630,7 @@ SWITZERLAND
 
 Sector: Air Transport
 
-Subsector: Assistance Services
+Sub-sector: Assistance Services
 
 Legal source or authority Airport Regulations of the measure:
 
@@ -652,7 +652,7 @@ ALL EFTA PARTIES
 
 Sector: All sectors
 
-Subsector: -
+Sub-sector: -
 
 Legal source or authority Not applicable of the measure:
 
