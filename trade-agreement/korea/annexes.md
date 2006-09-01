@@ -96,7 +96,7 @@ Definitions
 
 For the purposes of this Annex:
 
-(a) “chapters”, “headings” and “subheadings” mean the chapters, the headings (four-digit codes) and subheadings (six-digit codes) used in the nomenclature of the HS;
+(a) “chapters”, “headings” and “sub-headings” mean the chapters, the headings (four-digit codes) and sub-headings (six-digit codes) used in the nomenclature of the HS;
 
 (b) “classified” refers to the classification of a product or material under a particular chapter, heading and subheading;
 
@@ -728,11 +728,11 @@ except for:
 
 7008 Multiple-walled insulating units Manufacture from materials of any of glass other heading, except from headings 7003 to 7006
 
-HS heading Description of product Working or processing, carried out on non-originating materials, which confers originating status (1) (2) (3) or (4) 7009 Glass mirrors, whether or not Manufacture from materials of any framed, including rear-view other heading, except from headings mirrors 7003 to 7006 ex Chapter 71 Natural or cultured pearls, Manufacture from materials of any precious or semiprecious stones, other heading precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin;
+HS heading Description of product Working or processing, carried out on non-originating materials, which confers originating status (1) (2) (3) or (4) 7009 Glass mirrors, whether or not Manufacture from materials of any framed, including rear-view other heading, except from headings mirrors 7003 to 7006 ex Chapter 71 Natural or cultured pearls, Manufacture from materials of any precious or semi-precious stones, other heading precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin;
 
 except for:
 
-7101 Pearls, natural or cultured, Manufacture from materials of any Manufacture in which the value of whether or not worked or graded other heading all the materials used does not but not strung, mounted or set; exceed 50 % of the ex-works price pearls, natural or cultured, of the product temporarily strung for convenience of transport 7102 to 7105 Worked precious or semi- Manufacture from any other sub-precious stones (natural, synthetic heading or reconstructed), precious metals 7106 Silver (including silver plated Manufacture from any other sub-with gold or platinum), heading unwrought or in semi-manufactured forms, or in powder form 7107 Base metals clad with silver, not Manufacture from materials of any Manufacture in which the value of further worked than semi- other heading all the materials used does not manufactured exceed 50 % of the ex-works price of the product 7108 Gold (including gold plated with Manufacture from any other sub-platinum) unwrought or in semi- heading manufactured forms, or in powder form 7109 Base metals or silver, clad with Manufacture from materials of any Manufacture in which the value of gold, not further worked than other heading all the materials used does not semi-manufactured exceed 50 % of the ex-works price of the product 7110 Platinum, unwrought or in semi- Manufacture from any other sub-manufactured forms, or in powder heading form 7111 Base metals, silver or gold, clad Manufacture from materials of any Manufacture in which the value of with platinum, not further worked other heading all the materials used does not than semi-manufactured exceed 50 % of the ex-works price of the product 7116 Articles of natural or cultured Manufacture in which the value of pearls, precious or semiprecious all the materials used does not stones (natural, synthetic or exceed 50 % of the ex-works price reconstructed of the product 7117 Imitation jewellery Manufacture from materials of any Manufacture in which the value of other heading all the materials used does not exceed 50 % of the ex-works price of the product Chapter 72 Iron and steel Manufacture from materials of any other heading ex Chapter 73 Articles of iron or steel; except Manufacture from materials of any for: other heading 7301 Sheet piling of iron or steel, Manufacture from materials of any Manufacture in which the value of whether or not drilled, punched or other heading all the materials used does not made from assembled elements; exceed 50 % of the ex-works price welded angles, shapes and of the product sections, of iron or steel 7302 Railway or tramway track Manufacture from materials of any Manufacture in which the value of construction material of iron or other heading all the materials used does not steel, the following: rails, check- exceed 50 % of the ex-works price rails and rack rails, switch blades, of the product crossing frogs, point rods and other crossing pieces, sleepers (cross-ties), fish-plates, chairs, chair wedges, sole plates (base plates), rail clips, bedplates, ties and other material specialised for jointing or fixing rails
+7101 Pearls, natural or cultured, Manufacture from materials of any Manufacture in which the value of whether or not worked or graded other heading all the materials used does not but not strung, mounted or set; exceed 50 % of the ex-works price pearls, natural or cultured, of the product temporarily strung for convenience of transport 7102 to 7105 Worked precious or semi- Manufacture from any other sub-precious stones (natural, synthetic heading or reconstructed), precious metals 7106 Silver (including silver plated Manufacture from any other sub-with gold or platinum), heading unwrought or in semi-manufactured forms, or in powder form 7107 Base metals clad with silver, not Manufacture from materials of any Manufacture in which the value of further worked than semi- other heading all the materials used does not manufactured exceed 50 % of the ex-works price of the product 7108 Gold (including gold plated with Manufacture from any other sub-platinum) unwrought or in semi- heading manufactured forms, or in powder form 7109 Base metals or silver, clad with Manufacture from materials of any Manufacture in which the value of gold, not further worked than other heading all the materials used does not semi-manufactured exceed 50 % of the ex-works price of the product 7110 Platinum, unwrought or in semi- Manufacture from any other sub-manufactured forms, or in powder heading form 7111 Base metals, silver or gold, clad Manufacture from materials of any Manufacture in which the value of with platinum, not further worked other heading all the materials used does not than semi-manufactured exceed 50 % of the ex-works price of the product 7116 Articles of natural or cultured Manufacture in which the value of pearls, precious or semi-precious all the materials used does not stones (natural, synthetic or exceed 50 % of the ex-works price reconstructed of the product 7117 Imitation jewellery Manufacture from materials of any Manufacture in which the value of other heading all the materials used does not exceed 50 % of the ex-works price of the product Chapter 72 Iron and steel Manufacture from materials of any other heading ex Chapter 73 Articles of iron or steel; except Manufacture from materials of any for: other heading 7301 Sheet piling of iron or steel, Manufacture from materials of any Manufacture in which the value of whether or not drilled, punched or other heading all the materials used does not made from assembled elements; exceed 50 % of the ex-works price welded angles, shapes and of the product sections, of iron or steel 7302 Railway or tramway track Manufacture from materials of any Manufacture in which the value of construction material of iron or other heading all the materials used does not steel, the following: rails, check- exceed 50 % of the ex-works price rails and rack rails, switch blades, of the product crossing frogs, point rods and other crossing pieces, sleepers (cross-ties), fish-plates, chairs, chair wedges, sole plates (base plates), rail clips, bedplates, ties and other material specialised for jointing or fixing rails
 
 HS heading Description of product Working or processing, carried out on non-originating materials, which confers originating status (1) (2) (3) or (4) 7304, 7305 and Tubes, pipes and hollow profiles, Manufacture from materials of any Manufacture in which the value of 7306 of iron (other than cast iron) or other heading all the materials used does not steel exceed 50 % of the ex-works price of the product ex 7315 Chain and parts thereof, of iron or steel 7315. 20 - Skid chain Manufacture from materials of any Manufacture in which the value of other heading all the materials used does not exceed 50 % of the ex-works price of the product Chapter 74 Copper and articles thereof Manufacture from materials of any other heading Chapter 75 Nickel and articles thereof; Manufacture from materials of any other heading ex Chapter 76 Aluminium and articles thereof; Manufacture from materials of any Manufacture in which the value of except for: other heading all the materials used does not exceed 60 % of the ex-works price of the product 7601 Unwrought aluminium Manufacture from materials of any other heading 7602 Aluminium waste or scrap Manufacture from materials of any other heading Chapter 77 Reserved for possible future use in the HS
 
@@ -1436,7 +1436,7 @@ panulirus spp.,Jasus spp.) 20 B2 030613 Shrimps and prawns 0306131000 Peeled 20 
 
 HS Code Description of Products Base Rate Category 03079931 Molluscs 0307993110 Hen clams 20 B2 0307993120 Baby clams 20 B4 0307993130 Top shells (salted or brine) 20 B2 0307993190 Other 20 B4 03079939 Other 0307993910 Sea-urchins 20 B4 0307993920 Sea-cucumbers 20 B2 0307993930 Jelly fish 20 B4 0307993990 Other 20 B2 1212 Locust beans,seaweeds and other algae,sugar beet and sugar cane,fresh,chilled,frozen or dried,whether or not ground; fruit stones and kernels and other vegetable products(including unroasted chicory roots of the variety cichorium intybus sativum) of a kin 121220 2. Seaweeds and other algae 12122010 A. Laver 12122020 B. Sea mustard(Undaria pinnatifida)
 
-12122030 C. Sea-weed fusiforme(Hizikia fusiforme)
+12122030 C. Seaweed fusiforme(Hizikia fusiforme)
 
 12122040 D. Green laver 12122050 E. Sea tangle(Laminaria Japonica)
 
@@ -1556,29 +1556,29 @@ KOREA – SCHEDULE OF SPECIFIC COMMITMENTS REFERRED TO IN ARTICLE 3.16
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 I. HORIZONTAL COMMITMENTS
 
-ʺUnbound*ʺ means unbound due to lack of technical feasibility. ʺ**ʺ Double asterisks on the CPC (UN provisional Central Product Classification : Statistical Papers Series M No. 77, Department of International Economic and Social Affairs, Statistical Office of the United Nations, New York, 1991) Code number indicates that the corresponding service subsector in this schedule only covers a part or parts of the service subsector classified under the given CPC code number.
+ʺUnbound*ʺ means unbound due to lack of technical feasibility. ʺ**ʺ Double asterisks on the CPC (UN provisional Central Product Classification : Statistical Papers Series M No. 77, Department of International Economic and Social Affairs, Statistical Office of the United Nations, New York, 1991) Code number indicates that the corresponding service sub-sector in this schedule only covers a part or parts of the service sub-sector classified under the given CPC code number.
 
 ALL SECTORS INCLUDED IN THIS SCHEDULE | 3) The acquisition of outstanding stocks of existing domestic companies in such areas as energy and aviation by natural person or juridical persons of another Member may be restricted. The foreign investment in newly privatized companies may be restricted. | 3) The acquisition of land is unbound except: (i) that the acquisition of land by companies which are not deemed as foreign under the Alien Land Law is permitted, and (ii) that the acquisition of land by companies which are deemed as foreign under the Alien Land Law and branches of foreign company is permitted, subject to approval or notification in accordance with the Alien Land Law, for the following legitimate business purposes: - land used for supplying services during the course of normal business activities; - land used for housing senior company personnel under pertinent laws; and | 3) Residents who have been treated as foreigners in the Securities Exchange Act are accorded national treatment in portfolio investment in Korean stocks.
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | 4) Unbound except for measures affecting the entry and temporary stay of natural persons as defined below: A. Intra-corporate Transferees (ICT) Natural persons who are employees of firms that supply services through subsidiaries, branches, or designated affiliates established in Korea and who have been in the employ of their firm for a period of not less than one year immediately preceding the date of their application for admission and who are one of the following: (i) Executives - persons within an organization who primarily direct the management of the organization, exercise wide latitude in decision-making, and receive only general supervision or direction from higher-level executives, the board of directors, or shareholders of the business. Executives would not directly perform tasks related to the actual supply of a service or services of the organization. | - land used for fulfilling land- holding requirements stipulated by pertinent laws Eligibility for subsidies, including tax benefits, may be limited to companies which are established in Korea according to the pertinent laws. Unbound for research and development subsidies. 4) Unbound except for measures concerning Intra- corporate Transferees (ICT), Business Visitors (BV), Service Salespersons (SS). Unbound for Contractual Service Suppliers (CSS) The acquisition of land is unbound except that the lease hold right of land is permitted. Eligibility for subsidies, including tax benefits, may be limited to residents according to the pertinent laws. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | (ii) Senior Managers- persons within an organization who primarily direct the organization or a department of the organization; supervise and control the work of other supervisory, professional or managerial employees; have the authority to hire and fire or recommend hiring, firing or other personnel actions; and exercise discretionary authority over day-to-day operations. Senior managers do not include first-line supervisors, unless the employees supervised are professionals, nor do they include employees who primarily perform tasks necessary for the supply of the service. (iii) Specialists-persons within an organization who possess knowledge at an advanced level of continued expertise and proprietary knowledge on the services, research equipment, techniques, or management of the organization. Entry and stay of natural persons as defined in A is limited to a period not exceeding three years that may be extended if the above condition is still met by the applicants. B. Business Visitors (BV) Natural persons meeting the criteria of category A(i) or A(ii) and who are responsible for the setting up, in Korea, of a commercial presence of a service supplier of a Member when the service supplier has no representative office, branch or subsidiary in Korea and the persons are not engaged in making direct sales or supplying services. | |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | C. Service Salespersons (SS) Natural persons not based in the territory of Korea and receiving no remuneration from a source located within Korea, who are engaged in activities or representing a service supplier for the purpose of negotiating for the sale of the services of that supplier when such sales are not directly made to the general public and the persons are not engaged in supplying the services. Entry and stay of natural persons as defined in B and C is limited to a period of 90 days. | |
 
@@ -1586,7 +1586,7 @@ Notes for transparency purposes: 1. Subsidiary is defined as a firm, corporation
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | D. Contractual Service Suppliers (CSS) - Employees of juridical person Natural persons who are engaged in the supply of a contracted service as employees of a juridical person that has no commercial presence in Korea, subject to the following conditions and any of the additional conditions mentioned in the sector specific part.1 The juridical person has to obtain a service contract for a period not exceeding one year from a juridical person incorporated in Korea, who is the final consumer of the service which is supplied. The contract shall comply with the laws and regulations of Korea. The natural persons seeking access should be employees of the juridical person, who are supplying the service for a period not less than one year immediately preceding the date of their application for admission. The natural persons must possess the necessary academic and professional qualifications and professionally qualified competency-based experience to exercise an activity in the sector concerned pursuant to the laws, regulations or requirements of Korea and to accreditations in relevant international organizations to which all parties are members. | |
 
@@ -1594,9 +1594,9 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
-| The natural persons are required to receive no remuneration from a juridical person located in Korea. Commitments may be subject to the application of a numerical ceiling2, except where otherwise indicated for a specific subsector. The contract is required to be obtained in the following service-supplying activities or sub- sectors, without conferring entitlement to exercise the professional title of Korea. - Services related to the installation, maintenance, management or repair of industrial equipment or machine, excluding construction and power generation equipment, for a juridical person in Korea which purchases the equipment or the machine from a juridical person employing the natural person located in any other WTO Member - Consultancy services related to the technical knowledge or skill concerning the natural science applied to information technology, e-business, biotechnology, nanotechnology, digital electronics, and environmental industry - Consultancy service for foreign accounting standards and auditing, training of CPAs, transfer of auditing technology and exchange of information related to accounting, auditing and bookkeeping services, to a Korean accounting firm or office through a membership contract | |
+| The natural persons are required to receive no remuneration from a juridical person located in Korea. Commitments may be subject to the application of a numerical ceiling2, except where otherwise indicated for a specific sub-sector. The contract is required to be obtained in the following service-supplying activities or sub- sectors, without conferring entitlement to exercise the professional title of Korea. - Services related to the installation, maintenance, management or repair of industrial equipment or machine, excluding construction and power generation equipment, for a juridical person in Korea which purchases the equipment or the machine from a juridical person employing the natural person located in any other WTO Member - Consultancy services related to the technical knowledge or skill concerning the natural science applied to information technology, e-business, biotechnology, nanotechnology, digital electronics, and environmental industry - Consultancy service for foreign accounting standards and auditing, training of CPAs, transfer of auditing technology and exchange of information related to accounting, auditing and bookkeeping services, to a Korean accounting firm or office through a membership contract | |
 
 A numerical ceiling means the number of service suppliers granted shall be limited to the size of task under the contract and to the modalities of application and level to be determined. The
 
@@ -1606,7 +1606,7 @@ modalities of application and level of the numerical ceiling in sectors will be 
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | - Architectural services subject to collaboration with architects registered under the Korean law in the form of joint contracts - Management consulting services Professional Engineers in the following services: - Consultancy services related to the installation of computer hardware - Software R&D based implementation services - Data management services - Data system services - Specialty engineering design services for automobile - Engineering except for environmental engineering (CPC 8672, 8673) Entry and stay of the natural persons as defined in D is limited to the duration of the contract, which is not exceeding one year. | |
 
@@ -1614,7 +1614,7 @@ Notes for transparency purposes: 1. Natural persons whose entries and temporary 
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 I. SECTOR-SPECIFIC COMMITMENTS
 
@@ -1622,7 +1622,7 @@ I. SECTOR-SPECIFIC COMMITMENTS
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (iii) those activities concerning a legal case whose objective is the acquisition or loss or change of rights concerning real property in Korea, intellectual property rights, mining rights or other rights arising upon registration thereof with government agencies in Korea ; and (iv) legal cases concerning family relations or inheritance, in which a Korean national is involved as a party or the property concerned is located in Korea. | | |
 
@@ -1630,43 +1630,43 @@ Notes for transparency purposes: 1. A foreign lawyer who wishes to practice law 
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 b. Accounting, auditing and bookkeeping services (CPC 862) | 1) Unbound for auditing services 2) Unbound for auditing services 3) Only sole proprietorships, auditing task forces, and accounting corporations (limited liability companies) by CPAs licensed under the Certified Public Accountant Law are permitted. Only CPAs in auditing task forces and accounting corporations (limited liability companies) are allowed to supply auditing services. | 1) None 2) None 3) None | 1)2)3) A Korean accounting firm or office may, by paying an annual membership fee, acquire membership to international accounting organizations which have world-wide business networks. The following services may be supplied to a Korean accounting firm or office through a membership contract: - Consultancy for foreign accounting standards and auditing, training of CPAs, transfer of auditing technology and exchange of information.
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 c. Taxation services (CPC 863) | 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound for tax reconciliation services and tax representative services 2) Unbound for tax reconciliation services and tax representative services 3) Only sole proprietorships, tax reconciliation task forces, and tax agency corporations (limited liability companies) by CTAs licensed under the Certified Tax Accountant Law are permitted. Only CTAs in tax reconciliation task forces and tax agency corporations (limited liability companies) are allowed to supply tax reconciliation services. 4) Unbound except as indicated in the Horizontal Commitments section. | 4) Unbound except as indicated in the Horizontal Commitments section. In order to practice as a CPA, a candidate must have field experience of two years in Korea after passing the CPA examination. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. In order to practice as a CTA, a candidate must have field experience of six months in Korea after passing the CTA examination. | 4) Temporary movement of natural persons who are qualified as CPAs under their home country's laws and are employed by international accounting firms for the purpose of supplying the services mentioned above is allowed. Entry and stay of these persons is limited to a one-year period that may be extended if extension is deemed to be necessary.
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 d. Architectural services (CPC 8671) e. Engineering services (CPC 8672) f. Integrated engineering services (CPC 8673) | 1) Commercial presence is required 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1)2)4)Supply of services by foreign architects through joint contracts with architects licensed under Korean law is allowed. Foreign architects licensed under their home country's law may acquire a Korean architect license by passing a simplified examination which covers only two of the regular test's six subjects: architectural laws and regulations and architectural design
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 g. Urban planning and landscape architectural services (CPC 8674) i. Veterinary services (CPC 932) B. Computer and Related Services a. Consultancy services related to the installation of computer hardware (CPC 841) b. Software implementation services (CPC 842) c. Data processing services (CPC 843) | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None 3) None 4) Unbound 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 d. Data base services (CPC 844) e. Other (CPC 845, 849) | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 C. Research and Development Services a. Research and development services on natural sciences (CPC 851) b. Research and development services on social sciences and humanities (CPC 852) c. Interdisciplinary research and development services (CPC 853) D. Real Estate Services Brokerage services (CPC 82203**, 82204**, 82205**, 82206**) | 1) None 2) None 3) Unbound 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) Unbound 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None for real estate located abroad 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) Unbound 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) Unbound 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None for real estate located abroad 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 Appraisal services (CPC 82201**, 82202**) Excluding appraisal services related to services supplied in the exercise of governmental authority such as assessment of land prices and compensation for expropriation E. Rental/Leasing Services without Operators a. Relating to ships (CPC 83103) b. Relating to aircraft (CPC 83104) c. Relating to other transport equipment (CPC 83101, 83105**)3 | 1) Unbound 2) None for real estate located abroad 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section 1) Unbound 2) Unbound 3) Joint venture in which foreign equity participation is less than 50% is permitted. 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) Unbound 2) None for real estate located abroad 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) Representatives of joint venture companies must be Korean nationals. 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1674,13 +1674,13 @@ Appraisal services (CPC 82201**, 82202**) Excluding appraisal services related t
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 d. Relating to other machinery and equipment (CPC 83106-83109) e. Other Leasing or rental services concerning personal or household goods (CPC 832) Other Business Services a. Advertising services (CPC 871) b. Market research and public opinion polling services (CPC 864) c. Management consulting services (CPC 865) | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 d. Project management and other management services (CPC 86601, 86609) e. Composition and purity testing and analysis services (CPC 86761**)4 e. Technical inspection services (CPC 86764) e. Testing and analysis services of integrated mechanical and electrical systems (CPC 86763**, 86769**)5 f. Consulting services related to agriculture and animal husbandry (CPC 8811**, 8812**) | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) Establishment of a commercial presence is subject to the economic needs test. Main Criteria: The number of and impact on existing domestic suppliers, protection of public health, safety, and environment. 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) Unbound 3) Unbound 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1688,13 +1688,13 @@ d. Project management and other management services (CPC 86601, 86609) e. Compos
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 f. Services incidental to forestry excluding aerial fire fighting and disinfection (CPC 8814**) g. Consulting services related to fishing (CPC 882**) h. Services incidental to mining (CPC 883) i. Services incidental to manufacturing : Only consulting services related to manufacturing technologies of new products (CPC 884** and 885** excluding 88411, 88450, 88442, and 88493) | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 k. Placement services of personnel (CPC 87201**, 87202**) Excluding placement services for seafarers under the Seamen Act | 1) None 2) None 3) Foreign service suppliers may supply services only in the form of a corporation under the Commercial Act. 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1702,13 +1702,13 @@ Notes for transparency purposes: 1. The corporations shall follow the rules for 
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 m. Related scientific and technical consulting services Geological, geophysical and other scientific prospecting services (CPC 86751) Subsurface surveying services (CPC 86752) Surface surveying services (CPC 86753**) Excluding services related to cadastral survey Map-making services (CPC 86754**) Excluding services related to cadastral maps n. Maintenance and repair of equipment (CPC 633, 8861, 8862, 8863, 8864, 8865, 8866) o. Building-cleaning services (CPC 874**, excluding 87409) | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 p. Photographic services (CPC 875) q. Packaging services (CPC 876) r. Printing (CPC 88442**)6 r. Publishing (CPC 88442**) Excluding publishing services of newspapers and periodicals | 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 5) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) Unbound 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1716,13 +1716,13 @@ p. Photographic services (CPC 875) q. Packaging services (CPC 876) r. Printing (
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 s. Convention agency services (CPC 87909**) s. Stenography services (CPC 87909**) t. Translation and interpretation services (CPC 87905) t. Specialty design services (CPC 87907) | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 2. COMMUNICATION SERVICES B. Courier Services International courier services (CPC 75121**) Excluding the services currently reserved to the Korean Postal Authority by law.7 The commitment shall not be construed to include the right to operate transport services under one’s own responsibility for hire. The commitment shall not include under any circumstances, the grant of air traffic rights for courier operators with own Air Operator’s Certificate (AOC) and aircraft fleet. | 1) Provision of services is limited to air and sea transport modes. 2) None 3) Limited to land based operations in support of international courier services 4) Unbound except as indicated in the Horizontal Commitments section. | 1) Provision of services is limited to air and sea transport modes. 2) None 3) Limited to land based operations in support of international courier services 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1730,19 +1730,19 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 C. Telecommunication Services a. Voice telephone services b. Packet-switched data transmission services c. Circuit-switched data transmission services d. Telex services e. Telegraph services f. Facsimile services g. Private leased circuit services o. Other Digital cellular services Paging services PCS (personal communications services) TRS (trunked radio system) services Mobile data services | 1) The provision of all services is subject to commercial arrangements with licensed Korean service suppliers. 2) None 3) Ownership of a licence for the provision of facilities-based services, including radio station licence: Direct: May not be granted to or held by (a) Foreign government (b) Foreign natural person (c) Foreign juridical person or (d) Korean juridical person of which more than 49 percent of the voting shares are owned by foreign governments, foreign natural persons or foreign juridical persons. Indirect: Foreign ownership may not be equal to or more than 80 percent of the voting shares (15 percent, if the largest shareholder is a foreign government, a foreign natural person or a foreign juridical person). | 1) None 2) None 3) None |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 | The largest shareholder of KT may not be permitted to be: (a) Foreign government (b) Foreign natural person (c) Foreign juridical person or (d) Korean juridical person of which 80 percent (15 percent, if the largest shareholder is a foreign government, a foreign natural person or a foreign juridical person) or more of the voting shares are owned by foreign governments, foreign natural persons or foreign juridical persons. 4) Unbound except as indicated in the Horizontal Commitments section. | 4) Unbound except as indicated in the Horizontal Commitments section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 Value-added Services8: h. Electronic mail i. Voice mail j. Online information and data base retrieval k. Electronic data interchange l. Enhanced/value-added facsimile services including store and forward, store and retrieve m. Code and protocol conversion n. Online information and/or data processing (including transaction processing) o. Other Online data base and remote computing services9 | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | Value-added service providers are allowed to supply data transmission services10.
 
@@ -1750,7 +1750,7 @@ Value-added Services8: h. Electronic mail i. Voice mail j. Online information an
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 D. Audiovisual Services a. Motion picture and video tape production and distribution services (CPC 96112**, 96113**) Excluding those services for cable TV broadcasting e. Record production and distribution services (Sound recording) 3. CONSTRUCTION SERVICES (CPC 511-518) 4. DISTRIBUTION SERVICES11 A. Commission Agents' Services (CPC 621, excluding 62111, 62112 and commission agents' services of future contracts) | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* except for CPC 5111 2) None 3) A compulsory subcontract system is applied for contractors registered as general contractors. 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound for pharmaceuticals and medical goods. 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* except for CPC 5111 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1758,13 +1758,13 @@ D. Audiovisual Services a. Motion picture and video tape production and distribu
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 B. Wholes ale Trade Service s (CPC 622**, excluding grain in 62211, 62223, red ginseng and farinaceous products in 62229 and fertilizers in 62276), | 1) Unbound for pharmaceuticals, medical goods, functional foods, and items subject to limitations under Mode 3. 2) None 3) Following services are subject to the economic needs test: - wholesale trade of used cars - wholesale trade of gaseous fuels and related products Main criteria: Formation of reasonable prices, the number of and impact on existing suppliers for balance of demand and supply, healthy development of the industry, and establishment of orderly trade. In addition, population density, traffic, environmental pollution, local conditions, and other local characteristics as well as public interests. 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 C. Retailing Services (CPC 6111, 61130, 61210, 613**(excluding retail trade and gas station business related to LPG), 631**(excluding 63108), 632 D. Franchising (CPC 8929**)12 | 1) Unbound for pharmaceuticals, medical goods, functional foods, and items subject to limitations under Mode 3. 2) None 3) Retailing services for used cars and gaseous fuels are subject to the economic needs test. Main criteria: The number of and impact on existing domestic suppliers, the population density, traffic, environmental pollution, local conditions, and other local characteristics as well as public interests. 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1774,7 +1774,7 @@ Notes for transparency purposes: The following explanation pertains to Retailing
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 5. EDUCATIONAL SERVICES13 C. Higher Education Services14 (CPC 923**) Higher education services provided by private higher educational institutions, which obtained recognition from the government or public accreditation bodies, for the purpose of conferring degrees. Excluding education services for medical and health related subjects and for training pre-school, primary and secondary school teachers. | 1) Unbound 2) Credits acquired from other higher educational institutions, local or foreign, are acknowledged to the extent that such acknowledged credits do not exceed half of the total credits required for graduation. 3) - Only those school juridical persons15, established under the approval by the Minister of Education and Human Resources Development may establish educational institutions under the Minister’s authorization (Intra-company Universities do not need to establish a school juridical person). - Only the types of educational institutions listed in Attachment I are allowed. - New educational institutions other than Technology Universities and Intra- company Universities are not allowed in the Metropolitan area of Seoul or in its vicinities. | 1) Unbound 2) None 3) Unbound |
 
@@ -1782,13 +1782,13 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 | - Operation of joint educational programs with junior colleges, universities and industrial universities is limited to foreign universities, which obtained accreditation by foreign public accreditation bodies or which acquired recognition or recommendation by their governments, in fields that the president of the university (junior college) recognizes as necessary. - Credits acquired from other higher educational institutions, local or foreign, are acknowledged to the extent that such acknowledged credits do not exceed half of the total credits required for graduation. - The Minister of Education and Human Resources Development may restrict the number of students for each educational institution. 4) Unbound except as indicated in the Horizontal Commitments section. | 4) Unbound except as indicated in the Horizontal Commitments section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 D. Adult Education Services16 (CPC 924**). Adult education services provided by private adult educational institutions. Excluding education services which confer or lead to local or foreign degree or diploma, vocational training services financially supported by the government in accordance with the Employment Insurance Act and the Vocational Training Promotion Act, and educational services via broadcasting. Also excluded are vocational training services provided by institutions under authority delegated by the government. | . 1) Unbound for health and medical related adult education services 2) None 3) Only the types of educational institutions listed in Attachment II are allowed. - The Superintendent of a Provincial Office for Education (Kyo-yook-gam) may regulate tuition rates for private tutoring institutions (Hag-won). - The establishment and/or enlargement of educational institutions in the Metropolitan area of Seoul and its vicinities may be restricted. 4) Unbound except as indicated in the Horizontal Commitments section. | 1) Unbound for health and medical related adult education services 2) None 3) Unbound 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1796,7 +1796,7 @@ D. Adult Education Services16 (CPC 924**). Adult education services provided by 
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Comments
 
 6. ENVIRONMENTAL SERVICES A. Sewage Services Refuse water disposal services (CPC 9401**)17 B. Refuse Disposal Services Industrial refuse disposal services (CPC 9402**)18 D. Other Cleaning services of exhaust gases and noise abatement services (CPC 9404, 9405) Environment testing and assessment services (CPC 9406**, 9409**)19 | 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1804,39 +1804,39 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 7. FINANCIAL SERVICES All financial services are subject to the following provisions. (1) For prudential reasons within the context of paragraph 2(a) of the Annex on Financial Services in GATS, Korea shall not be prevented from taking measures including requirements related to parent companies, minimum capital requirement, minimum operating funds requirement, business worker’s license and approval for business activities. (2) A financial institution must be established for only one type of business defined in related laws such as banking and securities and thus cannot be engaged in other business activities regulated by other relevant laws. (3) Cross-border supply of financial services and supply through consumer movement may not be settled in Korean currency. After the establishment of commercial presence, financial institutions may handle only transactions, denominated and settled in Korean currency, with residents. Approval is required for transactions denominated or settled in foreign currency with non-residents. (4) Assets owned by branches must be kept within the territory of Korea. Capital of the head office is not recognized as the basis for determining the extent of funding and lending activities of domestic branches. (5) Demand deposit interest rates are regulated. (6) Management and operation of assets of a financial institution are restricted. (7) A financial institution may not own real estate for non-business purposes. (8) Introduction of new financial products including derivatives is subject to approval. (9) Mode 1)2)3) Korea undertakes a standstill commitment for limitations on market access and national treatment, where specific commitments are undertaken, in financial services listed in this schedule as of 31 August 1997.
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 A. Insurance and Insurance- related Services (i) Direct Insurance a) Life Insurance Services including accident and health insurance services | 1) Unbound 2) Unbound 3) Commercial presence is permitted only to foreign life insurance companies. Establishment of joint ventures with Korean life insurance companies is not allowed. Recruitment and employment of insurance professionals, including sales personnel, are restricted. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. | 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 b) Non-life Insurance services | 1) Unbound except for marine export/import cargo and aviation insurance. 2) Unbound 3) Commercial presence is permitted only to foreign non-life insurance companies. Establishment of joint ventures with Korean non- life insurance companies is not allowed. Recruitment and employment of insurance professionals, including sales personnel, are restricted. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. | 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (ii) Reinsurance and retrocession services (iii) Insurance broking and agency services a) Brokerage | 1) None 2) None 3) Commercial presence is permitted only to foreign reinsurance and retrocession insurance companies. Recruitment and employment of insurance professionals, including sales personnel, are restricted. Establishment of joint ventures with Korean reinsurance and retrocession services is not allowed. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. 1) Unbound 2) Unbound 3) Commercial Presence is permitted only to foreign insurance brokerage companies. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
-b) Agency (iv) Services auxiliary to insurance: applicable only to subsector a) and b) a) Claim settlement and adjustment services20 b) Actuarial services | 1) Unbound 2) Unbound 3) None except : Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. 1) Unbound 2) Unbound 3) Commercial Presence is permitted only to foreign claim settlement and adjustment companies and actuarial companies. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. | 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. |
+b) Agency (iv) Services auxiliary to insurance: applicable only to sub-sector a) and b) a) Claim settlement and adjustment services20 b) Actuarial services | 1) Unbound 2) Unbound 3) None except : Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. 1) Unbound 2) Unbound 3) Commercial Presence is permitted only to foreign claim settlement and adjustment companies and actuarial companies. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. | 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. |
 
 20 Activities which assess and adjust loss and compensation.
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 B. Banking and other financial Services : applicable only to the sub- sectors listed below. (i) Deposit21 (ii) Lending22 (iii) Financial leasing (iv) Payment and Money transmission (v) Guarantees and commitments (vi) Foreign exchange services23 (vii) Settlement and clearing 24 | 1) Unbound 2) Unbound 3) Commercial presence is permitted only to foreign financial institutions (except for financial leasing) which deal with the same services in their countries of origin. A person may own up to 10 per cent of the stocks of a bank (up to 4 per cent in case of non- financial service business entity) and 15 per cent of the stocks of a provincial bank without special authorization of relevant authorities25. A person can own up to 100 per cent of the stocks of a bank or a provincial bank with special authorization of relevant authorities. Foreign exchange position is regulated. The oversold position of spot foreign exchange is US$ 5 million or 3 per cent of capital (whichever is greatest). Deposits for specific purposes, such as housing subscription, may be handled only by designated institutions. Securities savings and credit granting are subject to ceilings and operational restrictions. | 1) Unbound 2) Unbound 3) None |
 
@@ -1844,25 +1844,25 @@ B. Banking and other financial Services : applicable only to the sub- sectors li
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | Lending to credit card members through such means as card loans is subject to limitation. For credit card services, maximum limits are applied to fees, interest rates and other charges. The maturity of CDs shall be more than 30 days. Underlying transaction and documentation requirements apply to foreign exchange transactions. Underlying documentation requirements are exempt in the case of forward transactions. Mandatory lending to small-and-medium sized companies is required. Foreign currency loans are subject to ceilings and usage restrictions. Top executive personnel of financial leasing, credit granting and securities savings companies must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. | 4) Unbound except as indicated in the Horizontal Commitments Section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (viii) Trading for own account or for account of customers, whether on an exchange, in an over-the- counter market or otherwise: applicable only to the instruments as listed below. a) Money market instruments (including cheques, bills, certificates of deposit) b) Foreign exchange c) Financial Derivative products (including futures and options) d) Exchange rate and interest rate instruments (including swaps and forward rate agreements) e) Transferable securities f) Other negotiable instruments and financial assets (including bullion) | 1) Unbound 2) Unbound 3) Commercial presence is permitted only to foreign financial institutions which deal with the same instruments in their countries of origin. Representative offices may be established by pre-notification. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. | 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (ix) Participation in issues of all kinds of securities a) Securities issue b) Underwriting c) Placement d) Other services related to securities | 1) Unbound 2) Unbound 3) Commercial presence is permitted only to foreign financial institutions which deal with issuing of all kinds of securities. Representative offices may be established by pre-notification. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. | 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (x) Asset management : applicable only to services listed below. a) Cash or portfolio management b) All forms of collective investment management c) Custody d) Trust26 (including discretionary investment advisory service) | 1) Unbound 2) Unbound 3) Commercial presence is permitted only to foreign asset management companies. Representative offices may be established by Pre-notification. To handle a trust business, approval (two types) is required from the Ministry of Finance and Economy both for engaging in businesses other than the main banking businesses and for engaging in the trust business. Unbound for real estate trust business. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. | 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. |
 
@@ -1870,13 +1870,13 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (xi) Credit information services (xii) Advisory, intermediation and other auxiliary financial services : applicable only to services listed below: a) Investment advice b) Credit rating and analysis | 1) Unbound 2) Unbound 3) Unbound except for equity participation of less than 50 percent in existing financial information companies. 4) Unbound except as indicated in the Horizontal Commitments Section. 1) Unbound 2) Unbound 3) Commercial presence is permitted only to foreign investment advisory companies. Representative offices may be established by pre-notification. Top executive personnel of each establishment must reside in Korea. 4) Unbound except as indicated in the Horizontal Commitments Section. 1) Unbound 2) Unbound 3) Credit rating companies should be designated by the relevant authorities to assess the credit rating of companies which may wish to issue non- guaranteed corporate bonds and commercial papers. 4) Unbound except as indicated in the Horizontal Commitments Section. | Unbound Unbound None Unbound except as indicated in the Horizontal Commitments Section. 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments Section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 9. TOURISM AND TRAVEL RELATED SERVICES A. Hotels and Restaurants (CPC 641, 642, 6431**) Excluding rail and air transport related facilities in CPC 643127 B. Travel Agencies and Tour Operators Services (CPC 7471) C. Tourist Guides Services (CPC 7472) | 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1884,7 +1884,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 10. RECREATIONAL, CULTURAL AND SPORTING SERVICES A. Entertainment Services (CPC 96191, 96192) Entertainment services provided by individual artists or groups such as musical, theatre, live band, opera, etc. 11. TRANSPORT SERVICES A. Maritime Transport Services28 International transport (CPC 7211**, 7212**) Excluding cabotage | 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) a) Liner shipping: None b) Bulk, tramp, and other international shipping: None 2) None | 1) Unbound 2) None 3) Unbound 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None | The following services at the port are made publicly available to international maritime transport suppliers on reasonable and non-discriminatory terms and conditions.
 
@@ -1892,7 +1892,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | 3) (a) Establishment of a registered company for the purpose of operating a fleet under the national flag of Korea: i) International maritime passenger transport: Unbound ii) International maritime cargo transport: Only Chusik Hoesa(stock companies) as stipulated under the Commercial Act are permitted. (b) Other forms of commercial presence: None 4) (a) Ship's crew: Unbound (b) Shore personnel: Unbound except as indicated in the Horizontal Commitments section. | 3) (a) None (b) None 4) (a) Unbound (b) Unbound except as indicated in the Horizontal Commitments section. | 1. Pilotage 2. Towing and tug assistance 3. Provisioning, fuelling and watering 4. Garbage collecting and ballast waste disposal 5. Port Captain's services 6. Navigation aids 7. Shore-based operational services essential to ship operations, including communications, water and electrical supplies 8. Emergency repair facilities 9. Anchorage, berth and berthing services
 
@@ -1902,7 +1902,7 @@ Maritime Auxiliary Services Maritime cargo handling services (CPC 741**) Storage
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 Customs Clearance service Maritime agency services (CPC 748**)29 Container station services (CPC 741**)30 Maritime freight forwarding services (CPC 748**)31 Shipping brokerage services (CPC 748**, 749**)32 | 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) All the companies as stipulated under the Commercial Act are permitted. 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) Only Chusik Hoesa(stock companies) as stipulated under the Commercial Act are permitted. 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) Only Chusik Hoesa(stock companies) as stipulated under the Commercial Act are permitted. 4) Unbound except as indicated in the Horizontal Commitments section. | 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1910,7 +1910,7 @@ Customs Clearance service Maritime agency services (CPC 748**)29 Container stati
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 Maintenance and repair of vessels33 Rental of vessels with crew CPC 7213) Pushing and towing services (CPC 7214) Tally, measuring and survey services (CPC 749**)34 | 1) Unbound* 2) None 3) Only Chusik Hoesa(stock companies) as stipulated under the Commercial Act are permitted. 4) Unbound except as indicated the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1918,7 +1918,7 @@ Maintenance and repair of vessels33 Rental of vessels with crew CPC 7213) Pushin
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 C. Air Transport Services Computer reservation system (CRS) services35 Selling and marketing of air transport services36 Maintenance and repair of aircraft E. Rail Transport Services a. Passenger transportation (CPC 7111) b. Freight transportation (CPC 7112) | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) Unbound for existing operations. Establishment of new operations are subject to the economic needs test. Main criteria: Establishment of order and discipline in the railroad industry. 4) Unbound except as indicated in the Horizontal Commitments section. | 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) Unbound 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1926,7 +1926,7 @@ C. Air Transport Services Computer reservation system (CRS) services35 Selling a
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 F. Road Transport Services Transportation of containerized freight excluding cabotage (CPC 71233**) F. Pipeline Transport (CPC 7131**) Only the transportation of oil products, excluding the transportation of LPG H. Services Auxiliary to all Modes of Transport b. Storage and warehouse services other than those in ports (CPC 742**) Excluding services for agricultural, fishery and livestock products. | 1) Unbound 2) None 3) Licenses are granted only to international shipping companies. 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound 2) Unbound 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) Unbound 2) None 3) Cargoes are confined to containerized cargoes to be exported or imported. 4) Unbound except as indicated in the Horizontal Commitments section. 1) None 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -1934,7 +1934,7 @@ F. Road Transport Services Transportation of containerized freight excluding cab
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 I. Other Transport Services COMBINED TRANSPORT SERVICES Freight forwarding for rail transport37 | 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. | 1) Unbound 2) None 3) None 4) Unbound except as indicated in the Horizontal Commitments section. |
 
@@ -2038,7 +2038,7 @@ ICELAND - SCHEDULE OF COMMITMENTS REFERRED TO IN ARTICLE 3.16
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 I. HORIZONTAL COMMITMENTS
 
@@ -2048,7 +2048,7 @@ ALL SECTORS INCLUDED IN THIS SCHEDULE | 3) All foreign currency transfers must b
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | Non-residents cannot conclude an agreement on real-estate lease without the permission of the Ministry of Justice if the lease is for a period exceeding three years and not for use in conducting its normal business activities | At least one of the auditors of an Icelandic limited liability company must be a resident in Iceland or a competent resident CPA company |
 
@@ -2058,7 +2058,7 @@ All sectors: Movement of personnel | Temporary entry of service providers | Non-
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | Managers: persons who direct the Organization covered by the agreement or its department and are in a senior level responsible of the service providing functions of the organization by supervising and controlling and having also authority to hire and fire personnel or recommend such and other personnel actions. Specialists: persons within the organization who possess knowledge at an advanced level of expertise or otherwise essential or proprietal to the organization's service, research equipment, techniques or management. | |
 
@@ -2066,7 +2066,7 @@ All sectors: Subsidies (The issue of a definition of subsidies remains to be det
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 II. SECTOR SPECIFIC COMMITMENTS
 
@@ -2076,7 +2076,7 @@ II. SECTOR SPECIFIC COMMITMENTS
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (c) Taxation services (CPC 863) (d) Architectural services (CPC 8671) (e) Engineering services (CPC 8672) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None |
 
@@ -2084,13 +2084,13 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (i) Veterinary services (CPC 932) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. Number of veterinarians in rural districts is limited. | 1) None 2) None 3) Ability in the Icelandic language required. 4) Ability in the Icelandic language required. |
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 B. Computer and Related Services (a) Consultancy services related to the installation of computer hardware (CPC 841) (b) Software development (including software implementation) CPC 842) (c) Data processing services (CPC 843) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None 1) Concession needed if personal-data is to be processed outside Icelandic jurisdiction 2) None 3) None 4) None |
 
@@ -2098,7 +2098,7 @@ B. Computer and Related Services (a) Consultancy services related to the install
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (e) Other - Maintenance and repair services of office machinery and equipment including computers (CPC 845) - Other computer services (CPC 849) C. Research and development Services | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) Concession needed if personal-data is to be processed outside Icelandic jurisdiction 2) None 3) None 4) None |
 
@@ -2106,7 +2106,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (c) Interdisciplinary R&D services (CPC 853) D. Real Estate Services (a) Real estate services involving own or leased property (CPC 821) (b) On a Fee or Contract basis (CPC 822) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) Deposits or liability insurance to cover loss caused to clients. All licenses to provide services on sales of real estate are personal authorizations. 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) Deposits or liability insurance to cover loss caused to clients. All licences to provide services on sales of real-estate are personal authorization. 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None 1) None 2) None 3),4) Condition of one year previous residency in order to obtain licence to provide services in residential building and land sales, and other related intermediary services for purchase and sale of real-estate 1) None 2) None 3),4) Condition of one year previous residency in order to obtain licence to provide services in residential building and land sales, and other related intermediary services for purchase and sale of real-estate |
 
@@ -2114,7 +2114,7 @@ E. Rental/Leasing Services without Operators | 1) None 2) None 3) Leasing servic
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (a) Relating to ships (CPC 83103) | 1) None 2) None 3) To be registered in the ship register the ship must be owned by Icelandic natural or juridical persons who are resident in Iceland. Further nationality restrictions on fishing vessels. 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None |
 
@@ -2122,7 +2122,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (e) Other (CPC 832) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None |
 
@@ -2130,7 +2130,7 @@ F. Other Business Services (a) Advertising services (CPC 871) (b) Market researc
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (e) Technical testing and analysis services (CPC 8676) (f) Services incidental to agriculture, hunting and forestry (CPC 881) (i) Services incidental to manufacturing (CPC 884 + 885 /except for 88442) (k) Placement and supply services of personnel (CPC 872) (m) Related scientific and technical consulting services (CPC 8675) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None |
 
@@ -2138,7 +2138,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (o) Building-cleaning services (CPC 874) (p) Photographic services (CPC 875) (q) Packaging services (CPC 876) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None |
 
@@ -2146,7 +2146,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 2. COMMUNICATION SERVICES C. Telecommunication Services (a) Voice telephony (b) Packet-switched data transmission services (c) Circuit-switched data transmission services (d) Telex services (e) Telegraph services (f) Facsimile services (g) Leased circuit services (o) Other - Mobile and personal communications services and systems Value-added services1 Electronic mail, Voice mail, On- line information and Data Base Retrieval, EDI, Code and Protocol Conversion | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) None |
 
@@ -2154,7 +2154,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 3. CONSTRUCTION AND RELATED ENGINEERING SERVICES A. General Construction Work for Buildings (CPC 512) B. General Construction Work for Civil Engineering (CPC 513) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None |
 
@@ -2162,7 +2162,7 @@ C. Installation and Assembly Work (CPC 514+516) D. Building Completion and Finis
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 A. Commissions Agents' Services (CPC 621) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None |
 
@@ -2170,7 +2170,7 @@ B. Wholesale Trade Services (CPC 622) C. Retailing Services (CPC 631+632 6111 + 
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 6. ENVIRONMENTAL SERVICES A. Sewage Services (CPC 9401) B. Refuse Disposal Waste (CPC 9402) C. Sanitation and Similar Services (CPC 9403) | 1) Unbound* 2) None 3) Environmental operation license required 4) Unbound except as indicated in the horizontal section 1) Unbound* 2) None 3 Environmental operating license required 4) Unbound except as indicated in the horizontal section 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) Unbound* 2) None 3) None 4) None 1) Unbound* 2) None 3) None 4) None 1) Unbound* 2) None 3) None 4) None |
 
@@ -2180,7 +2180,7 @@ D. Other (CPC 9409) | 1) Unbound* 2) None 3) Environmental operating license req
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 7. FINANCIAL SERVICES (i) Iceland undertakes commitments on financial services in accordance with the "Understanding on Commitments in Financial Services" (the Understanding). (ii) Market access commitments with respect to modes 1) and 2) and bound in this Schedule to the extent of the obligations in B.3 and B.4 of the Understanding.
 
@@ -2190,19 +2190,19 @@ A. Insurance and Insurance related Services | 1) The supply of direct insurance 
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 B. Banking and Other Financial Services (excluding insurance) | Any investor, whether resident or non- resident, who acquires or intends to acquire a qualifying holding in an insurance undertaking must give advance notice to the Financial Supervisory Authority. The Authority may refuse the acquisition or the exercise of ownership if it believes that the acquisition will affect the sound functioning of the enterprise. 4) Unbound except as indicated in the horizontal section. 1) None 2) None 3) Credit institutions and undertakings engaged in securities services established in a non-EEA Member State or an EFTA Member State can establish a branch or a representative office, subject to authorization by the Financial Supervisory Authority, FME. | Branch offices of non-EEA insurance undertakings must be managed by a resident agent. Insurance brokers must be resident in Iceland or citizens or legal entities of another EEA Member State or an EFTA Member State residing in an EEA Member State or an EFTA Member State. The Minister of Commerce may grant exemptions from this requirement. 4) None 1) Domestic financial institutions shall inform the Central Bank of Iceland of the balances of service providers' accounts held by non- residents. 2) None 3) A founder of a credit institution shall be a natural or legal person resident in Iceland. The Minister of Commerce can grant exemptions from this requirement. Citizens and legal persons of other EEA and EFTA Member States are exempted from the residency requirement |
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | Credit institutions and undertakings engaged in securities services can only be established as companies with limited liability. Commercial banks and savings banks have exclusive rights to accept deposits and other repayable funds from the public. Public issue of securities shall be conducted by securities undertakings or other parties authorized to provide such services. 4) Unbound except as indicated in the horizontal section. | Managers and the majority of the board members of credit institutions and undertakings engaged in securities services and UCITS shall be resident in Iceland. Citizens of other EEA and EFTA Member States are exempted from the residency requirement. The Minister of Commerce may grant citizens of non-EEA Member States or non-EFTA Member States the same exemptions. Service providers shall inform the Ministry of Commerce of investments made by non- residents in business enterprises in Iceland and the Central Bank of Iceland of investments made by non-residents in securities in Iceland. 4) None |
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 9. TOURISM AND TRAVEL RELATED SERVICES A. Hotels and Restaurants (including catering) (CPC 641- 643) B. Travel Agencies and Tour Operators (CPC 7471) C. Tourist Guides Services (CPC 7472) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) Deposits or liability insurance to cover loss caused to clients due to bankruptcy 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) Condition of licenses is one year previous residency 4) Condition of licenses is one year previous residency 1) None 2) None 3),4) Condition of licenses is one year previous residency of the manager 1) None 2) None 3) None 4) The right to exercise the profession is reserved for resident tourist guides. Non- resident tourist guides may be granted temporary work permit on ad hoc basis. |
 
@@ -2210,7 +2210,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 A. Entertainment Services (including theatre, live bands and circus services) (CPC 9619) B. News Agency Services (CPC 962) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1),2),3) None other than access to management functions is subject to discretionary authorizations by competent authorities 4) Condition of residency for the editor of a paper or magazine. Unbound except as indicated in the horizontal section | 1) None 2) None 3) Targeted financial support to specific local, regional or national activities. 4) None 1) None 2) None 3) None 4) None |
 
@@ -2218,13 +2218,13 @@ C. Libraries, Archives, Museums and other Cultural Service (CPC 963) D. Sporting
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 11. TRANSPORT SERVICES A. Maritime Transport Services International transport (freight and passengers) CPC 7211 and 7212 including Cabotage transport 1). | 1) None 2) None 3)(a) Establishment of a registered company for the purpose of operating a fleet under Icelandic flag: Unbound except as indicated in the horizontal section. (b) Other forms of commercial presence 2): None. 4)(a) Ships' crew: Unbound except as indicated in the horizontal section. (b) Key personnel employed in relation to a commercial presence as defined under mode 3(b) above: Unbound except as indicated in the horizontal section. | 1) None 2) None 3)(a) Unbound (b) None 4)(a) Unbound (b) Unbound |
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 Maritime Auxiliary Services - Maritime Cargo Handling Services 3) - Storage and Warehousing Services (CPC 742); Customs Clearance Services 4); Container Station and Depot 5) - Maritime Agency Services 6); Freight Forwarding Services 7) | 1) None 2) None 3) None 4) Unbound, except as indicated in the horizontal section 1) Unbound* 2) None 3) None 4) Unbound, except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound, except as indicated in the horizontal section | 1) None 2) None 3) None 4) None 1) Unbound* 2) None 3) None 4) None 1) None 2) None 3) None 4) None |
 
@@ -2234,19 +2234,19 @@ Maritime Auxiliary Services - Maritime Cargo Handling Services 3) - Storage and 
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 Auxiliary Services as required by Maritime Transport Operators: | | | The following services are made available to international maritime transport suppliers on reasonable and non-discriminatory terms and conditions: 1. Pilotage 2. Towing and tug assistance 3. Provisioning, fuelling, watering 4. Garbage collecting, ballast waste disposal 5. Port Captain’s services 6. Navigation aids 7. Shore-based operational services essential to ship operations, incl. communications, water, electrical supplies 8. Emergency repair facilities 9. Anchorage, berth, berthing services 10. Container handling, storage and warehousing, freight transport.
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | | | Where road, coastal shipping and related auxiliary services are not otherwise fully covered in this schedule, a multimodal transport operator shall have the ability to rent, hire or charter trucks and related equipment for the purpose of inland forwarding of international cargoes carried by sea, or have access to and use of such multimodal activities for the purpose of providing multimodal transport services.
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 C. Air Transport Services Maintenance and repair of aircraft and parts thereof Sales and marketing | 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) Unbound* 2) None 3) None 4) None 1) None 2) None 3) None 4) None |
 
@@ -2256,7 +2256,7 @@ Computer Reservations System F. Road Transport Services | 1) None 2) None 3) Non
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (a) Passenger transportation (CPC 7121 + 7122) | 1) None 2) None 3) Authorization required for commercial land transport services. Numerical quotas may be imposed as well as exclusive licenses for certain areas or routes. 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) None |
 
@@ -2264,7 +2264,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 H. Services auxiliary to all modes of transport (b) Storage and warehousing services (CPC 742) (c) Freight transport agency services (CPC 748) d) Other (CPC 749) | 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) Unbound* 2) None 3) None 4) None 1) None 2) None 3) None 4) None 1) None 2) None 3) None 4) None |
 
@@ -2324,7 +2324,7 @@ LIECHTENSTEIN – SCHEDULE OF SPECIFIC COMMITMENTS REFERRED TO IN ARTICLE 3.16
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 - The level of commitments in a particular sector shall not be construed to supersede the level of commitments taken with respect to any other services sector to which such service is an input or to which it is otherwise related. - CPC numbers indicated in square brackets are references to the UN Provisional Central Product Classification (Statistical Papers Series M No. 77, Provisional Central Product Classification, Department of International Economics and Social Affairs, Statistical Office of the United Nations, New York, 1991).
 
@@ -2342,31 +2342,31 @@ services sectors are listed in Part II.
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | 2) None 3) The establishment of a commercial presence by a juridical person (including branches) is subject to the requirement that no objection for reasons of national economy (balanced proportion of national and foreign capital; balanced ratio of foreigners in comparison with the number of resident population; balanced ratio of total number of jobs in the economy in comparison with the number of the resident population; balanced geographic situation; balanced development of the national economy, between and within the sectors) exists. | Treatment less favourable may be accorded to subsidiaries of third countries having only their registered office in the territory of an EEA Member State unless they show that they possess an effective and continuous link with the economy of one of the EEA Member States. 2) None except unbound for subsidies, tax incentives and tax credits 3) None except for the following: The establishment of a commercial presence by an individual is subject to the requirement of prior residence during a certain period of time and of permanent domicile in Liechtenstein. The establishment of a commercial presence by a juridical person (including branches) is subject to the following requirements: At least one of the managers has to fulfil the requirements of prior residence during a certain period of time and of permanent domicile in Liechtenstein. The majority of the administrators (authorized to manage and represent the juridical person) must be resident in Liechtenstein and have either to be Liechtenstein citizens or have prior residence during a certain period of time in Liechtenstein. The general and the limited partnership have to fulfil the same conditions as corporations with limited liability (juridical person). In addition the majority of the associates have to be Liechtenstein citizens or to have prior residence during a certain period of time in Liechtenstein. |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | | The Liechtenstein company law does not prohibit joint stock companies from foreseeing in their articles of incorporation the preclusion or limitation of the transfer of registered shares Treatment accorded to subsidiaries of third- country companies formed in accordance with the law of an EEA Member State and having registered office, central administration or principal place of business within an EEA Member State is not extended to branches or agencies established in an EEA Member State by a third-country company. Treatment less favourable may be accorded to subsidiaries of third countries having only their registered office in the territory of an EEA Member State unless they show that they possess an effective and continuous link with the economy of one of the EEA Member States. All acquisitions of real estate are subject to authorization. Such authorization is granted only if an actual and proven requirement for living or business purposes is given and a certain period of residence has been completed. Non-residents are excluded from the acquisition of real estate. |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | 4) Unbound except for measures concerning the entry and temporary stay of natural persons (hereafter persons) falling within the categories, as defined in paragraph I below, and subject to the following limitations and conditions and to the limitations and conditions on national treatment set out under the national treatment column: Entry and stay of foreign services suppliers in Liechtenstein is subject to authorization (requirement of residency permit and work permit). Authorization is granted subject to measures fixing overall numbers of work permits allocated. For essential personnel as defined in paragraph I below, the period of stay is limited to a period of three years. Persons staying in or entering Liechtenstein with an open-ended or extendable residence permit based on an employment contract not limited in time for Liechtenstein are not considered as persons residing in or entering Liechtenstein for the purpose of temporary stay or temporary employment in Liechtenstein. | 4) Unbound except for measures concerning the categories of natural persons referred to in the market access column and subject to the following limitations and conditions: working conditions prevailing in the branch and the place of activity provided by law and/or collective agreement (with respect to remuneration, working hours, etc.), measures limiting professional mobility, regulations related to statutory systems of social security and public retirement plans (with respect to qualifying period, residency requirement, etc.) and all other provisions of the legislation relating to immigration, entry, stay and work. The enterprise employing such persons shall cooperate, upon request, with the authorities in charge of the enforcement of these measures. |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | I. Essential persons transferred to Liechtenstein within a specific business or company (intra-corporate transferees) Are considered as essential those persons - defined in detail below - who are employees of a business or company of a Party hereafter enterprise) providing services in Liechtenstein through a branch or subsidiary established in Liechtenstein and who have been beforehand employees of their enterprise outside Liechtenstein for a period of not less than one year immediately preceding their application for admission: a) Executives and senior managers: persons who primarily direct the enterprise or one of its departments and who receive only general supervision or direction from high-level executives, the board of directors or the stockholders of the enterprise. Executives and senior managers would not directly perform tasks related to the actual supply of services of the enterprise. b) Specialists: highly qualified persons who, within an enterprise, are essential for the supply of a specific service by reason of their knowledge at an advanced level of expertise in the field of services, research equipment, techniques or management of the enterprise. | |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 PART II. SECTOR-SPECIFIC COMMITMENTS
 
@@ -2376,7 +2376,7 @@ b) Accounting, auditing and bookkeeping services - Accounting and auditing servi
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 - Bookkeeping services, except tax returns (CPC 8622) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2384,7 +2384,7 @@ c) Taxation services (CPC 863) d) Architectural services (CPC 8671) | 1) None 2)
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 e) Engineering services (CPC 8672) f) Integrated engineering services (CPC 8673) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) Liechtenstein nationality necessary for survey activities for official public purposes2 (however, foreign surveyors can work under the responsibility of a licensed Liechtenstein surveyor). 2) None 3) Liechtenstein nationality necessary for survey activities for official public purposes (however, foreign surveyors can work under the responsibility of a licensed Liechtenstein surveyor). 4) Unbound except as indicated in Part I; Liechtenstein nationality necessary for survey activities for official public purposes (however, foreign surveyors can work under the responsibility of a licensed Liechtenstein surveyor). 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2392,7 +2392,7 @@ e) Engineering services (CPC 8672) f) Integrated engineering services (CPC 8673)
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 g) Urban planning and landscape architectural services (CPC 8674) B. Computer and Related Services (CPC 841 - CPC 845, CPC 8491) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2400,7 +2400,7 @@ C. Research and Development Services Excluding projects financed in whole or in 
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 b) R&D services on social sciences (part of CPC 852) c) Interdisciplinary R&D sciences (part of CPC 853) E. Rental/Leasing Services without Operators c) Relating to other transport equipment (CPC 83101 + CPC 83102 + CPC 83105) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2408,7 +2408,7 @@ d) Relating to other machinery and equipment (CPC 83106 - CPC 83109) | 1) None 2
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 F. Other Business Services a) Advertising services - Advertising services (including direct mail advertising), excluding outdoor advertising and excluding advertising for goods subject to import authorization and excluding pharmaceutical products, alcohol, tobacco, toxics, explosives, weapons and ammunition (part of CPC 8711 + part of CPC 8712) b) Market research and public opinion polling services (CPC 864) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2416,7 +2416,7 @@ c) Management consulting services (CPC 865) | 1) None 2) None 3) None 4) Unbound
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 d) Services related to management consulting (CPC 866) e) Technical testing and analysis services (CPC 8676) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2424,7 +2424,7 @@ f) Services incidental to agriculture, hunting and forestry - Consulting service
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 g) Services incidental to fishing - Consulting services relating to fishing (part of CPC 882) h) Services incidental to mining - Services incidental to mining, excluding prospection, surveying, exploration and exploitation (part of CPC 883 + part of CPC 5115) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2432,7 +2432,7 @@ i) Services incidental to manufacturing - Consulting services relating to manufa
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 m) Related scientific and technical consulting services - Related scientific and technical consulting, excluding prospection, surveying, exploration and exploitation (part of CPC 8675) n) Maintenance and repair of equipment (not including maritime vessels, aircraft or other transport equipment) (CPC 633 + CPC 8861-CPC 8866) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) Unbound due to lack of technical feasibility 2) None 3) None 4) Unbound except as indicated in Part I; commercial presence in Liechtenstein required for subsector CPC 633 | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) Unbound due to lack of technical feasibility 2) None 3) None 4) Unbound except as indicated in Part I; commercial presence in Liechtenstein required for subsector CPC 633 |
 
@@ -2440,7 +2440,7 @@ o) Building-cleaning services - Building-cleaning services (CPC 874 except CPC 8
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 p) Photographic services (CPC 875) q) Packaging services (CPC 876) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) Unbound due to lack of technical feasibility 2) None 3) None 4) Unbound except as indicated in Part I; commercial presence in Liechtenstein required for subsector CPC 633. | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) Unbound due to lack of technical feasibility 2) None 3) None 4) Unbound except as indicated in Part I; commercial presence in Liechtenstein required for subsector CPC 633. |
 
@@ -2450,7 +2450,7 @@ Telecommunication Services are the transport of electromagnetic signals - sound,
 
 3 Broadcasting is defined as the uninterrupted chain of transmission required for the distribution of TV and radio programme signals to the general public, but does not cover contribution links between operators.
 
-Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons Sector or Subsector Limitations on Market Access Limitations on National Treatment Additional Commitments Basic Telecummunication
+Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons Sector or Sub-sector Limitations on Market Access Limitations on National Treatment Additional Commitments Basic Telecummunication
 
 Services
 
@@ -2474,31 +2474,31 @@ Services
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (c) Circuit-switched data transmission (part of CPC 7523) (d) Telex services (CPC 7523) (e) Telegraph services (CPC 7522) (f) Facsimile services (CPC 7521 + 7529) (g) Private leased circuit services (CPC 7522 + 7523) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 Enhanced/value-added telecommunication services (h) Electronic mail (part of CPC 7523) (i) Voice mail (part of CPC 7523) (j) Online information and data base retrieval (part of CPC 7523) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (k) Electronic data interchange (EDI) (part of CPC 7523) (l) Enhanced/value-added facsimile services (part of CPC 7523) (m) Code and protocol conversion (n) Online information and/or data processing (part of CPC 843) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (o) Other - Videotext - Enhanced/value-added services based on licensed wireless networks including enhanced/value- added paging services, except for voice transmission 4. DISTRIBUTION SERVICES A. Commission agents' services - Commission agents' services, excluding services related to goods subject to import authorization, to pharmaceutical products, toxics, explosives, weapons and ammunition, and precious metals (part of CPC 6211) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 B. Wholesale trade services - Wholesale trade services, excluding services related to goods subject to import authorization, to pharmaceutical products, toxics, explosives, weapons and ammunition, and precious metals (part of CPC 622) C. Retailing services - Retailing services, excluding services related to goods subject to import authorization, to pharmaceutical products, toxics, explosives, weapons and ammunition, and precious metals; not covered is retailing through mobile sales unit (part of CPC 631 + part of CPC 632 + part of CPC 6111 + part of CPC 6113 + part of CPC 6121)4 | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I; commercial presence in Liechtenstein required | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I; commercial presence in Liechtenstein required |
 
@@ -2506,7 +2506,7 @@ B. Wholesale trade services - Wholesale trade services, excluding services relat
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 D. Franchising (CPC 8929) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2514,7 +2514,7 @@ D. Franchising (CPC 8929) | 1) None 2) None 3) None 4) Unbound except as indicat
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 C. Higher Education Services (part of CPC 923) | 1) None 2) None 3) Foreigners may establish commercial presence only when organized as juridical persons according to Liechtenstein law 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2522,7 +2522,7 @@ D. Adult Education Services (part of CPC 924) 6. ENVIRONMENTAL SERVICES Excludin
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 B. Refuse disposal services (CPC 9402) | 1) Unbound due to lack of technical feasibility 2) None 3) None; unbound for garbage dump 4) Unbound except as indicated in Part I; commercial presence in Liechtenstein required | 1) Unbound due to lack of technical feasibility 2) None 3) None 4) Unbound except as indicated in Part I; commercial presence in Liechtenstein required |
 
@@ -2534,7 +2534,7 @@ Insurance and insurance related services | 1) Establishment of a commercial pres
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | 2) None | 2) None |
 
@@ -2544,19 +2544,19 @@ Banking and other financial services (excluding insurance) | 3) Insurance compan
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 9. TOURISM AND TRAVEL RELATED SERVICES A. Hotels and restaurants (incl. catering) (CPC 641-CPC 643) | 3) Banks and financial companies must be organized in the form of a limited company Financial institutions other than banks and financial companies according to the Liechtenstein Banking and Companies Act are subject to the following licensing requirements: foreign equity ceiling of 49 per cent; foreign voting rights may not exceed 49 per cent; at least one member of the administrative body authorized to manage and represent must be a Liechtenstein citizen domiciled in Liechtenstein, be in possession of the professional licence to act as an auditor or trustee and must work full-time for the juridical person 4) Unbound except as indicated in Part I 1) Unbound due to lack of technical feasibility, except none for catering (CPC 6423) 2) None 3) None 4) Unbound except as indicated in Part I | 3) One member of the board of directors and the administrators must have domicile in Liechtenstein. They must be duly authorized to fully represent their company. Commercial presence of foreign financial institutions is subject to licensing requirements relating to the name of firm, duties toward the Swiss national bank and regulations on financial institutions in the country of origin 4) Unbound except as indicated in Part I 1) Unbound due to lack of technical feasibility, except none for catering (CPC 6423) 2) None 3) None 4) Unbound except as indicated in Part I |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 B. Travel agencies and tour operators services (CPC 7471) C. Tourist guides services (CPC 7472) 10. RECREATIONAL, CULTURAL AND SPORTING SERVICES (other than audiovisual services) B. News agency services (CPC 962) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) Unbound due to lack of technical feasibility 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) Unbound due to lack of technical feasibility 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 D. Sporting and other recreational services - Sporting services (CPC 9641) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2564,7 +2564,7 @@ D. Sporting and other recreational services - Sporting services (CPC 9641) | 1) 
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 c) Rental of commercial vehicles with operator (CPC 7124) | 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2572,7 +2572,7 @@ d) Maintenance and repair of road transport equipment (CPC 6112 + CPC 8867) H. S
 
 Modes of supply: (1) Cross-border (2) Consumption abroad (3) Commercial presence (4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 b) Storage and warehouse services (CPC 742) c) Freight transport agency services (CPC 748) d) Other auxiliary transport services, excluding local pick up and delivery (part of CPC 749) | 1) Unbound due to lack of technical feasibility 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I | 1) Unbound due to lack of technical feasibility 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I 1) None 2) None 3) None 4) Unbound except as indicated in Part I |
 
@@ -2584,7 +2584,7 @@ NORWAY - SCHEDULE OF SPECIFIC COMMITMENTS REFERRED TO IN ARTICLE 3.16
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 I. HORIZONTAL COMMITMENTS
 
@@ -2592,25 +2592,25 @@ ALL SECTORS INCLUDED IN THIS SCHEDULE All sectors: Establishment - General autho
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 All sectors: Formation of legal entity - limited liability company, foundation All sectors: Subsidies (The issue of a definition of subsidies remains to be determined in the context of negotiations under Article XV of the GATS) All sectors: Movement of personnel | 3) None 1) Unbound 2) Unbound 3) None 4) None 4) Unbound, except for the temporary presence and without requiring compliance with an economic needs test of categories A, B and C below: A. Managers and executives, specialists as intra- corporate transferees, provided that the service supplier is the corporation to which these are attached. Temporary entry, stay and work limited to a four year period. Executives/managers - persons working in a senior position within a juridical person, who primarily direct the management of the establishment, receiving general supervision or direction principally from the board of directors or stockholders of the business or their equivalent, including: | 3) The general manager in a joint stock company, and at least half of the members of the board of directors, and of the corporate assembly must be residents of Norway, unless the Ministry of Trade and Industry grants exemptions in each individual case. These requirements do not apply to citizens of states which are parties to the EEA agreement if they are residents of such a state. 1) Unbound 2) Unbound 3) Eligibility for subsidies may be limited to juridical persons established in Norway. Unbound for research and development subsidies and for education services leading to the conferring of State recognized exams and/or degrees 4) Subsidies available to natural persons may be limited to Norwegian citizens 4) Unbound except for measures concerning the categories of natural persons referred to in the market access column. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 - directing the establishment or a department or subdivision of the establishment; - supervising and controlling the work of other supervisory, professional or managerial employees; - having the authority personally to hire and fire or recommend hiring, firing or other personnel actions. Specialists - persons working within a juridical person who possess uncommon knowledge essential to the establishment's service, research equipment, techniques or management. In assessing such knowledge, account will be taken not only of the knowledge specific to the establishment, but also whether the person has a high level of qualification referring to a type of work or trade requiring specific technical knowledge, including membership in an accredited profession. B. Business visitors. Temporary entry, stay and work limited to a three month period Business visitors - a) persons who are representatives of a service supplier and are seeking temporary entry for the purpose of negotiating for the sale of services or entering into agreements to sell services for that service supplier, where those representatives will not be engaged in making direct sales to the general public or in supplying services themselves.
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | b) persons working in a senior position, as defined above, within a juridical person, who are responsible for the setting up in Norway of a commercial presence of a service supplier of a Party when: - the representatives are not engaged in making direct sales or supplying services, and - the service supplier has no other representative, branch or subsidiary in Norway. C. Temporary presence of natural persons providing services without being employed by a juridical person who has commercial presence in Norway. Access is subject to the following conditions: - The temporary entry and stay shall be limited to three months in any twelve-month period or for the duration of the contract, whatever is less. - The commitment relates only to the service activity which is the subject of the contract. It does not entitle to exercise the profession as such. - A work permit must be obtained. A work permit must be issued to a natural person who is considered to be a higher-level skilled worker or to have special qualifications. During his/her stay in Norway, the natural person will have to be employed by the recipient of the service. The competence of the natural person must be deemed necessary for the recipient of the service. If it is apparent that there will be a permanent need for such labour, or if during the last six months a permit has been issued for the performance of the same kind of work for the same recipient of the service, a permit shall not be granted. | |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | - All requirements regarding entry, stay, wages, working conditions and social security benefits shall continue to apply. | |
 
@@ -2620,31 +2620,31 @@ II. SECTOR SPECIFIC COMMITMENTS
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 - Accounting and bookkeeping services (c) Taxation services (CPC 863) (d) Architectural services (CPC 8671) (e) Engineering services (CPC 8672) (f) Integrated engineering services (CPC 8673) | 1) Accounting shall take place in Norway. The King may decide that accounting takes place abroad. 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. For authorized accountants, permanent residence in Norway required, and a minimum of 2 years practice in Norway during the 5 preceding years. 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | The supply by Korean architects through joint contracts with architects who are licensed in Norway is allowed.
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (g) Urban planning and landscape architectural services (CPC 8674) (h) Medical and dental services (CPC 9312) (i) Veterinary services (CPC 932) (j) Deliveries and related services, nursing services, physiotherapeutic and para- medical services (CPC 93191) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) Must speak Norwegian and have passed certain national exams in different areas. Foreign exams giving equivalent competence may be recognized. 4) Unbound except as indicated in the horizontal section. As 3). 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. Foreign exams giving equivalent competence may be recognized. 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. Must speak Norwegian and have passed certain national exams in different areas. Foreign exams giving equivalent competence may be recognized. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 B. Computer and Related Services (a) Consultancy services related to the installation of computer hardware (CPC 841) (b) Software implementation services (CPC 842) (c) Data processing services (CPC 843) (d) Data base services (CPC 844) (e) Maintenance and repair services for office equipment including computers and other computer services (CPC 845, CPC 849) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 C. Research and Development Services (b) R&D services on social sciences and humanities (CPC 852) D. Real Estate Services (b) Real Estate Services on a fee or contract basis (CPC 822) - Real estate agency - Real estate agent | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section. Upon request, education/examination from abroad may be accepted. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section. Upon request, education/examination from abroad may be accepted. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 E. Rental/Leasing Services without Operators a), b), c) Relating to ships1, aircraft, other transport equipment (CPC 83102, CPC 83103, CPC 83104, CPC 83105) (c) Car-hiring (CPC 83101) (d) Relating to other machinery and equipment (CPC 83106-83109) F. Other Business Services (a) Advertising services (CPC 871) | 1) None 2) None 3) None other than: Aircrafts: to be registered in the aircraft register of Norway, the aircraft must be owned either by Norwegian natural persons or by Norwegian juridical persons. 4) Unbound except as indicated in the horizontal section 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
@@ -2652,13 +2652,13 @@ E. Rental/Leasing Services without Operators a), b), c) Relating to ships1, airc
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (b) Market research and public opinion polling services (CPC 864) (c),(d) Management and administrative services (including management, consultancy) (CPC 865, CPC 866) (e) Technical testing and analysis services (CPC 8676), except for public services functions such as statutory classification required for ships and floating vessels registered in NIS and NOR. (f) Advisory and consulting services related to agriculture, hunting and forestry (concerned parts of CPC 881) (g) Advisory and consulting services related to fishing (concerned parts of CPC 882) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (h) Services incidental to mining (CPC 883 + 5115) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
@@ -2666,7 +2666,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (m) Related scientific and technical consulting services (CPC 8675) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
@@ -2676,7 +2676,7 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 (r) Printing and publishing (CPC 88442) (s) Convention services (CPC 87909) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
@@ -2684,19 +2684,19 @@ Sector or Subsector | Limitations on Market Access | Limitations on National Tre
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 2. COMMUNICATION SERVICES B. Courier Services (CPC 7512) C. Telecommunication Services (a) Voice telephony (b) Packet-switched data transmission services (c) Circuit-switched data transmission (d) Telex services (e) Telegraph services (f) Facsimile services (g) Leased circuit services (o) Other - Mobile and personal communications services and systems - Value-added services (excludes voice telephony, telegraph and telex, packet- and circuit-switched data services, mobile radio telephony, paging and satellite services) | 1) None 2) None 3) No limitations except as specified for transportation services 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in horizontal commitments 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in horizontal commitments 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 3. CONSTRUCTION AND RELATED ENGINEERING SERVICES A. General Construction Work for Buildings (CPC 512) B. General Construction Work for Civil Engineering (CPC 513) C. Installation and Assembly Work (CPC 514, CPC 516) D. Building Completion and Finishing Work (CPC 517) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 5) 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. For electrical work, plumbing and water sanitation, foreign exams giving equivalent competence may be recognized on a case by case basis. 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 E. Other - Pre-erection work at construction sites (CPC 511) - Special trade construction work (CPC 515) - Renting services relating to equipment for construction/demolition of buildings/civil engineering works, with operator (CPC 518) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. |
 
@@ -2704,7 +2704,7 @@ E. Other - Pre-erection work at construction sites (CPC 511) - Special trade con
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 C. Retailing Services (CPC 631+632+6111+ 6113+6121) (Trade in pharmaceutical products, alcohol and arms exempted) - Retail sales of electricity D. Franchising (CPC 8929) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
@@ -2712,13 +2712,13 @@ C. Retailing Services (CPC 631+632+6111+ 6113+6121) (Trade in pharmaceutical pro
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 5. EDUCATION SERVICES Educational services leading to the conferring of State recognized exams and/or degrees - Primary and lower secondary education services - Upper secondary education services - Higher education services - Adult education Educational services not leading to the conferring of State recognized exams and/or degrees | 1) As 3) 2) None 3) Primary and secondary education are public service functions. Authorization may be given to foundations and other legal entities to offer additional parallel or specialized education. 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section. Teaching qualifications from abroad may be recognized, and an exam must be passed. 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 6. ENVIRONMENTAL SERVICES With the exemption of public service functions whether owned and operated or contracted out by local, regional or central government.
 
@@ -2726,7 +2726,7 @@ A. Wastewater management (CPC 9401) B. Solid/Hazardous waste management. - Refus
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 E. Noise & vibration abatement - Noise abatement services (CPC 94050) F. Protection of biodiversity and landscape - Nature and landscape protection services (part of CPC 9460) G. Other environmental & ancillary services - Other environmental protection services not classified elsewhere (CPC 94090) | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
@@ -2736,25 +2736,25 @@ i. Norway undertakes commitments on financial services in accordance with the "U
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 A. Insurance and Insurance- Related Services | 1) In addition to the services listed in paragraph B.3 (a) of the Understanding, non-resident insurance companies may supply insurance related to passenger vessels (including cruise vessels), ocean-going fishing vessels, offshore exploration or insurance contracts regarding domestic companies with an activity of at least 10-man-years or annual sales above a certain threshold. As of 2005 this threshold is set at NOK 50 million. Non-resident insurance companies must supply the services listed above and in paragraph B.3(a) of the Understanding through an insurance broker authorized in Norway. 2) None | 1) None 2) None |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | 3) No single or coordinated group of investors may acquire or hold more than 10 per cent of the share capital in a Norwegian insurance company. A foreign or Norwegian financial institution may however, subject to approval acquire and hold up to 25 per cent of such shares when this is part of a strategic alliance agreement. The Ministry of Finance and Customs may in special circumstances make exemptions from these limitations on single investor ownership. Notwithstanding the foregoing, foreign insurance companies may establish partly or wholly owned subsidiaries in Norway. The other owners of such partly owned subsidiaries must be foreign or Norwegian financial institutions. For subsidiaries or branches of financial institutions not incorporated within the European Economic Area, a separation requirements applies between life insurance, non-life insurance and credit risk insurance. Insurance companies incorporated in Norway must be organized as joint stock companies or mutual insurance companies. Insurance brokerage firms incorporated in Norway must be organized as joint stock companies. 4) Unbound except as indicated in the horizontal section. | 3) For mutual insurance companies the manager, at least half the members of the board of directors and half the members of the corporate assembly must be permanent residents of Norway. This requirement does not apply to citizens of a state within the European Economic Area when residing in such state. The Ministry of Industry and Trade may grant exemptions from these rules. 4) Unbound except as indicated in the horizontal section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 B. Banking and Other Financial Services (excluding insurance) | 1) None. 2) None. 3) No single or coordinated group of investors may acquire or hold more than 10 per cent of the share capital of commercial banks, central securities depositories or financing undertakings, or more than 10 per cent of the equity certificates of savings banks. A foreign or Norwegian financial institution may, however, subject to approval acquire and hold up to 25 per cent of such shares, except for clearing houses, or equity certificates when this is part of a strategic alliance agreement. In addition, the Ministry of Finance and Customs may in special circumstances make exemptions from these limitations on single investor ownership in such institutions. Notwithstanding the foregoing, foreign banks and financing undertakings may establish partly or wholly owned subsidiaries in Norway. The other owners of such partly owned subsidiaries must be banks or financial institutions respectively. Commercial banks, central securities depositories, securities firms and management companies for collective investment funds incorporated in Norway must be organized as joint stock companies. 4) Unbound except as indicated in the horizontal section. | 1) None. 2) None. 3) None In savings banks and financing undertakings which are not organized as joint stock companies, the members of decision-making bodies must be citizens of states within the European Economic Area and permanently residing in such states. The Ministry of Finance and Customs may grant exemptions from these rules. 4) Unbound except as indicated in the horizontal section. |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 9. TOURISM AND TRAVEL RELATED SERVICES
 
@@ -2766,7 +2766,7 @@ B. News Agency Services (CPC 962) | 1) None 2) None 3) None 4) Unbound except as
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 11. TRANSPORT SERVICES
 
@@ -2774,7 +2774,7 @@ A. Maritime Transport International transport (freight and passengers) (CPC 7211
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | 4) (a) Ships' crew NOR: Unbound except as indicated in the horizontal section. (b) Ships' crew NIS: Unbound except as indicated in the horizontal section. (c) Shore personnel: Unbound except as indicated in the horizontal section | 4) (a) NOR: Unbound except as indicated in the horizontal section (b) NIS: None, except for the captain who must be a Norwegian citizen. Exemptions from this rule may be granted. (c) Shore personnel: Unbound except as indicated in the horizontal section |
 
@@ -2782,7 +2782,7 @@ Domestic freight transportation (part of CPC 7212), limited to the following ser
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 Domestic maritime towing and pushing services, including anchor handling, servicing petroleum exploration and production (part of CPC 7214) Maritime auxiliary services: Maritime cargo handling services (3) - Storage and warehousing services (CPC 742); customs clearance services (4); container station and depot services (5) | 1) Unbound 2) None 3) (a) Ships on the Norwegian Ordinary Ship Register (NOR). Ships have to be owned by EEA citizens or by an EEA company where EEA citizens own at least 60 per cent of the capital. Exemptions from the 60 per cent rule may be granted. (b) Other forms of commercial presence: None 4) Unbound, except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) Unbound∗ 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) Unbound 2) None 3) (a) NOR: When the ship-owning company is a limited liability company, it must be headquartered in the EEA area. The majority of the members of the board, including the chairman, must be EEA citizens resident in the EEA area, having resided in the EEA area the preceding two years. (b) Other forms of commercial presence: None 4) Unbound, except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
@@ -2790,25 +2790,25 @@ Domestic maritime towing and pushing services, including anchor handling, servic
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 - Maritime agency services (6); freight forwarding services (7) - Other supporting auxiliary transport services (8) Auxiliary services as required by maritime transport operators: | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | The following services are made available to international maritime transport suppliers on reasonable and non- discriminatory terms and conditions: 1. Pilotage 2. Towing and tug assistance 3. Provisioning, fuelling, watering 4. Garbage collecting, ballast waste disposal 5. Port Captain's services 6. Navigation aids 7. Shore-based operational services essential to ship operations, including communications, water, electrical supplies
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 | | | 8. Emergency repair facilities 9. Anchorage, berth, berthing services 10. Container handling, storage and warehousing, freight transport. Where the road, rail, coastal shipping and related auxiliary services are not otherwise fully covered in this schedule, a multimodal transport operator shall have the ability to rent, hire or charter trucks, railway carriages and relate equipment, for the purpose of onward forwarding of international cargoes carried by sea, or have access to and use of these forms of transport services for the purpose of providing multimodal transport services.
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 C. Air Transport Services (Definitions of services are found in the Air Transport Annex - Computer reservations systems (CRS) services - Selling and marketing of air transport services - Aircraft repair and maintenance services | 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) Unbound for obligations of parent or participating carriers in respect of a CRS controlled by an air carrier of one or more third countries 2) None 3) Unbound for obligations of parent or participating carriers in respect of a CRS controlled by an air carrier of one or more third countries 4) Unbound except as indicated in the horizontal section 1) Unbound for distribution through CRS of air transport services provided by CRS parent carrier. 2) None 3) Unbound for distribution through CRS of air transport services provided by CRS parent carrier. 4) Unbound except as indicated in the horizontal section 1) None 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 - Ground handling | 1) Unbound 2) None 3) None, except that categories of activities depend of the size of the airport. The number of providers in each airport can be limited due to available space constraints and to not less than two suppliers for other reasons. Non- discriminatory preapproval may apply. 4) Unbound except as indicated in the horizontal section | 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
@@ -2818,13 +2818,13 @@ E. Rail Transport Services (c) Pushing and towing services (CPC 7113) (d) Mainte
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 F. Road Transport Services a),b) Passenger and freight transportation (CPC 7121, CPC 7122, CPC 7123; not including domestic transport) (e) Supporting services for road transport services (CPC 744) | 1) Unbound 2) None 3) None, except for passenger transportation for which regular trips and shuttle services are conditioned by an economic needs test based on traffic criteria 4) Unbound except as indicated in the horizontal section 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) Unbound 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
 Modes of supply: 1) Cross-border supply 2) Consumption abroad 3) Commercial presence 4) Presence of natural persons
 
-Sector or Subsector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
+Sector or Sub-sector | Limitations on Market Access | Limitations on National Treatment | Additional Commitments
 
 G. Pipeline transportation - Offshore upstream pipeline transportation of petroleum and natural gas. Central network control and monitoring services exempted (concerned parts of CPC 71310) H. Services Auxiliary to All Modes of Transport (a) Cargo-handling services (CPC 741) (b) Storage and warehouse services (CPC 742) | 1) None 2) None 3) Unbound 4) Unbound except as indicated in the horizontal section 1) Unbound∗ 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the horizontal section | 1) None 2) None 3) Unbound 4) Unbound except as indicated in the horizontal section 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the horizontal section 1) Unbound* 2) None 3) None 4) Unbound except as indicated in the horizontal section |
 
@@ -5700,13 +5700,13 @@ Competitive Safeguards
 
 (b) the use of its position in the market.
 
-2. Each Party shall maintain appropriate measures for the purpose of preventing suppliers that, alone or together, are a major supplier from engaging in or continuing anticompetitive practices.
+2. Each Party shall maintain appropriate measures for the purpose of preventing suppliers that, alone or together, are a major supplier from engaging in or continuing anti-competitive practices.
 
-3. The anticompetitive practices referred to in paragraph 2 shall include in particular:
+3. The anti-competitive practices referred to in paragraph 2 shall include in particular:
 
-(a) engaging in anticompetitive cross-subsidisation;
+(a) engaging in anti-competitive cross-subsidisation;
 
-(b) using information obtained from competitors with anticompetitive results; and
+(b) using information obtained from competitors with anti-competitive results; and
 
 (c) not making available to other service suppliers on a timely basis technical information about essential facilities and commercially relevant information which are necessary for them to supply services.
 
@@ -5734,7 +5734,7 @@ Article 7
 
 Universal Service
 
-Each Party has the right to define the kind of universal service obligations it wishes to maintain. Such obligations will not be regarded as anticompetitive per se, provided that they are administered in a transparent, non-discriminatory and competitively neutral manner and are not more burdensome than necessary for the kind of universal service defined by the Party.
+Each Party has the right to define the kind of universal service obligations it wishes to maintain. Such obligations will not be regarded as anti-competitive per se, provided that they are administered in a transparent, non-discriminatory and competitively neutral manner and are not more burdensome than necessary for the kind of universal service defined by the Party.
 
 ______________
 
