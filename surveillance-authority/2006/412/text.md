@@ -60,7 +60,7 @@ The tax refund scheme is subject to the annual budgetary decisions of the Norweg
 
 Maximum aid intensity of the aid scheme
 
-The aid scheme reimburses the shipowners of taxes and social security contributions collected from seafarers as well as social security contributions paid by the shipowner.
+The aid scheme reimburses the shipowners of taxes and social security contributions collected from seafarers as well as social security contributions paid by the ship-owner.
 
 These refund payments will never exceed the amount of income tax and social security contributions paid.
 
