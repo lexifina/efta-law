@@ -32,7 +32,7 @@ Commission Decision 2004/235/EC of 1 March 2004 establishing additional guarante
 
 Having regard to the Act referred to at point 7.1.8b of Chapter I of Annex I to the EEA Agreement,
 
-Regulation (EC) No 2160/2003 of the European Parliament and of the Council of 17 November 2003 on the control of salmonella and other specified foodborne zoonotic agents, as amended and as adapted to the EEA Agreement by Protocol 1 thereto, and in particular Article 5 thereof,
+Regulation (EC) No 2160/2003 of the European Parliament and of the Council of 17 November 2003 on the control of salmonella and other specified food-borne zoonotic agents, as amended and as adapted to the EEA Agreement by Protocol 1 thereto, and in particular Article 5 thereof,
 
 Having regard to the Act referred to at point 7.2.25 of Chapter I of Annex I to the EEA Agreement,
 
