@@ -70,13 +70,13 @@ By letter from the Icelandic Mission to the European Union dated 30 April 2007, 
 
 By letter from the Icelandic Mission to the European Union dated 14 June 2007, received and registered by the Authority 14 June 2007 (Event No 425255), the Icelandic authorities replied to the letter from the Authority dated 4 April 2007.
 
-Further information was provided by the representatives of the Icelandic authorities by means of an email on 21 August 2007 (Event No 435379).
+Further information was provided by the representatives of the Icelandic authorities by means of an e-mail on 21 August 2007 (Event No 435379).
 
 By letter dated 28 September 2007 (Event No 442805), the Authority requested additional information from the Icelandic authorities regarding state guarantees under Icelandic law. By letter from the Icelandic Mission to the European Union dated 24 October 2007, received and registered by the Authority 25 October 2007 (Event No 448739), the Icelandic authorities responded to this request.
 
 The case was further subject to discussions between the representatives of the Authority and the Icelandic Government in several meetings, the last one being the package meeting on 29 October 2007 in Reykjavik.
 
-By email dated 27 November 2007, the legal representatives of the SFF submitted additional information regarding the HFF investigation (Event No 454226).
+By e-mail dated 27 November 2007, the legal representatives of the SFF submitted additional information regarding the HFF investigation (Event No 454226).
 
 The case was discussed with the complainant in a meeting on 6 March 2008 following which the complainant made a further submission dated 28 March 2008 (Event No 471552).
 
