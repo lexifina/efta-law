@@ -72,7 +72,7 @@ a. Telecom Liechtenstein transferred certain infrastructure elements (passive ne
 
 b. LKW transferred its entire customer base and the customer oriented brand “Lie Comtel” including personnel to Telecom Liechtenstein. The distribution of all communication services to the retail segment (including CA-TV products and broadband internet products) was consolidated with Telecom Liechtenstein.
 
-c. Following the transaction, LKW would act as the network provider to facilitate direct network access for Telecom Liechtenstein and other telecommunications service providers. Telecom Liechtenstein would act as a service provider and also provide bit stream resale to other service providers. LKW would be obliged to offer Telecom Liechtenstein unhin-dered, non-discriminatory wholesale access to the passive network. LKW would be free to offer third party service providers access to the network.
+c. Following the transaction, LKW would act as the network provider to facilitate direct network access for Telecom Liechtenstein and other telecommunications service providers. Telecom Liechtenstein would act as a service provider and also provide bit stream resale to other service providers. LKW would be obliged to offer Telecom Liechtenstein unhindered, non-discriminatory wholesale access to the passive network. LKW would be free to offer third party service providers access to the network.
 
 d. The Parties would establish a “strategic alignment” under which together they would develop the network infrastructure planning in Liechtenstein.
 
