@@ -82,7 +82,7 @@ The main objective of the agreement was to develop, as part of the implementatio
 
 On 1 July 1996, the lease agreement was transferred to Lista Lufthavn AS (LILAS) which, as such, was established on 3 May 1996.
 
-The lease agreement provided that LILAS would rent a specified part of the buildings and the airstrip at an annual price of NOK 10 000 to be adjusted every fifth year. The NDEA would also be entitled to 15 % of LILAS’ income from the sublease of the buildings. During the period from 1 July 1996 until September 2002, LILAS entered into several sublease contracts. The income from subleasing paid to the NDEA was NOK 245 405.
+The lease agreement provided that LILAS would rent a specified part of the buildings and the airstrip at an annual price of NOK 10 000 to be adjusted every fifth year. The NDEA would also be entitled to 15 % of LILAS’ income from the sub-lease of the buildings. During the period from 1 July 1996 until September 2002, LILAS entered into several sub-lease contracts. The income from subleasing paid to the NDEA was NOK 245 405.
 
 The lease agreement provided that the owner of the air base was responsible for external maintenance of buildings and maintenance of the airstrip. The liability was limited to NOK 1 500 000 annually. As consideration for this obligation, the owner was entitled to a split of the profits. Article 3 of the lease agreement provided that in case the profit generated as a result of the commercial use of the air base exceeded NOK 4 500 000, the owner of the air base would be entitled to 20 % of the profits in excess of that figure.
 
