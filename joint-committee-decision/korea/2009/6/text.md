@@ -470,7 +470,7 @@ DESCRIPTION BASE RATE CATEGORY NO.
 
 300320 Containing other antibiotics
 
-3003201000 Anti-tuberculosis preparations and anti-cancer 8 B1 preparations
+3003201000 Anti-tuberculosis preparations and anticancer 8 B1 preparations
 
 30032090 Other
 
@@ -500,7 +500,7 @@ DESCRIPTION BASE RATE CATEGORY NO.
 
 300340 Containing alkaloids or derivatives thereof but not containing hormones or other products of heading 29.37 or antibiotics
 
-3003401000 Anti-cancer preparations 8 B1
+3003401000 Anticancer preparations 8 B1
 
 3003409 Other
 
@@ -552,7 +552,7 @@ DESCRIPTION BASE RATE CATEGORY NO.
 
 300420 Containing other antibiotics
 
-3004201000 Anti-tuberculosis preparations, anthelmintic 8 B1 preparations and anti-cancer preparations 3004209 Other
+3004201000 Anti-tuberculosis preparations, anthelmintic 8 B1 preparations and anticancer preparations 3004209 Other
 
 3004209100 Preparations containing chloramphenicol 8 B1
 
@@ -576,7 +576,7 @@ DESCRIPTION BASE RATE CATEGORY NO.
 
 3004394000 Preparations contatining anabolic steroids 8 B1
 
-3004395000 Preparations containing adrenal medulla 8 B1 hormones 3004396000 Preparations cantaining male sex hormones 8 B1 3004397000 Preparations containing estrogens and 8 B2 gestagens, progestins 3004399000 Other 8 B2 300440 Containing alkaloids or derivatives thereof but not containing hormones, other products of heading 29.37 or antibiotics 3004401000 Anti-cancer preparations 8 B3 3004409 Other 30044091 Preparations containing morphine quinine and theobromine 3004409110 Preparations containing morphine 8 B1 3004409120 Preparations containing quinine 8 B1 3004409130 Preparations containing theobromine 8 B1 30044092 Preparations containing caffeine strychnine and ephedrine 3004409210 Preparations containing caffeine 8 B1 3004409220 Preparations containing strychinine 8 B1 3004409230 Preparations containing ephedrine 8 B1 30044093 Prparations containing cocaine, alkaloids of rye ergot and nicotine 3004409310 Preparations containing cocaine 8 B1 3004409320 Preparations containing alkaloids of rye ergot 8 B1 3004409330 Preparations containing nicotine 8 B1 3004409400 Preparations containing atropine and 8 B1 homatropine 3004409500 Preparations containing arecoline 8 B1 3004409600 Preparations containing piperine 8 B1 3004409900 Other 8 B1 300450 Other medicaments containing vitamins or other products of heading 29.36
+3004395000 Preparations containing adrenal medulla 8 B1 hormones 3004396000 Preparations cantaining male sex hormones 8 B1 3004397000 Preparations containing estrogens and 8 B2 gestagens, progestins 3004399000 Other 8 B2 300440 Containing alkaloids or derivatives thereof but not containing hormones, other products of heading 29.37 or antibiotics 3004401000 Anticancer preparations 8 B3 3004409 Other 30044091 Preparations containing morphine quinine and theobromine 3004409110 Preparations containing morphine 8 B1 3004409120 Preparations containing quinine 8 B1 3004409130 Preparations containing theobromine 8 B1 30044092 Preparations containing caffeine strychnine and ephedrine 3004409210 Preparations containing caffeine 8 B1 3004409220 Preparations containing strychinine 8 B1 3004409230 Preparations containing ephedrine 8 B1 30044093 Prparations containing cocaine, alkaloids of rye ergot and nicotine 3004409310 Preparations containing cocaine 8 B1 3004409320 Preparations containing alkaloids of rye ergot 8 B1 3004409330 Preparations containing nicotine 8 B1 3004409400 Preparations containing atropine and 8 B1 homatropine 3004409500 Preparations containing arecoline 8 B1 3004409600 Preparations containing piperine 8 B1 3004409900 Other 8 B1 300450 Other medicaments containing vitamins or other products of heading 29.36
 
 3004501000 Preparations containing vitamin A 8 B1
 
@@ -600,7 +600,7 @@ DESCRIPTION BASE RATE CATEGORY NO.
 
 300490 Other
 
-3004901000 Anti-tuberculosis preparations, anthelmintic 8 B2 preparations and anti-cancer preparations 3004909 Other
+3004901000 Anti-tuberculosis preparations, anthelmintic 8 B2 preparations and anticancer preparations 3004909 Other
 
 3004909100 Preparations containing aspirin 8 B2
 
@@ -832,7 +832,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -876,7 +876,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -890,7 +890,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -904,7 +904,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -920,7 +920,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -934,7 +934,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -948,7 +948,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -962,7 +962,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -974,7 +974,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -988,7 +988,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -1004,7 +1004,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -1018,7 +1018,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -1032,7 +1032,7 @@ charged fire-extinguishing grenades.
 
 - 3824.90.24(Intermediate products of the 6.5 B1 antibiotics manufacturing process)
 
-- 3824.90.4300(Anti-scaling compounds) 6.5 B1
+- 3824.90.4300(Antiscaling compounds) 6.5 B1
 
 - 3824.90.6200[Preparations for the 6.5 B1 manufacture of certain ceramic articles(artificial teeth,etc)]
 
@@ -1052,7 +1052,7 @@ charged fire-extinguishing grenades.
 
 3824904 Mixed polyethylene glycol, ionexchangers, antiscaling compounds and additives to harden varnish or glue
 
-3824904300 Anti-scaling compounds 6.5 B1
+3824904300 Antiscaling compounds 6.5 B1
 
 3824906 Compounded extenders for paints, preparations for the manufacture of certain cermic aticles (artificial teeth, etc), soda-lime, hydrated silica gel, anti-rust preparations and preparations for the manufacture of ceramic condenser and ferrite core
 
@@ -1902,7 +1902,7 @@ wood) 13 B3 -- Of a whole thickness not less than 6 mm, 8 B3 with each ply not e
 
 7019510000 Of a width not exceeding 30 ㎝ 8 B1
 
-7104 Synthetic or reconstructed precious or semiprecious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semiprecious stones, temporarily strung for convenience of transport.
+7104 Synthetic or reconstructed precious or semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semi-precious stones, temporarily strung for convenience of transport.
 
 710490 Other
 
