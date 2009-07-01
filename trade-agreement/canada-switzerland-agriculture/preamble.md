@@ -1,14 +1,6 @@
 # Agreement on Agriculture between Canada and the Swiss Confederation: opening text
 
-View Treaty - E105107
-
-If the following document is not accessible to you, please contact us by e-mail at: info.jli@international.gc.ca, for obtaining a new document in HTML format.
-
-Print friendly version
-
 E105107_1
-
-E105107
 
 AGREEMENT ON AGRICULTURE BETWEEN CANADA AND THE SWISS CONFEDERATION
 
