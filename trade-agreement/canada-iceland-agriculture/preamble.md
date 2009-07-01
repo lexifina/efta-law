@@ -1,15 +1,5 @@
 # Agreement on Agriculture between Canada and the Republic of Iceland: opening text
 
-View Treaty - E105105
-
-If the following document is not accessible to you, please contact us by e-mail at: info.jli@international.gc.ca, for obtaining a new document in HTML format.
-
-Print friendly version
-
-E105105
-
-E105105
-
 AGREEMENT ON AGRICULTURE BETWEEN CANADA AND THE REPUBLIC OF ICELAND
 
 Canada and the Republic of Iceland (hereinafter referred to as “Iceland”),
