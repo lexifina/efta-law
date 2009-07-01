@@ -76,7 +76,7 @@ Intending to enhance the competitiveness of their firms in global markets;
 
 Aiming to create new employment opportunities and improve working conditions and living standards in their respective territories;
 
-Determined to ensure that the gains from trade liberalisation are not offset by the erection of private, anticompetitive barriers;
+Determined to ensure that the gains from trade liberalisation are not offset by the erection of private, anti-competitive barriers;
 
 Recalling the Arrangements on Trade and Economic Cooperation that were signed: between the Government of Canada and the Government of the Kingdom of Norway, on 3 December 1997; between the Government of Canada and the Government of the Swiss Confederation, on 9 December 1997; and between the Government of Canada and the Government of the Republic of Iceland, on 24 March 1998;
 
