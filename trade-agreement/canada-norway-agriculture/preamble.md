@@ -1,15 +1,5 @@
 # Agreement on Agriculture between Canada and the Kingdom of Norway: opening text
 
-View Treaty - E105106
-
-If the following document is not accessible to you, please contact us by e-mail at: info.jli@international.gc.ca, for obtaining a new document in HTML format.
-
-Print friendly version
-
-E105106
-
-E105106
-
 AGREEMENT ON AGRICULTURE BETWEEN CANADA AND THE KINGDOM OF NORWAY
 
 Canada and the Kingdom of Norway (hereinafter referred to as Norway),
