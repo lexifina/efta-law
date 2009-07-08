@@ -162,11 +162,11 @@ Article 11 of the Tonnage Tax Act provides that losses from merchant vessel oper
 
 The Icelandic authorities have indicated that the schemes are notified for an unlimited duration but that they are willing to re-notify after a period of time to be agreed with the Authority.
 
-According to Article 2 of the Tonnage Tax Act, the tonnage tax scheme entails a lock-in period of three years. This means that a shipowner opting for the tonnage tax has to stay within that scheme for three years.
+According to Article 2 of the Tonnage Tax Act, the tonnage tax scheme entails a lock-in period of three years. This means that a ship-owner opting for the tonnage tax has to stay within that scheme for three years.
 
 2.4. SPECIAL REFUND FOR SEAFARERS’ INCOME TAX
 
-The Icelandic authorities have also notified a gross wage support system for seafarers by which shipowners may be paid grants amounting to 90 % of the income tax calculated on the gross wages of the employed seafarers. In order to qualify for the grants the shipowner must be a limited liability company or private limited company with full tax liability in Iceland, the vessels must be registered in the IIS and the shipowner must employ seafarers who are eligible for taxation in Iceland.
+The Icelandic authorities have also notified a gross wage support system for seafarers by which shipowners may be paid grants amounting to 90 % of the income tax calculated on the gross wages of the employed seafarers. In order to qualify for the grants the ship-owner must be a limited liability company or private limited company with full tax liability in Iceland, the vessels must be registered in the IIS and the ship-owner must employ seafarers who are eligible for taxation in Iceland.
 
 Article 16 of the Tonnage Tax Act provides:
 
@@ -174,7 +174,7 @@ Article 16 of the Tonnage Tax Act provides:
 
 The Minister of Finance shall, by means of a regulation, specify the implementation of payments pursuant to Paragraph 1, including the form of subsidy applications, payment times and balancing against unpaid public levels.’
 
-The Icelandic authorities have confirmed that there are no eligibility criteria on the level of the seafarer other than being employed with a merchant shipping company and having tax liability in Iceland. The refund is only given for the income tax, calculated on the seafarers’ wages. It does not cover any social security contributions. The Icelandic authorities have also confirmed that the Icelandic nationality is not relevant in this respect. The seafarer does not need to have a residence in Iceland in order for the shipowner to be able to qualify for the grant.
+The Icelandic authorities have confirmed that there are no eligibility criteria on the level of the seafarer other than being employed with a merchant shipping company and having tax liability in Iceland. The refund is only given for the income tax, calculated on the seafarers’ wages. It does not cover any social security contributions. The Icelandic authorities have also confirmed that the Icelandic nationality is not relevant in this respect. The seafarer does not need to have a residence in Iceland in order for the ship-owner to be able to qualify for the grant.
 
 2.5. AID RECIPIENTS, BUDGET, DURATION AND ENTRY INTO FORCE OF THE NOTIFIED MEASURES
 
@@ -202,7 +202,7 @@ On 19 December 2007, the Authority decided to open the formal investigation proc
 
 The Authority expressed doubts in the opening decision with regard to the tonnage tax scheme on the points concerning the requirement of registration of the vessel in the IIS thereby excluding from the tax scheme operations of ships registered in other EEA States and the requirement of full tax liability thereby excluding activities subject to source taxation from access to the tonnage tax.
 
-The Authority had moreover concerns relating to the requirement that only legal entities registered in Iceland can register in the IIS, the treatment of ship-management companies, the establishment of the tax base and the duration of the period for which the shipowner has to stay within the tonnage tax scheme (‘the lock-in period’).
+The Authority had moreover concerns relating to the requirement that only legal entities registered in Iceland can register in the IIS, the treatment of ship-management companies, the establishment of the tax base and the duration of the period for which the ship-owner has to stay within the tonnage tax scheme (‘the lock-in period’).
 
 Regarding the refund scheme for seafarers, the Authority expressed doubts regarding the requirement to register in the IIS and to have full tax liability. Furthermore, regarding the scheduled passenger services between ports of the EEA, the Authority had doubts whether the aid would be given for the employment of EEA seafarers only.
 
@@ -214,7 +214,7 @@ The Icelandic authorities have made the following comments:
 
 —
 
-no shipowner had come forward to apply for registration on the IIS,
+no ship-owner had come forward to apply for registration on the IIS,
 
 —
 
@@ -222,7 +222,7 @@ in order to be eligible, companies must be tax liable in Iceland but need not be
 
 —
 
-no specific rules apply regarding the ratio of ships that are owned by the shipowner and those that are managed with a crew,
+no specific rules apply regarding the ratio of ships that are owned by the ship-owner and those that are managed with a crew,
 
 —
 
@@ -260,7 +260,7 @@ The individual criteria will be examined below.
 
 The aid measure must be granted by the State or through state resources.
 
-The application of the lower tonnage tax rather than the standard corporate tax leads to a loss of state revenues. The scheme regarding seafarers implies the same loss of state revenues as the State will be giving the shipowners direct grants corresponding to 90 % of the income tax which would have been due by the seafarer and paid by the shipowner. As a result of those two schemes, the State renounces tax revenue which it would normally have received from the undertakings concerned. The absence of these funds represents a burden on state resources from charges that are normally borne from the budgets of the participating undertakings (15). A loss of tax revenue is equivalent to the consumption of State resources in the form of fiscal expenditure (16).
+The application of the lower tonnage tax rather than the standard corporate tax leads to a loss of state revenues. The scheme regarding seafarers implies the same loss of state revenues as the State will be giving the shipowners direct grants corresponding to 90 % of the income tax which would have been due by the seafarer and paid by the ship-owner. As a result of those two schemes, the State renounces tax revenue which it would normally have received from the undertakings concerned. The absence of these funds represents a burden on state resources from charges that are normally borne from the budgets of the participating undertakings (15). A loss of tax revenue is equivalent to the consumption of State resources in the form of fiscal expenditure (16).
 
 1.2. FAVOURING CERTAIN UNDERTAKINGS OR THE PRODUCTION OF CERTAIN GOODS
 
@@ -298,13 +298,13 @@ The Authority in its analysis has reviewed the conditions common to both the ton
 
 3.1. CONDITION COMMON TO BOTH THE TONNAGE TAX SCHEME AND THE SCHEME FOR REFUND TO SEAFARERS: REQUIREMENT OF REGISTRATION OF THE VESSEL IN THE IIS, THEREBY EXCLUDING SHIPS REGISTERED IN OTHER EEA STATES
 
-The requirement in Article 1 of the Tonnage Tax Act that the vessels be registered in the IIS in order to have access to the tonnage tax scheme leads to the exclusion of vessels not registered in Iceland. This restriction applies even where the operation of such vessels is subject to Icelandic taxation. Thus, a shipowner with two ships, one registered in the IIS and the other registered in another EEA State can be subject to taxation in Iceland on profits from the operation of both ships (18). Only the ship registered in the IIS will, however, be eligible to benefit from the tonnage tax.
+The requirement in Article 1 of the Tonnage Tax Act that the vessels be registered in the IIS in order to have access to the tonnage tax scheme leads to the exclusion of vessels not registered in Iceland. This restriction applies even where the operation of such vessels is subject to Icelandic taxation. Thus, a ship-owner with two ships, one registered in the IIS and the other registered in another EEA State can be subject to taxation in Iceland on profits from the operation of both ships (18). Only the ship registered in the IIS will, however, be eligible to benefit from the tonnage tax.
 
 It is well established that although direct taxation falls within the EEA States competence, they must nonetheless, exercise that competence consistently with EEA law (19). The right of establishment includes the right for nationals (natural and legal persons) of one EEA State to set up and manage undertakings in another EEA State under the conditions laid down by the law of the host State for its own nationals. The abolition of restrictions on the right of establishment applies to restrictions on the setting up of agencies, branches or subsidiaries (20). Moreover, the prohibition on restrictions to the right of establishment also applies to tax provisions (21). Consequently, this includes the right of a company established in one EEA State, and having its seat, registered office, central administration or principal place of business within the EEA to pursue its activities in another EEA State through a branch or an agency, and be subject to the same tax treatment as companies established in that State. A difference in tax treatment can only be compatible with the provisions of the EEA Agreement if it concerns situations which are not objectively comparable or if it is justified by overriding reasons in the public interest (22).
 
 Registration of a ship can constitute establishment where the ship constitutes an instrument for pursuing economic activity which involves a fixed establishment. Restrictions on registering ships in other EEA States can therefore be contrary to the right of establishment in Article 31 EEA (23).
 
-As illustrated above, a shipowner with full tax liability in Iceland and merchant vessels registered in another EEA State will be subject to a less favourable tax treatment than a shipowner with full tax liability in Iceland and its merchant vessels registered in the IIS. The difference in treatment constitutes a restriction on the right of establishment as it deters shipowners from having ships registered in other EEA States.
+As illustrated above, a ship-owner with full tax liability in Iceland and merchant vessels registered in another EEA State will be subject to a less favourable tax treatment than a ship-owner with full tax liability in Iceland and its merchant vessels registered in the IIS. The difference in treatment constitutes a restriction on the right of establishment as it deters shipowners from having ships registered in other EEA States.
 
 The Icelandic authorities have not presented any convincing overriding reasons in the public interest capable of justifying such a restriction on shipowners establishment in other EEA States. Nor has the Authority identified any reasons as to why such a restriction on the freedom of establishment is necessary in order to pursue the objective behind the tonnage tax scheme, namely to improve the competitive conditions of shipowners in Iceland vis-à-vis the conditions in non-EEA jurisdictions.
 
@@ -312,7 +312,7 @@ The Authority furthermore considers that the Icelandic registration requirement 
 
 The Icelandic authorities have argued that they do not require what they call a ‘flag link’ as each ship registered in the IIS still remains free to fly another flag. As explained above under Section 2.3.2, Article 6 of the Act No 38/2007 on the IIS states that a merchant vessel that is registered in the IIS is considered to be an Icelandic vessel regardless of whether it sails Icelandic flag.
 
-The Authority considers that the argument concerning the voluntary use of the Icelandic flag is not relevant as the restriction on the freedom of establishment, mentioned above, stems from the registration requirements. Thus, even if the shipowner is allowed to fly a flag other than the Icelandic one, he is still obliged to register in the IIS in order to profit from the more favourable tonnage tax. Despite the requests made by the Authority, the Icelandic authorities have not presented any argument to justify why such a double registration requirement is necessary and proportionate in order to pursue the objectives of the tonnage tax scheme.
+The Authority considers that the argument concerning the voluntary use of the Icelandic flag is not relevant as the restriction on the freedom of establishment, mentioned above, stems from the registration requirements. Thus, even if the ship-owner is allowed to fly a flag other than the Icelandic one, he is still obliged to register in the IIS in order to profit from the more favourable tonnage tax. Despite the requests made by the Authority, the Icelandic authorities have not presented any argument to justify why such a double registration requirement is necessary and proportionate in order to pursue the objectives of the tonnage tax scheme.
 
 The Authority therefore concludes that the registration requirement is not compatible with the functioning of the EEA Agreement, in particular the right of establishment in Article 31 EEA and can therefore not be allowed under the EEA state aid rules.
 
@@ -414,9 +414,9 @@ The Commission has accepted lower tax rates only in very specific circumstances 
 
 The Authority considers that the level of the Icelandic tax base is not in line with the rates applicable within the other EEA States as it is significantly lower and is accordingly not in line with Section 3.1(18) of the Maritime Guidelines.
 
-3.2.2. Period for which the shipowner must stay within the tonnage tax scheme
+3.2.2. Period for which the ship-owner must stay within the tonnage tax scheme
 
-The period for which the shipowner must stay within the Icelandic tonnage tax scheme is three years.
+The period for which the ship-owner must stay within the Icelandic tonnage tax scheme is three years.
 
 The Authority has taken the view that a ten year period should be applied within the EFTA States (28).
 
@@ -436,7 +436,7 @@ In light of the above aspects concerning the incompatibility of the notified sch
 
 3.3.1. Scheduled passenger services between ports of the EEA: aid should only be given to the employment of EEA seafarers
 
-According to Section 3.2(2) of the Maritime Guidelines, support can be granted in the form of reduced rates of contributions for the social protection of EEA seafarers employed on board ships registered in an EEA State as well as reduced rates of income tax for EEA Seafarers on board ships registered in an EEA State. The Icelandic authorities have notified a support of the seafarer’s contributions of which 90 % can be refunded to the shipowner.
+According to Section 3.2(2) of the Maritime Guidelines, support can be granted in the form of reduced rates of contributions for the social protection of EEA seafarers employed on board ships registered in an EEA State as well as reduced rates of income tax for EEA Seafarers on board ships registered in an EEA State. The Icelandic authorities have notified a support of the seafarer’s contributions of which 90 % can be refunded to the ship-owner.
 
 According to Section 3.2(2) of the Maritime Guidelines, EEA seafarers are defined as:
 
