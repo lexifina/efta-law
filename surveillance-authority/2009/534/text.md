@@ -134,7 +134,7 @@ The pre-notification phase offers the possibility to discuss and provide guidanc
 
 (13)
 
-In order to allow for a constructive and efficient pre-notification phase, it is in the interest of the EFTA State concerned to provide the Authority with the information necessary for the assessment of a planned State aid project, on the basis of a draft notification form. In order to facilitate swift treatment of the case, contacts by emails or conference calls will in principle be favoured rather than meetings. Within 2 weeks from the receipt of the draft notification form, the Authority will normally organise a first pre-notification contact.
+In order to allow for a constructive and efficient pre-notification phase, it is in the interest of the EFTA State concerned to provide the Authority with the information necessary for the assessment of a planned State aid project, on the basis of a draft notification form. In order to facilitate swift treatment of the case, contacts by e-mails or conference calls will in principle be favoured rather than meetings. Within 2 weeks from the receipt of the draft notification form, the Authority will normally organise a first pre-notification contact.
 
 (14)
 
