@@ -484,4 +484,4 @@ BELGIUM
 
 Fax (+32) (0) 22861800
 
-Email: registry@eftasurv.int
+E-mail: registry@eftasurv.int
