@@ -96,7 +96,7 @@ It should be recalled that the regulatory framework for electronic communication
 
 (5)
 
-The present Chapter outlines the Authority’s policy in applying the State aid rules of the EEA Agreement to measures that support the deployment of traditional broadband networks, based on the existing decision-making practice of the Commission (Section 2) and also address a number of issues relating to the assessment of measures aiming to encourage and support the rapid rollout of NGA networks (Section 3).
+The present Chapter outlines the Authority’s policy in applying the State aid rules of the EEA Agreement to measures that support the deployment of traditional broadband networks, based on the existing decision-making practice of the Commission (Section 2) and also address a number of issues relating to the assessment of measures aiming to encourage and support the rapid roll-out of NGA networks (Section 3).
 
 (6)
 
@@ -160,7 +160,7 @@ Finally, in so far as the state intervention is liable to affect service provide
 
 (15)
 
-Where the state supports the rollout of broadband by way of an equity participation or capital injection into a company that is to carry out the project, it becomes necessary to assess whether this investment involves State aid. It follows from the principle of equal treatment that capital placed by the state, directly or indirectly, at the disposal of an undertaking in circumstances which correspond to normal market conditions cannot be regarded as State aid.
+Where the state supports the roll-out of broadband by way of an equity participation or capital injection into a company that is to carry out the project, it becomes necessary to assess whether this investment involves State aid. It follows from the principle of equal treatment that capital placed by the state, directly or indirectly, at the disposal of an undertaking in circumstances which correspond to normal market conditions cannot be regarded as State aid.
 
 (16)
 
@@ -276,7 +276,7 @@ As indicated in the introduction, widespread and affordable access to broadband 
 
 (36)
 
-The economics of broadband provision are such that the market will not always find it profitable to invest in it. Due to economics of density, broadband networks are generally more profitable to rollout where potential demand is higher and concentrated, i.e. in densely populated areas. Because of high fixed costs of investment, unit costs increase strongly as population densities drop. As a result, broadband networks tend to profitably cover only part of the population. Likewise, in certain areas, it may only be profitable for a single provider to set up a network, not for two or more.
+The economics of broadband provision are such that the market will not always find it profitable to invest in it. Due to economics of density, broadband networks are generally more profitable to roll-out where potential demand is higher and concentrated, i.e. in densely populated areas. Because of high fixed costs of investment, unit costs increase strongly as population densities drop. As a result, broadband networks tend to profitably cover only part of the population. Likewise, in certain areas, it may only be profitable for a single provider to set up a network, not for two or more.
 
 (37)
 
@@ -300,7 +300,7 @@ The Authority accepts that by providing financial support for the provision of b
 
 (41)
 
-When in a given geographical zone at least two broadband network providers are present and broadband services are provided under competitive conditions (facilities-based competition), there is no market failure. Accordingly, there is very little scope for state intervention to bring further benefits. On the contrary, state support for the funding of the construction of an additional broadband network will, in principle, lead to an unacceptable distortion of competition, and the crowding out of private investors. Accordingly, in the absence of a clearly demonstrated market failure, the Authority will view negatively measures funding the rollout of an additional broadband infrastructure in a black zone (44).
+When in a given geographical zone at least two broadband network providers are present and broadband services are provided under competitive conditions (facilities-based competition), there is no market failure. Accordingly, there is very little scope for state intervention to bring further benefits. On the contrary, state support for the funding of the construction of an additional broadband network will, in principle, lead to an unacceptable distortion of competition, and the crowding out of private investors. Accordingly, in the absence of a clearly demonstrated market failure, the Authority will view negatively measures funding the roll-out of an additional broadband infrastructure in a black zone (44).
 
 2.3.2.3. Grey areas: need for a more detailed assessment
 
@@ -404,11 +404,11 @@ In essence, NGA networks will have the speed and capacity to deliver in the futu
 
 (53)
 
-The Commission has already dealt with some State aid notifications that involved support for the rollout of fibre-based networks. These cases involved either the construction of a regional ‘core’ NGA network (59) or the provision of fibre connectivity for a limited number of business users only (60).
+The Commission has already dealt with some State aid notifications that involved support for the roll-out of fibre-based networks. These cases involved either the construction of a regional ‘core’ NGA network (59) or the provision of fibre connectivity for a limited number of business users only (60).
 
 (54)
 
-As with the so-called ‘first generation’ rollout of basic broadband networks, state, municipal and regional authorities can justify their support for a rapid rollout of fibre networks on the grounds of a market failure or cohesion objective. If for the rollout of basic broadband infrastructure, examples of state intervention in the Commission’s decision-making practice, have mainly related to rural communities/areas (low density, high capital cost) or areas which are economically underdeveloped (low ability to pay for services), this time the economics of NGA networks model is said to discourage deployment of NGA networks not only in sparsely populated areas, but also in certain urban zones. In particular, the main issue affecting the rapid and wide deployment of NGA networks, appears to be costs and to a lesser extent density of population (61).
+As with the so-called ‘first generation’ roll-out of basic broadband networks, state, municipal and regional authorities can justify their support for a rapid roll-out of fibre networks on the grounds of a market failure or cohesion objective. If for the roll-out of basic broadband infrastructure, examples of state intervention in the Commission’s decision-making practice, have mainly related to rural communities/areas (low density, high capital cost) or areas which are economically underdeveloped (low ability to pay for services), this time the economics of NGA networks model is said to discourage deployment of NGA networks not only in sparsely populated areas, but also in certain urban zones. In particular, the main issue affecting the rapid and wide deployment of NGA networks, appears to be costs and to a lesser extent density of population (61).
 
 (55)
 
@@ -430,7 +430,7 @@ In areas where private investors are expected to roll out in the future NGA netw
 
 (59)
 
-Likewise, public authorities may decide to undertake some civil works (such as digging of the public domain, construction of ducts) in order to enable and accelerate the deployment by the operators concerned of their own network elements. However, such civil works should not be ‘industry or sector specific’, but should in principle be open to all potential users and not just electronic communications operators (i.e. electricity gas, water utilities, etc.). Provided that such public interventions aim to create the necessary preconditions for the deployment by utility operators of own infrastructure without discriminating in favour of a given sector or a company (by lowering in particular the capital costs of the latter), they fall outside the scope of Article 61(1) of the EEA Agreement.
+Likewise, public authorities may decide to undertake some civil works (such as digging of the public domain, construction of ducts) in order to enable and accelerate the deployment by the operators concerned of their own network elements. However, such civil works should not be ‘industry or sector specific’, but should in principle be open to all potential users and not just electronic communications operators (i.e. electricity gas, water utilities, etc.). Provided that such public interventions aim to create the necessary pre-conditions for the deployment by utility operators of own infrastructure without discriminating in favour of a given sector or a company (by lowering in particular the capital costs of the latter), they fall outside the scope of Article 61(1) of the EEA Agreement.
 
 (60)
 
@@ -586,7 +586,7 @@ http://ec.europa.eu/information_society/policy/ecomm/doc/library/public_consult/
 
 (12) The term ‘investors’ denotes undertakings or electronic communications network operators that invest in the construction and deployment of broadband infrastructure.
 
-(13) The Commission has only approved one case of a measure that did not involve an open tender but which involved a tax credit scheme to support the rollout of broadband in underserved areas of Hungary, see Decision N 398/05 — Hungary, Development of Tax Benefit for Broadband.
+(13) The Commission has only approved one case of a measure that did not involve an open tender but which involved a tax credit scheme to support the roll-out of broadband in underserved areas of Hungary, see Decision N 398/05 — Hungary, Development of Tax Benefit for Broadband.
 
 (14) See for instance, Commission Decision N 570/07 — Germany, ‘Broadband in rural areas of Baden-Württemberg’; Decision N 157/06 — United Kingdom, ‘South Yorkshire Digital Region Broadband Project’; Decision N 262/06 — Italy, ‘Broadband for rural Tuscany’; Decision N 201/06 — Greece, ‘Broadband access development in underserved territories’; and Decision N 131/05 — United Kingdom, ‘Fibre Speed Broadband Project Wales’. Residential users, although also beneficiaries of such measures, are not however subject to the state aid rules since they are neither undertakings nor economic operators within the meaning of Article 61(1) of the EEA Agreement.
 
@@ -608,7 +608,7 @@ http://ec.europa.eu/information_society/policy/ecomm/doc/library/public_consult/
 
 (23) In particular, given that Member States enjoy a wide discretion in defining the scope of an SGEI, the Commission recognised in the above two decisions that to the extent that the provision of a ubiquitous broadband infrastructure would be open to all other network providers and would remedy a market failure and would provide connectivity to all users in the regions concerned, the Member State concerned had not committed a manifest error in considering that the provision of such a service fell within the notion of an SGEI.
 
-(24) See Commission Decision N 284/05 — Ireland, ‘Regional Broadband Programme: Metropolitan Area Networks (“MANs”), phases II and III’, at paragraphs 23, 37-40. In that case the Commission considered that the support given for the rollout and operation of Metropolitan Area Networks (MANs) in a number of towns in Ireland was not a compensation for an SGEI on the ground that notified measure resembled more a private-public-partnership than an entrustment and implementation of an SGEI. See also Decision N 890/06 — France, Aide du Sicoval pour un réseau de très haut débit. In that case, the Commission pointed out that the notified measure concerned support for the provision of broadband connectivity only for business parks and public sector organisations in a part of Toulouse, excluding the residential sector. Moreover, the project was covering only a part of the region. Accordingly, the Commission found that this was not an SGEI on the grounds that the notified measure did not aim to serve the citizens′ interests, but those of the business sector.
+(24) See Commission Decision N 284/05 — Ireland, ‘Regional Broadband Programme: Metropolitan Area Networks (“MANs”), phases II and III’, at paragraphs 23, 37-40. In that case the Commission considered that the support given for the roll-out and operation of Metropolitan Area Networks (MANs) in a number of towns in Ireland was not a compensation for an SGEI on the ground that notified measure resembled more a private-public-partnership than an entrustment and implementation of an SGEI. See also Decision N 890/06 — France, Aide du Sicoval pour un réseau de très haut débit. In that case, the Commission pointed out that the notified measure concerned support for the provision of broadband connectivity only for business parks and public sector organisations in a part of Toulouse, excluding the residential sector. Moreover, the project was covering only a part of the region. Accordingly, the Commission found that this was not an SGEI on the grounds that the notified measure did not aim to serve the citizens′ interests, but those of the business sector.
 
 (25) See Case T-289/03 BUPA and Others v Commission [2008] ECR II-741, paragraph 165, and Case T-106/95 FFSA and Others v Commission [1997] ECR II-229, paragraph 99. See also paragraph 14 of the Commission Communication on services of general interest in Europe (OJ C 17, 19.1.2001, p. 4).
 
@@ -680,7 +680,7 @@ http://ec.europa.eu/information_society/policy/ecomm/doc/library/public_consult/
 
 (59) See Commission Decision N 157/06 — United Kingdom, ‘South Yorkshire Digital region Broadband Project’ and Commission Decision N 284/05 — Ireland, ‘Regional Broadband Programme: Metropolitan Area Networks (“MANs”), phases II and III’.
 
-(60) Only in two cases so-far (Appingedam and Amsterdam) was state support granted for the rollout of an ‘access’ next generation network that would bring fibre connectivity to the residential segment of the market.
+(60) Only in two cases so-far (Appingedam and Amsterdam) was state support granted for the roll-out of an ‘access’ next generation network that would bring fibre connectivity to the residential segment of the market.
 
 (61) Broadband network operators have argued that rolling out of a fibre-based network is still a very expensive and risky investment, save in areas of dense population/business where operators have already a substantial base of broadband customers that can be migrated to higher speeds. In certain cases, the cost of deploying NGAs and fibre networks are said to be too high relative to the revenue that can be expected so that either no or too few private sector providers would enter the market.
 
