@@ -28,7 +28,7 @@ Whereas:
 
 By its Decision No 225/04/COL of 9 September 2004, the EFTA Surveillance Authority recognised the entire coastline of Norway as an approved zone with regard to Bonamia ostreae and Marteilia refringens.
 
-Norway informed the EFTA Surveillance Authority by email of 3 June 2009 that an infection with Bonamia ostreae had been detected in wild oysters from the county of Aust-Agder in the south of Norway and that a control zone and a surveillance zone around the area affected had been established.
+Norway informed the EFTA Surveillance Authority by e-mail of 3 June 2009 that an infection with Bonamia ostreae had been detected in wild oysters from the county of Aust-Agder in the south of Norway and that a control zone and a surveillance zone around the area affected had been established.
 
 By letter dated 23 April 2010 (event No 554681), Norway has confirmed to the EFTA Surveillance Authority that the presence of Bonamia ostreae in the wild oysters from the county of Aust-Agder in the south of Norway could not be excluded and, hence, that no conclusive evidence could justify the lifting of a control and surveillance zone around the relevant area.
 
