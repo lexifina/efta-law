@@ -306,7 +306,7 @@ The recapitalisation of financial institutions ( [1] ) in the current financial 
 
 (3) Until December 2008, the Commission approved recapitalisation schemes in three Member States, as well as individual recapitalisation measures, in line with the principles laid down in the so-called Banking Communi cation ( [5] ). Recapitalisation, notably in the form of ordinary and preferred shares, has been authorized, subject in particular to the introduction of market-oriented remuneration rates, appropriate behavioural safeguards and regular review. However, as the nature, scope and conditions of recapitalisation schemes currently being envisaged vary considerably, both Member States and potential beneficiary institutions have called for more detailed guidance as to whether specific forms of recapitalisation would be acceptable under State aid rules. In particular, some States envisage the recapitalisation of banks, not primarily to rescue them but rather to ensure lending to the real economy. The present Guidelines provide guidance for new recapitalisation schemes and opens the possibility for adjustment of existing recapitalisation schemes.
 
-C o m m o n o b j e c t i v e s : R e s t o r i n g f i n a n c i a l s t a b i l i t y , e n s u r i n g l e n d i n g t o t h e r e a l e c o n o m y a n d d e a l i n g w i t h t h e s y s t e m i c r i s k o f p o s s i b l e i n s o l v e n c y
+Common objectives: Restoring financial stability, ensuring lending to the real economy and dealing with the systemic risk of possible insolvency
 
 (4) In the context of the current situation in the financial markets, the recapitalisation of banks can serve a number of objectives. First, recapitalisations contribute to the restoration of financial stability and help restore the confidence needed for the recovery of interbank lending. Moreover, additional capital provides a cushion in recessionary times to absorb losses and limits the risk of banks becoming insolvent. Under current conditions, triggered in particular by the collapse of Lehman Brothers, fundamentally sound banks may require capital injections to respond to a wide spread perception that higher capital ratios are necessary in view of the past underestimation of risk and the increased cost of funding.
 
@@ -322,7 +322,7 @@ C o m m o n o b j e c t i v e s : R e s t o r i n g f i n a n c i a l s t a b i 
 
 ( [5] ) See Commission decision of 13 October 2008 in case N 507/2008 Financial Support Measures to the banking Industry in the UK (OJ C 290, 13.11.2008, p. 4), Commission decision of 27 October 2008 in case N 512/2008 Support measures for financial institutions in Germany (OJ C 293, 15.11.2008, p. 2) and Commission decision of 19 November 2008 in case N 560/2008 Support measures for the credit institutions in Greece, Commission decision of 12 November 2008 in case N 528/2008 the Netherlands, Aid to ING Groep N.V, Commission decision of 25 November 2008 in case NN 68/2008 on Latvian State support to JSC Parex Banka.
 
-P o s s i b l e c o m p e t i t i o n c o n c e r n s
+Possible competition concerns
 
 (7) With these common objectives in mind, the assessment of any recapitalisation scheme or measure must take into account possible distortions of competition at three different levels.
 
@@ -344,7 +344,7 @@ P o s s i b l e c o m p e t i t i o n c o n c e r n s
 
 ( [6] ) See Annex 1 for more details.
 
-R e c o m m e n d a t i o n s o f t h e G o v e r n i n g C o u n c i l o f t h e E u r o p e a n C e n t r a l B a n k ( E C B )
+Recommendations of the Governing Council of the European Central Bank (E C B)
 
 (16) In the Recommendations of its Governing Council of 20 November 2008, the European Central Bank proposed a methodology for benchmarking the pricing of State recapitalisation measures for fundamentally sound institutions in the Euro area. The guiding considerations underlying these Recommendations fully reflect the principles set out in this introduction. In line with its specific tasks and responsibilities, the ECB placed particular emphasis on the effectiveness of recapitalisation measures with a view to strengthening financial stability and fostering the undis turbed flow of credit to the real economy. At the same time, it underlined the need for market-oriented pricing, including the specific risk of the individual beneficiary banks and the need to preserve a level playing field between competing banks.
 
@@ -386,7 +386,7 @@ R e c o m m e n d a t i o n s o f t h e G o v e r n i n g C o u n c i l o f t h 
 
 (25) At the same time, the total expected return on recapitalisation to the State should not be too distant from current market prices because (i) it should avoid the pre-crisis under-pricing of risk, (ii) it needs to reflect the uncertainty about the timing and level of a new price equilibrium, (iii) it needs to provide incentives for exiting the scheme and (iv) it needs to minimise the risk of competition distortions between EEA States, as well as between those banks which raise capital on the market today without any State aid. A remuneration rate not too distant from current market prices is essential to avoid crowding out recapitalisation via the private sector and facilitating the return to normal market conditions.
 
-E n t r y l e v e l p r i c e f o r r e c a p i t a l i s a t i o n s
+Entry level price for recapitalisations
 
 (26) In the ‘Recapitalisation Communication’ ( [14] ), the Commission described methods to determine the entry level price for recapitalisations. The Authority will apply the methods described below in a similar manner, taking into account that the EFTA States are outside the Eurosystem. The Commission considers that an adequate method to determine the price of recapitalisations is provided by the Eurosystem recommendations of 20 November 2008. The remun erations calculated using this methodology represent in the view of the Eurosystem an appropriate basis (entry level) for the required nominal rate of return for the recapitalisation of fundamentally sound banks. This price may be adjusted upwards to account for the need to encourage the redemption of state capital ( [15] ). The Commission considers that such adjustments will also serve the objective of protecting undistorted competition.
 
@@ -412,7 +412,7 @@ E n t r y l e v e l p r i c e f o r r e c a p i t a l i s a t i o n s
 
 (30) The Authority will also accept alternative pricing methodologies, provided they lead to remunerations that are higher than the above methodology.
 
-I n c e n t i v e s f o r S t a t e c a p i t a l r e d e m p t i o n
+Incentives for State capital redemption
 
 (31) Recapitalisation measures need to contain appropriate incentives for state capital to be redeemed when the market so allows ( [17] ). The simplest way to provide an incentive for banks to look for alternative capital is for EFTA States to require an adequately high remuneration for the state recapitalisation. For that reason, the Authority considers it useful that an add-on be generally added to the entry price determined ( [18] ) to incentivise exit. A pricing structure including increase over time and step-up clauses will reinforce this mechanism to incentivise exit.
 
@@ -422,7 +422,7 @@ I n c e n t i v e s f o r S t a t e c a p i t a l r e d e m p t i o n
 
 (34) The Authority will assess proposed exit mechanisms on a case-by-case basis. In general, the higher the size of the recapitalization and the higher the risk profile of the beneficiary bank, the more necessary it becomes to set out a clear exit mechanism. The combination of the level and type of remuneration and, where and to the extent appropriate, a restrictive dividend policy, needs to represent, in its entirety, a sufficient exit incentive for the beneficiary banks. The Authority considers, in particular, that restrictions on payment of dividends are not needed where the level of pricing correctly reflects the banks’ risk profile, and step-up clauses or comparable elements provide sufficient incentives for exit and the recapitalisation is limited in size.
 
-P r e v e n t i o n o f u n d u e d i s t o r t i o n s o f c o m p e t i t i o n
+Prevention of undue distortions of competition
 
 (35) The Guidelines on financial institutions stresses, in point 35, the need for safeguards against possible abuses and distortions of competition in recapitalisation schemes. Point 38 of the Guidelines on financial institutions requires capital injections to be limited to the minimum necessary and not to allow the beneficiary to engage in aggressive commercial strategies which would be incompatible with the underlying objectives of recapitalisation ( [20] ).
 
@@ -444,7 +444,7 @@ The proportionality assessment is further influenced by the relative size of the
 
 (39) When EFTA States use recapitalisation with the objective of financing the real economy, they have to ensure that the aid effectively contributes to this. To that end, in accordance with national regulation, they should attach effective and enforceable national safeguards to recapitalisation which ensure that the injected capital is used to sustain lending to the real economy.
 
-R e v i e w
+Review
 
 (40) In addition, as indicated in the Guidelines on financial institutions ( [21] ), recapitalisations should be subject to regular review. Six months after their introduction, EFTA States should submit a report to the Authority on the implemen tation of the measures taken. The report needs to provide complete information on:
 
@@ -634,7 +634,7 @@ In addition, all the 26 measures covered are open to SMEs, allowing EFTA States 
 
 4.2. Compatible limited amount of aid
 
-4.2.1. E x i s t i n g f r a m e w o r k
+4.2.1. Existing framework
 
 (34) Article 2 of the de minimis Regulation ( [13] ) as adapted to the EEA Agreement states that:
 
@@ -642,7 +642,7 @@ In addition, all the 26 measures covered are open to SMEs, allowing EFTA States 
 
 The total de minimis aid granted to any one undertaking shall not exceed EUR 200 000 over any period of three fiscal years. The total de minimis aid granted to any one undertaking active in the road transport sector shall not exceed EUR 100 000 over any period of three fiscal years. These ceilings shall apply irrespective of the form of the de minimis aid or the objective pursued and regardless of whether the aid granted by the EFTA State is financed entirely or partly by resources of Community origin. The period shall be determined by reference to the fiscal years used by the undertaking in the EFTA State concerned’.
 
-4.2.2. N e w m e a s u r e
+4.2.2. New measure
 
 (35) The financial crisis is affecting not only structurally weak companies but also companies which will find them selves facing a sudden shortage or even unavailability of credit. An improvement in the financial situation of those companies will have positive effects for the whole EEA economy.
 
@@ -672,11 +672,11 @@ The total de minimis aid granted to any one undertaking shall not exceed EUR 200
 
 4.3. Aid in the form of guarantees
 
-4.3.1. E x i s t i n g f r a m e w o r k
+4.3.1. Existing framework
 
 (38) The Guidelines on State aid in the form of guarantees aim at giving EFTA States detailed guidance about the principles on which the Authority intends to base its interpretation of Articles 61 and 62 of the EEA Agreement and the application thereof to state guarantees. In particular, the Guidelines specify the conditions under which State aid can be considered not to be present. It does not provide compatibility criteria for assessment of guarantees.
 
-4.3.2. N e w m e a s u r e
+4.3.2. New measure
 
 (39) In order to further encourage access to finance and to reduce the current high risk aversion on the part of banks, subsidised loan guarantees for a limited period can be an appropriate and well targeted solution to give firms easier access to finance.
 
@@ -710,11 +710,11 @@ The total de minimis aid granted to any one undertaking shall not exceed EUR 200
 
 4.4. Aid in the form of a subsidised interest rate
 
-4.4.1. E x i s t i n g f r a m e w o r k
+4.4.1. Existing framework
 
 (41) The Guidelines on reference and discount rates establish a method for calculation of the reference rate, based on the one-year interbank offered rate (IBOR) increased by margins ranging from 60 to 1 000 base points, depending on the creditworthiness of the company and the level of collateral offered. If EFTA States apply that method, the interest rate does not contain State aid.
 
-4.4.2. N e w m e a s u r e
+4.4.2. New measure
 
 (42) Companies may have difficulties in finding finance in the current market circumstances. Therefore the Authority will accept that public or private loans are granted at an interest rate which is at least equal to the central bank overnight rate plus a premium equal to the difference between the average one year interbank rate and the average of the central bank overnight rate over the period from 1 January 2007 to 30 June 2008, plus the credit risk premium corresponding to the risk profile of the recipient, as stipulated by the Authority’s Guidelines on reference and discount rates.
 
@@ -726,7 +726,7 @@ The total de minimis aid granted to any one undertaking shall not exceed EUR 200
 
 4.5. Aid for the production of green products
 
-4.5.1. E x i s t i n g f r a m e w o r k
+4.5.1. Existing framework
 
 (44) The Guidelines on reference and discount rates establish a method for calculation of the reference rate, based on the one-year interbank offered rate (IBOR) increased by margins ranging from 60 to 1 000 base points, depending on the creditworthiness of the company and the level of collateral offered. If EFTA States apply that method, the interest rate does not contain State aid.
 
@@ -734,7 +734,7 @@ The total de minimis aid granted to any one undertaking shall not exceed EUR 200
 
 ( [20] ) EFTA States wishing to use this facility have to publish the daily overnight rates online and make them available to the Authority. ( [21] ) See footnote 14 above.
 
-4.5.2. N e w m e a s u r e
+4.5.2. New measure
 
 (45) Because of the current financial crisis, companies are also finding it more difficult to gain access to finance for production of more environmentally friendly products. Aid in the form of guarantees may not be sufficient to finance costly projects aiming at increasing environmental protection by adapting earlier to future standards not yet in force or by going beyond such standards.
 
@@ -780,7 +780,7 @@ The total de minimis aid granted to any one undertaking shall not exceed EUR 200
 
 4.6. Risk capital measures
 
-4.6.1. E x i s t i n g f r a m e w o r k
+4.6.1. Existing framework
 
 (50) The Guidelines on State aid to promote risk capital investments in small and medium-sized enterprises set out the conditions under which State aid supporting risk capital investment may be considered compatible with the functioning of the EEA Agreement in accordance with Article 61(3) of the EEA Agreement.
 
@@ -790,7 +790,7 @@ The total de minimis aid granted to any one undertaking shall not exceed EUR 200
 
 (53) Point 5.1(a) of the same Guidelines states that ‘the Authority is aware of the constant fluctuation of the risk capital market and of the equity gap over time, as well as of the different degree by which enterprises are affected by the market failure depending on their size, on their stage of business development, and on their economic sector. Therefore, the Authority is prepared to consider declaring risk capital measures providing for investment tranches exceeding the threshold of EUR 1,5 million per enterprise per year compatible with the functioning of the EEA Agreement, provided the necessary evidence of the market failure is submitted’.
 
-4.6.2. T e m p o r a r y a d a p t a t i o n o f t h e e x i s t i n g r u l e s
+4.6.2. Temporary adaptation of the existing rules
 
 (54) The turmoil on the financial market has had a negative effect on the risk capital market for early growth SMEs by tightening the availability of risk capital. Due to the currently greatly increased risk perception associated with risk capital linked with uncertainties resulting from possibly lower yield expectations, investors are currently tending to invest in safer assets the risks of which are easier to assess as compared to those associated with risk capital investments. Furthermore the illiquid nature of risk capital investments has proven to be a further disincentive for investors. There is evidence that the resulting restricted liquidity under current market circumstances has widened the equity gap for SMEs. It is therefore considered appropriate to temporarily raise the safe-harbour threshold for risk capital investments to meet the increased equity gap and to temporarily lower the percentage of minimum private investor participation to 30 % also in the case of measures targeting SMEs in non assisted areas.
 
