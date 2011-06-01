@@ -42,7 +42,7 @@ The Authority’s Decision No 537/09/COL to initiate the procedure was published
 
 The Authority received comments from the Norwegian Association for Fitness (the NAF) (Treningsforbundet) (3) and the European Health & Fitness Association (the EHFA). On 2 November 2010, the Authority held a meeting with the NAF. By letters dated 20 September 2010 (Event No 567099) and 9 November 2010 (Event No 576711) the Authority forwarded the comments and the information provided in the meeting to the Norwegian authorities, which submitted comments by letter dated 10 January 2011 (Event No 582713).
 
-The Norwegian authorities submitted further comments by letters dated 14 March 2011 (Event No 590193) and 22 March 2011 (Event No 591454), and email dated 28 March 2011 (Event No 592463).
+The Norwegian authorities submitted further comments by letters dated 14 March 2011 (Event No 590193) and 22 March 2011 (Event No 591454), and e-mail dated 28 March 2011 (Event No 592463).
 
 2. The Kippermoen Leisure Centre (the KLC) and its fitness centre
 
