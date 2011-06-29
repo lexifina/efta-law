@@ -38,7 +38,7 @@ From October to December 2008, the EFTA Surveillance Authority (the ‘Authority
 
 On 27 May 2009, the Icelandic authorities notified the Mortgage Loan Scheme to the Authority (Event No 519720).
 
-By letter dated 25 June 2009 (Event No 520515) and email dated 29 June 2009 (Event No 523605), the Authority requested the Icelandic authorities to provide additional information. The Icelandic authorities replied by letter on 27 July 2009 (Event No 525671) and on 28 August 2009 (Event No 528493).
+By letter dated 25 June 2009 (Event No 520515) and e-mail dated 29 June 2009 (Event No 523605), the Authority requested the Icelandic authorities to provide additional information. The Icelandic authorities replied by letter on 27 July 2009 (Event No 525671) and on 28 August 2009 (Event No 528493).
 
 The case was also discussed during a conference call between the Authority and the Icelandic authorities on 1 July 2009, and again on 4 November 2009 in the context of the State Aid Package Meeting in Iceland.
 
