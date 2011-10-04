@@ -4,7 +4,7 @@ Anhang
 
 Beschluss Nr. 7/2011 des Rates zur Änderung der Anlage zum Anhang Q der Konvention (Luftverkehr)[1]
 
-Der Rat, gestützt auf dem Willen der Mitgliedstaaten, die Konvention regelmässig zu aktualisieren gemäss Entwicklungen des Abkommens über den Europäischen Wirtschaftsraum und den Bilateralen Verträgen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft und ihrer Mitgliedstaaten, gestützt auf Art. 53 Abs. 3 der Konvention, welcher dem Rat die Befug-nis erteilt, die Anlage zum Anhang Q der Konvention zu ändern, gestützt auf die Empfehlung des Luftverkehrsausschusses in seinem Bericht an den Rat, die Anlage zum Anhang Q der Konvention zu ändern, beschliesst:
+Der Rat, gestützt auf dem Willen der Mitgliedstaaten, die Konvention regelmässig zu aktualisieren gemäss Entwicklungen des Abkommens über den Europäischen Wirtschaftsraum und den Bilateralen Verträgen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft und ihrer Mitgliedstaaten, gestützt auf Art. 53 Abs. 3 der Konvention, welcher dem Rat die Befugnis erteilt, die Anlage zum Anhang Q der Konvention zu ändern, gestützt auf die Empfehlung des Luftverkehrsausschusses in seinem Bericht an den Rat, die Anlage zum Anhang Q der Konvention zu ändern, beschliesst:
 
 1. Der Appendix zum Anhang Q der Konvention ist wie folgt geändert:
 
@@ -12,7 +12,7 @@ a) Im Punkt 1 (Drittes Paket zur Liberalisierung und sonstige Regeln für die Zi
 
 "Nr. 92/14
 
-Richtlinie des Rates vom 2. März 1992 zur Einschränkung des Be-triebs von Flugzeugen des Teils II Kapitel 2 Band 1 des Anhangs 16 zum Abkommen über die Internationale Zivilluftfahrt, 2. Ausgabe (1988). (Art. 1-11)"
+Richtlinie des Rates vom 2. März 1992 zur Einschränkung des Betriebs von Flugzeugen des Teils II Kapitel 2 Band 1 des Anhangs 16 zum Abkommen über die Internationale Zivilluftfahrt, 2. Ausgabe (1988). (Art. 1-11)"
 
 b) Nach der Bezugnahme auf die Verordnung (EG) Nr. 889/2002 des Europäischen Parlaments und des Rates wird im Punkt 1 (Drittes Paket zur Liberalisierung und sonstige Regeln für die Zivilluftfahrt) Folgendes hinzugefügt:
 
@@ -20,13 +20,13 @@ b) Nach der Bezugnahme auf die Verordnung (EG) Nr. 889/2002 des Europäischen Pa
 
 "Nr. 285/2010
 
-Verordnung der Kommission vom 6. April 2010 zur Änderung der Verordnung (EG) Nr. 785/2004 des Europäischen Parlaments und des Rates über Versicherungsanforderungen an Luftfahrtun-ternehmen und Luftfahrzeugbetreiber."
+Verordnung der Kommission vom 6. April 2010 zur Änderung der Verordnung (EG) Nr. 785/2004 des Europäischen Parlaments und des Rates über Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrzeugbetreiber."
 
 c) Nach der Bezugnahme auf die Verordnung (EG) Nr. 8/2008 der Kommission wird im Punkt 2 (Technische Harmonisierung) Folgendes hinzugefügt:
 
 "Nr. 859/2008
 
-Verordnung der Kommission vom 20. August 2008 zur Änderung der Verordnung (EG) Nr. 3922/91 des Rates in Bezug auf gemein-same technische Vorschriften und Verwaltungsverfahren für den gewerblichen Luftverkehr mit Flächenflugzeugen."
+Verordnung der Kommission vom 20. August 2008 zur Änderung der Verordnung (EG) Nr. 3922/91 des Rates in Bezug auf gemeinsame technische Vorschriften und Verwaltungsverfahren für den gewerblichen Luftverkehr mit Flächenflugzeugen."
 
 d) Nach der Bezugnahme auf die Verordnung (EG) Nr. 474/2006 der Kommission wird im Punkt 3 (Luftsicherheit) Folgendes hinzugefügt:
 
@@ -40,11 +40,11 @@ Verordnung der Kommission vom 12. November 2007 zur Festlegung von Durchführung
 
 Nr. 287/2008
 
-Verordnung der Kommission vom 28. März 2008 zur Verlänge-rung der im Art. 2c Abs. 3 der Verordnung (EG) Nr. 1702/2003 vorgesehenen Gültigkeitsdauer.
+Verordnung der Kommission vom 28. März 2008 zur Verlängerung der im Art. 2c Abs. 3 der Verordnung (EG) Nr. 1702/2003 vorgesehenen Gültigkeitsdauer.
 
 Nr. 351/2008
 
-Verordnung der Kommission vom 16. April 2008 zur Anwendung der Richtlinie 2004/36/EG des Europäischen Parlaments und des Rates hinsichtlich der Priorisierung der Vorfeldinspektion von Luftfahrzeugen, die Flughäfen in der Gemeinschaft anfliegen. Verordnung der Kommission vom 27. Oktober 2008 zur Änderung der Verordnung (EG) Nr. 2042/2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tä-tigkeiten ausführen.
+Verordnung der Kommission vom 16. April 2008 zur Anwendung der Richtlinie 2004/36/EG des Europäischen Parlaments und des Rates hinsichtlich der Priorisierung der Vorfeldinspektion von Luftfahrzeugen, die Flughäfen in der Gemeinschaft anfliegen. Verordnung der Kommission vom 27. Oktober 2008 zur Änderung der Verordnung (EG) Nr. 2042/2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen.
 
 Nr. 1057/2008
 
@@ -66,7 +66,7 @@ Nr. 2008/49/EG
 
 Richtlinie der Kommission vom 16. April 2008 zur Änderung von Anhang II der Richtlinie 2004/36/EG des Europäischen Parlaments und des Rates in Bezug auf die Durchführung von Flugfeldin-spektionen an Luftfahrzeugen, die Flughäfen in der Gemeinschaft anfliegen.
 
-Verordnung der Kommission vom 5. Februar 2010 zur Änderung der Verordnung (EG) Nr. 2042/2003 zur Aufrechthaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Er-zeugnissen, Teilen und Ausrüstungen und die Erteilung von Ge-nehmigungen für Organisationen und Personen, die diese Tätig-keiten ausführen."
+Verordnung der Kommission vom 5. Februar 2010 zur Änderung der Verordnung (EG) Nr. 2042/2003 zur Aufrechthaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen."
 
 e) Der Wortlaut in Ziff. 4 (Luftsicherheit) wird durch folgenden Wortlaut ersetzt:
 
@@ -116,7 +116,7 @@ Verordnung der Kommission vom 8. November 2007 über die Si-cherheitsaufsicht im
 
 Nr. 482/2008
 
-Verordnung der Kommission vom 30. Mai 2008 über die Einrich-tung eines Systems zur Gewährleistung der Software-Sicherheit durch Flugsicherungsorganisationen und zur Änderung von Anhang II der Verordnung (EG) Nr. 2096/2005 der Kommission.
+Verordnung der Kommission vom 30. Mai 2008 über die Einrichtung eines Systems zur Gewährleistung der Software-Sicherheit durch Flugsicherungsorganisationen und zur Änderung von Anhang II der Verordnung (EG) Nr. 2096/2005 der Kommission.
 
 Nr. 668/2008
 
@@ -138,7 +138,7 @@ Verordnung der Kommission vom 16. Januar 2009 zur Änderung der Verordnung (EG) 
 
 Nr. 1794/2006
 
-Verordnung der Kommission vom 6. Dezember 2006 zur Einfüh-rung einer gemeinsamen Gebührenregelung für Flugsicherungs-dienste (anwendbar für die Schweiz mit dem Inkrafttreten der ent-sprechenden schweizerischen Rechtsbestimmungen, spätestens aber am 1. Januar 2012)."
+Verordnung der Kommission vom 6. Dezember 2006 zur Einführung einer gemeinsamen Gebührenregelung für Flugsicherungs-dienste (anwendbar für die Schweiz mit dem Inkrafttreten der entsprechenden schweizerischen Rechtsbestimmungen, spätestens aber am 1. Januar 2012)."
 
 g) Nach der Bezugnahme auf die Verordnung (EG) Nr. 261/2004 der Kommission wird im Punkt 6 (Verschiedenes) Folgendes hinzugefügt:
 
@@ -152,11 +152,11 @@ Verordnung des Europäischen Parlaments und des Rates vom 27. Februar 2003 über
 
 Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
 
-Diese Verordnung ist nicht anwendbar auf dem Territorium Liech-tensteins.
+Diese Verordnung ist nicht anwendbar auf dem Territorium Liechtensteins.
 
 Nr. 1358/2003
 
-Verordnung der Kommission vom 31. Juli 2003 zur Durchführung der Verordnung (EG) Nr. 437/2003 des Europäischen Parlaments und des Rates über die statistische Erfassung der Beförde-rung von Fluggästen, Fracht und Post im Luftverkehr und zur Änderung der Anhänge I und II der genannten Verordnung. Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
+Verordnung der Kommission vom 31. Juli 2003 zur Durchführung der Verordnung (EG) Nr. 437/2003 des Europäischen Parlaments und des Rates über die statistische Erfassung der Beförderung von Fluggästen, Fracht und Post im Luftverkehr und zur Änderung der Anhänge I und II der genannten Verordnung. Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
 
 a) Diese Verordnung ist nicht anwendbar auf dem Territorium Liechtensteins.
 
@@ -188,6 +188,6 @@ ENVD Vadsø 1 ENZV Stavanger Sola 3
 
 2. Der Beschluss tritt ab sofort in Kraft.
 
-3. Der EFTA-Generalsekretär wird beauftragt, den vorliegenden Beschluss dem Generalsekretariat der Europäischen Kommission mit-zuteilen.
+3. Der EFTA-Generalsekretär wird beauftragt, den vorliegenden Beschluss dem Generalsekretariat der Europäischen Kommission mitzuteilen.
 
-4. Der EFTA-Generalsekretär wird beauftragt, den Text dieses Be-schlusses beim Depositar zu hinterlegen.
+4. Der EFTA-Generalsekretär wird beauftragt, den Text dieses Beschlusses beim Depositar zu hinterlegen.
