@@ -160,7 +160,7 @@ Subsequently, the Authority and the parties held various meetings and exchanged 
 
 15 Event # 554680 and event # 557795.
 
-16 Event # 558536, letter from Fjord Line dated 21 May 2010. The letter was sent to Color Line by email (event # 558567) on 26 May 2011. On 27 May 2011, Fjord Line submitted certain amendments to its comments (event # 558801), which were forwarded to Color Line the same day (event # 558800). 17 Event # 559296, email with attachments from Bastø-Fosen dated 3 June 2010; sent to Color Line on 4 June 2010 (event # 559327).
+16 Event # 558536, letter from Fjord Line dated 21 May 2010. The letter was sent to Color Line by e-mail (event # 558567) on 26 May 2011. On 27 May 2011, Fjord Line submitted certain amendments to its comments (event # 558801), which were forwarded to Color Line the same day (event # 558800). 17 Event # 559296, e-mail with attachments from Bastø-Fosen dated 3 June 2010; sent to Color Line on 4 June 2010 (event # 559327).
 
 18 Commission Notice on Best Practices for the conduct of proceedings concerning Articles 101 and 102 TFEU (OJ C 308, 20.10.2011), p. 15.
 
@@ -358,7 +358,7 @@ Frederikshavn route was NOK 202.17 (albeit on a longer trip) and estimated avera
 
 51 Event # 553056, Color Line’s Reply to the SO, paragraph 159 (“Andelen ombordsalg er høy og andelen billettinntekter er lav sammenliknet med lengre fergelinjer til f.eks. Danmark og Tyskland”). 52 Event # 553056, Color Line’s Reply to the SO, paragraphs 142-143. “Cruise” in this regard refers to passengers who return on the same ferry (“Cruisepassasjerer er passasjerer som reiser tur-retur med samme ferge”).
 
-53 Event # 568548, email from Color Line dated 6 September 2010 (“Basert på tallene over, kan det meget omtrentlig anslås at transportkundene med handlemotiv utgjør mellom 60-75 % av totalt antall reisende (begge veier)”).
+53 Event # 568548, e-mail from Color Line dated 6 September 2010 (“Basert på tallene over, kan det meget omtrentlig anslås at transportkundene med handlemotiv utgjør mellom 60-75 % av totalt antall reisende (begge veier)”).
 
 54 Event # 553056, Color Line’s Reply to the SO, paragraph 161 (“En høy andel av de reisende kjøper alkohol og tobakk om bord.”).
 
@@ -1054,11 +1054,11 @@ Kystlink
 
 189 Event # 401818, reply of Color Line dated 6 December 2006, p. 10.
 
-190 Event # 371458, p. 43 (HZI 53 1/1), internal Color Line email dated 12 November 2003, referring to a meeting between Grenland Industriutvikling / Kystlink at which Color Line was informed that Kystlink was looking for new tonnage in the market, and to the fact that Color Line, as a consequence of this, had engaged a broker to look for corresponding tonnage: “Viser til vårt seneste møte med Grenland lndustriutvikling / Kystlink. Som nevnt i møtet er Kystlink i markedet for ny ro-pax tonnasje (20 knop, 12 - 1500 lm, pax sertifikat) ifm varslet utskiftning av M/S Boa Vista. Oppdraget er etter våre opplysninger gitt til Brax Shipping. Vi har som konsekvens av nevnte engasjert […] i Simsonship til å søke i markedet etter tilsvarende tonnasje (høy kvalitetl/levering snarest/bb). Dette som et alternativ til M/S Skagen som idag går i paralell rute med Kystlink. (er idag fullt utnyttet nordover slik at Kystlink tar markedsandeler / veksten i dette segmentet samt presser ratene)”).
+190 Event # 371458, p. 43 (HZI 53 1/1), internal Color Line e-mail dated 12 November 2003, referring to a meeting between Grenland Industriutvikling / Kystlink at which Color Line was informed that Kystlink was looking for new tonnage in the market, and to the fact that Color Line, as a consequence of this, had engaged a broker to look for corresponding tonnage: “Viser til vårt seneste møte med Grenland lndustriutvikling / Kystlink. Som nevnt i møtet er Kystlink i markedet for ny ro-pax tonnasje (20 knop, 12 - 1500 lm, pax sertifikat) ifm varslet utskiftning av M/S Boa Vista. Oppdraget er etter våre opplysninger gitt til Brax Shipping. Vi har som konsekvens av nevnte engasjert […] i Simsonship til å søke i markedet etter tilsvarende tonnasje (høy kvalitetl/levering snarest/bb). Dette som et alternativ til M/S Skagen som idag går i paralell rute med Kystlink. (er idag fullt utnyttet nordover slik at Kystlink tar markedsandeler / veksten i dette segmentet samt presser ratene)”).
 
-191 On 12 November 2003, Color Line received information about possible vessels from the brokers involved in the transaction, including information on MS Thjelvar to the effect, inter alia, that the b/b (bareboat) rate was EUR 9000 per day (event # 371451, HZI 42). It appears that Color Line responded to this offer: on 14 November, the owner of MS Thjelvar sent an email to Color Line, advising it to “react promptly” if it was interested in the vessel (event # 372630, MSG 0353, event # 371451, HZI 41). Only hours later, Color Line’s brokers emailed the owner of MS Thjelvar stating the terms that Color Line had authorised them to offer for the vessel. The email shows that the price offered had been raised to EUR 12000 per day (event # 371451, HZI 39). Color Line only inspected MS Thjelvar the following day (event # 371451, HZI 34). In a hand-written account of the technical inspection, the vessel is said to be “in good repair, but some cosmetic internal and external upgrading should be considered” (event # 371451 HZI 34). Color Line signed the charter party for MS Thjelvar on 17 November 2003 (event # 371451 HZI 46).
+191 On 12 November 2003, Color Line received information about possible vessels from the brokers involved in the transaction, including information on MS Thjelvar to the effect, inter alia, that the b/b (bareboat) rate was EUR 9000 per day (event # 371451, HZI 42). It appears that Color Line responded to this offer: on 14 November, the owner of MS Thjelvar sent an e-mail to Color Line, advising it to “react promptly” if it was interested in the vessel (event # 372630, MSG 0353, event # 371451, HZI 41). Only hours later, Color Line’s brokers e-mailed the owner of MS Thjelvar stating the terms that Color Line had authorised them to offer for the vessel. The e-mail shows that the price offered had been raised to EUR 12000 per day (event # 371451, HZI 39). Color Line only inspected MS Thjelvar the following day (event # 371451, HZI 34). In a hand-written account of the technical inspection, the vessel is said to be “in good repair, but some cosmetic internal and external upgrading should be considered” (event # 371451 HZI 34). Color Line signed the charter party for MS Thjelvar on 17 November 2003 (event # 371451 HZI 46).
 
-192 Event # 371089, p. 48 (JAA 50 1/1), email from […] to board members, November 2003 (unofficial translation from Norwegian by the Authority: “Til styret i Color Line A S. Til orientering. Vi har i dag undertegnet vedlagte BB certeparti for å sikre oss båten “M/S Thjelvar” som erstatning for M/S Skagen. Som kjent har Kystlink også vært i avsluttende forhandlinger om samme båt og vi håper
+192 Event # 371089, p. 48 (JAA 50 1/1), e-mail from […] to board members, November 2003 (unofficial translation from Norwegian by the Authority: “Til styret i Color Line A S. Til orientering. Vi har i dag undertegnet vedlagte BB certeparti for å sikre oss båten “M/S Thjelvar” som erstatning for M/S Skagen. Som kjent har Kystlink også vært i avsluttende forhandlinger om samme båt og vi håper
 
 185. By chartering the MS Thjelvar, Color Line acted in direct response to Kystlink’s activities with regard to the Sandefjord – Strömstad route.
 
@@ -1072,7 +1072,7 @@ Kystlink
 
 190. The Authority understands that Color Line has in fact continued to claim that the decision to allow Kystlink access to Torskholmen was contrary to the harbour agreement and has refused to sign a new agreement with the Municipality of Strömstad. Indeed, as recently as June 2008, when a prolongation of Kystlink’s two-year harbour agreement with the Municipality of med dette å kunne komme Kystlink i forkjøpet med hensyn til disponeringen av denne båten for dermed å kunne forsvare våre linjer ut ifra Vestfold. Mvh […]”).
 
-193 See event # 401818, reply of Color Line dated 6 December 2006, annex 18, p. 22 et seq. 194 Event # 371458, p. 43 (HZI 53 1/1), internal Color Line email dated 13 November 2003. Event # 401818, annex 18 to Color Line’s reply dated 4 December 2006, p. 22 et seq, p. 62 et seq, p. 75-76, p. 78-80.
+193 See event # 401818, reply of Color Line dated 6 December 2006, annex 18, p. 22 et seq. 194 Event # 371458, p. 43 (HZI 53 1/1), internal Color Line e-mail dated 13 November 2003. Event # 401818, annex 18 to Color Line’s reply dated 4 December 2006, p. 22 et seq, p. 62 et seq, p. 75-76, p. 78-80.
 
 195 See event # 401817, reply of Color Line dated 6 December 2006, annex 18, p. 31.
 
@@ -1342,7 +1342,7 @@ The natural conditions for a deep harbour are good, which is why it is considere
 
 231 Event # 468237, 2003 in-depth general plan for Högdalsnäset, p. 18, referring to the 2001 decision of the Swedish Maritime Administration (unofficial translation from Swedish by the Authority: “avses ges en mera generell framtida användingsmöjlighet”). The decision of the Maritime Administration of 22 October 2001 entitled “Sjöfartens Riksinteressen” is available at http://www.sjofartsverket.se/sv/e-bibliotek/Rapporter--remissvar1/2001/.
 
-232 Event # 371458 p. 58 (HZI 57 1/1), email from […] reporting in 2000 that the Ministry in Stockholm needed to be involved in order to achieve a change of use for the deep sea quay area in question (“Departementet i Stockholm må inn i bildet skal man få til en bruksendring på dette dypvannskai-området”).
+232 Event # 371458 p. 58 (HZI 57 1/1), e-mail from […] reporting in 2000 that the Ministry in Stockholm needed to be involved in order to achieve a change of use for the deep sea quay area in question (“Departementet i Stockholm må inn i bildet skal man få til en bruksendring på dette dypvannskai-området”).
 
 233 See event # 468237, p. 19, in-depth general plan of 2003 for Högdalsnäset. The 2002 General Plan is available at:
 
@@ -1418,7 +1418,7 @@ Private ownership of Kålvik
 
 255. As regards the private ownership of Kålvik, it appears that this factor has played a role as an impediment to new entry during the relevant period. Color Line has argued that the landowner, Skanska, seems to have been very interested in achieving an agreement with a ferry operator at Kålvik during the entire period under examination.[249]
 
-256. However, documents obtained by the Authority during the inspection carried out at Color Line’s premises provide a more nuanced picture. In an email from […] to Color Line management in June 2003, it was reported that Skanska hesitated to initiate cooperation with Larvik-Strømstadlinjen but, on the other hand, that it had asked whether a container harbour at Kålvik would interest Color Line.[250] In September 2001, it was reported internally in Color Line that Skanska would welcome Color Line as developer of Kålvik but that Color
+256. However, documents obtained by the Authority during the inspection carried out at Color Line’s premises provide a more nuanced picture. In an e-mail from […] to Color Line management in June 2003, it was reported that Skanska hesitated to initiate cooperation with Larvik-Strømstadlinjen but, on the other hand, that it had asked whether a container harbour at Kålvik would interest Color Line.[250] In September 2001, it was reported internally in Color Line that Skanska would welcome Color Line as developer of Kålvik but that Color
 
 247 Event # 408737, p. 8 (unofficial translation from Swedish by the Authority: “Det är riktigt att någon hamnanläggning i Kålvik inte forverkligats.”).
 
@@ -1974,7 +1974,7 @@ However, although the Municipality had understood that Color Line had accepted t
 
 345 Event # 432050, p. 1 and 3 et seq, reply from Strömstad Municipality dated 29 July 2007. 346 Event # 401822, p. 57-60, reply from Color Line dated 4 December 2006, annex 9.
 
-347 Event # 401822, p. 66 (email from Strömstad Municipality to Color Line dated 8 March 2001 referring (inter alia) to Color Line’s request that paragraph 7 of the 1991 harbour agreement (the exclusivity clause) be transferred to the new agreement and responding that politically that would not be possible, and stating that it was very regrettable that such important issues in relation to the agreement were raised in “added time”, and asking whether Color Line intended to sign the agreement which “everybody thought had been accepted by the company”); event # 432050, reply from Strömstad Municipality dated 29 July 2007, p.1 (reply to question 2) and p. 17-18 (correspondence between the Municipality and Color Line).
+347 Event # 401822, p. 66 (e-mail from Strömstad Municipality to Color Line dated 8 March 2001 referring (inter alia) to Color Line’s request that paragraph 7 of the 1991 harbour agreement (the exclusivity clause) be transferred to the new agreement and responding that politically that would not be possible, and stating that it was very regrettable that such important issues in relation to the agreement were raised in “added time”, and asking whether Color Line intended to sign the agreement which “everybody thought had been accepted by the company”); event # 432050, reply from Strömstad Municipality dated 29 July 2007, p.1 (reply to question 2) and p. 17-18 (correspondence between the Municipality and Color Line).
 
 348 Event # 401822, p. 70, reply from Color Line dated 4 December 2006, annex 9 (Strömstad Tidning Tuesday 20 March 2001, unofficial translation from Swedish by the Authority: “Kommunen vill inte för en ny period gå med på något som kan tydas som ett monopol för Color Line.”).
 
