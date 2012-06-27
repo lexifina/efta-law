@@ -256,23 +256,23 @@ When the banks' involvement in the restructuring of their corporate clients has 
 
 (60) Glitnir's successor, Íslandsbanki, is a universal bank offering a comprehensive set of financial services to indi viduals, households, corporations and professional investors in Iceland, specialising in two industry sectors; seafood and geothermal energy. Following the merger with Byr, the bank's assets now amount to approximately ISK 800 billion. It has about 1 100 employees, and is Iceland's third largest bank when measured in terms of total assets. The banking products and services fall into four divisions: Retail banking, Corporate Banking, Markets and Wealth Management. According to Íslandsbanki, it has a market share of between [20] and [40] % in all those business segments.
 
-3.1.2.1. R e t a i l b a n k i n g — I c e l a n d
+3.1.2.1. Retail banking — Iceland
 
 (61) Retail Banking provides banking services to individuals, households and small- to medium-sized companies (SMEs). The division comprises Íslandsbanki's branch network, the Bank's Asset-Based Financing division and an independently operated subsidiary, Kreditkort, a leading credit card issuer in Iceland.
 
 (62) The latest available figures, show that Íslandsbanki has a market share of [> 30] % in the retail sector.
 
-3.1.2.2. C o r p o r a t e b a n k i n g — I c e l a n d
+3.1.2.2. Corporate banking — Iceland
 
 (63) Corporate Banking (CB) provides lending and other credit services to medium-size and large companies in Iceland, usually called ‘the largest 300’. Furthermore, Corporate Solutions, a division within CB, manages and leads the restructuring of the distressed large corporate portfolio.
 
 (64) The latest available figures, show that Íslandsbanki has a market share of [> 30] % in the corporate banking market.
 
-([34]) Glitnir's Annual Report for 2007, p. 40. The report is available here: http://tools.euroland.com/arinhtml/is-isb/2007/ar_eng_2007/ Glit nir's Consolidated Financial Statements 2007 are available here: http://en.sff.is/media/auglysingar/Glitnir_-Annual_Report_2007.pdf 3.1.2.3. M a r k e t s (65) The markets division offers full range services in corporate finance, securities, and foreign exchange and money market products in Iceland as well as corporate finance advisory in the geothermal energy and seafood sectors in the USA.
+([34]) Glitnir's Annual Report for 2007, p. 40. The report is available here: http://tools.euroland.com/arinhtml/is-isb/2007/ar_eng_2007/ Glit nir's Consolidated Financial Statements 2007 are available here: http://en.sff.is/media/auglysingar/Glitnir_-Annual_Report_2007.pdf 3.1.2.3. Markets (65) The markets division offers full range services in corporate finance, securities, and foreign exchange and money market products in Iceland as well as corporate finance advisory in the geothermal energy and seafood sectors in the USA.
 
 (66) The latest available figures, show that Íslandsbanki has a market share of [> 5] % of the equity market ([35]), [> 20] % of the bonds market, [> 30] % of the foreign exchange (FX) market and around [35-45] % of the Corporate Finance market ([36]).
 
-3.1.2.4. W e a l t h M a n a g e m e n t — V Í B
+3.1.2.4. Wealth Management — V Í B
 
 (67) Wealth Management provides clients of all sizes with institutional sales, private banking (affluent) and private investment services (retail) and third-party funds. VÍB further offers fund management and administration through its independently managed and operated subsidiary Íslandssjóðir hf.
 
@@ -328,11 +328,11 @@ Graph 1
 
 (75) The State provided Tier I capital twice — once, when New Glitnir was created, and then again when it capitalised the bank fully (and retroactively); followed by an agreement with the creditors of the old bank according to which the State retained a 5 % stake in the bank.
 
-3.4.1.1. I n i t i a l c a p i t a l
+3.4.1.1. Initial capital
 
 (76) Following the establishment of the new bank, Íslandsbanki– the state provided 775 million ISK in cash as initial capital to the new bank and in addition issued a commitment to contribute up to 110 billion ISK to the new bank in return for all of its equity. The former figure corresponds to the minimum capital required under Icelandic law for foundation of a bank. The latter figure was calculated as 10 % of an initial assessment of the likely size of the bank's risk weighted asset balance, and was included in the state budget for 2009 as an alloca tion of government funds to address the extraordinary circumstances in financial markets. This allocation of capital was intended to provide an adequate guarantee of the operability of the bank until issues relating to its final recapitalisation could be resolved, including the size of its opening balance based on a valuation of compen sation payable to the old bank for assets transferred.
 
-3.4.1.2. C a p i t a l i n j e c t i o n a n d r e t e n t i o n o f a 5 % s t a k e a s a p a r t o f t h e s e t t l e m e n t w i t h t h e c r e d i t o r s o f t h e o l d b a n k
+3.4.1.2. Capital injection and retention of a 5% s t a k e a s a p a r t o f t h e s e t t l e m e n t w i t h t h e c r e d i t o r s o f t h e o l d b a n k
 
 (77) On 20 July 2009, the Government of Iceland and the Resolution Committee of Glitnir concluded an agreement on the initial capitalisation of Íslandsbanki and the basis for the compensation payable to the creditors of Glitnir in return for the transfer of mostly domestic assets and deposits from Glitnir ([39]). On the basis of this agreement, the State committed on 14 August 2009 to provide Íslandsbanki with additional equity capital of 64,2 billion ISK, bringing the bank's total equity to 65 billion ISK, which was required for it to meet the FME's requirement of a Tier-I ratio of 12 %. The agreement provided for two possible options regarding payment of net assets trans ferred and equity participation; either that Glitnir would subscribe for majority shareholding in Íslandsbanki and be paid for the assets transferred with shares in the bank or, if that subscription was not completed, that the government capitalisation would remain in place and the government would continue to own Íslandsbanki. Glitnir was given time until 30 September 2009 to decide which option to select; this deadline was later extended until 15 October 2009. On 15 October 2009 it was announced that Glitnir's Resolution Committee had decided, on behalf of its creditors, to take 95 % of the share capital in Íslandsbanki as compensation for the assets that had been transferred from the old to the new bank. The state retained the remaining 5 %.
 
@@ -428,7 +428,7 @@ The pricing and terms of the facility contain incentives to discourage its use i
 
 (96) The Authority indicated that the outcome of the final assessment of these measures depended on the information in the restructuring plan for the merged entity of Íslandsbanki and Byr that the Icelandic government had committed to submit no later than 3 months after the execution of the envisaged transaction. Indeed, as described above, a restructuring plan for the merged entity was submitted in time, which the Authority will assess below.
 
-T h e r e s t r u c t u r i n g p l a n
+The restructuring plan
 
 (97) The Icelandic authorities submitted a restructuring plan for Íslandsbanki on 31 March 2011. Following the acqui sition of Byr, the plan was amended, updated and resubmitted by the Icelandic authorities on 22 February 2012 (hereinafter the ‘restructuring plan’). The restructuring plan was supplemented with a 5-year business plan dated 14 January 2012 ([53]) and an Internal Capital Adequacy Assessment Process (ICAAP) report (submitted to the FME on 1 April 2012).
 
@@ -680,7 +680,7 @@ According to the restructuring plan, the focus on cost awareness will continue i
 
 (133) In the restructuring plan, with reference made to the ICAAP report, the Icelandic authorities have submitted a stress scenario for Íslandsbanki with the aim of demonstrating Íslandsbanki's ability to achieve long-term viability.
 
-3.4.8.1. T h e b a s e s c e n a r i o
+3.4.8.1. The base scenario
 
 (134) The restructuring plan as described above including the assumptions on which it is based constitute the base case.
 
