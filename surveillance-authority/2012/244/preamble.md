@@ -36,7 +36,7 @@ Further contact and correspondence followed periodically including notably a let
 
 (2) By letter dated 15 December 2010 ([3]) the EFTA Surveillance Authority (the Authority) informed the Icelandic authorities that it had decided to initiate the procedure laid down in Article 1(2) of Part I of Protocol 3 in respect of the measures undertaken by the Icelandic State to restore certain operations of (old) Glitnir Bank hf and estab lish and capitalise New Glitnir Bank hf, now renamed Íslandsbanki (the opening decision) ([4]). The Authority also required that a detailed restructuring plan for Íslandsbanki be submitted within six months.
 
-(3) By email of 24 March 2011 ([5]), the Authority received one comment from interested parties, which was forwarded to the Icelandic authorities on 25 May 2011. The Icelandic authorities did not respond to this comment.
+(3) By e-mail of 24 March 2011 ([5]), the Authority received one comment from interested parties, which was forwarded to the Icelandic authorities on 25 May 2011. The Icelandic authorities did not respond to this comment.
 
 (4) By letter of 31 March 2011, the Icelandic authorities submitted a restructuring plan for Íslandsbanki. Following the acquisition of Byr in November 2011, the Icelandic authorities submitted a new restructuring plan for Íslands banki on 22 February 2012 ([6]).
 
