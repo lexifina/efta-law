@@ -6,7 +6,7 @@ Beschluss Nr. 3/2012 des Rates zur Änderung der Anlagen des
 
 Anhangs E (Saatgut) des Übereinkommens[1]
 
-Der Rat, eingedenk des Bestrebens der Mitgliedstaaten, das Übereinkommen re-gelmässig zu aktualisieren, um den Entwicklungen im Rahmen des Abkommens über den Europäischen Wirtschaftsraum sowie der Bilateralen Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft zum einen und der Europäischen Gemeinschaft und ihren Mitgliedstaaten zum anderen Rechnung zu tragen, eingedenk des Artikels 53 Abs. 3 des EFTA-Übereinkommens, worin der Rat befugt wird, die Anlagen zu Anhang E des Übereinkommens zu ändern, eingedenk der Überarbeitung der Anlagen zu Anhang E des Übereinkommens, die von den zuständigen Fachleuten vor dem Hintergrund der Verhandlungen der Mitgliedstaaten im Hinblick auf eine weitere Liberalisierung des internationalen Handels mit landwirtschaftlichen Erzeug-nissen vorgenommen wurde, beschliesst:
+Der Rat, eingedenk des Bestrebens der Mitgliedstaaten, das Übereinkommen regelmässig zu aktualisieren, um den Entwicklungen im Rahmen des Abkommens über den Europäischen Wirtschaftsraum sowie der Bilateralen Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft zum einen und der Europäischen Gemeinschaft und ihren Mitgliedstaaten zum anderen Rechnung zu tragen, eingedenk des Artikels 53 Abs. 3 des EFTA-Übereinkommens, worin der Rat befugt wird, die Anlagen zu Anhang E des Übereinkommens zu ändern, eingedenk der Überarbeitung der Anlagen zu Anhang E des Übereinkommens, die von den zuständigen Fachleuten vor dem Hintergrund der Verhandlungen der Mitgliedstaaten im Hinblick auf eine weitere Liberalisierung des internationalen Handels mit landwirtschaftlichen Erzeugnissen vorgenommen wurde, beschliesst:
 
 1. Der Text von Anlage 1 zu Anhang E des Übereinkommens erhält die neue Fassung gemäss Beilage.
 
@@ -62,7 +62,7 @@ Nationale Regelungen zu den folgenden, im EWR-Abkommen integrierten Erlassen:
 
 4.10.1989, S. 24-26).
 
-- Entscheidung 90/639/EWG der Kommission vom 12. November 1990 zur Festlegung der Bezeichnungen von Sorten, die aus den in der Entscheidung 89/7/EWG aufgeführten Gemüsesorten entwi-ckelt worden sind (ABl. L 348 vom 12.12.1990, S. 1-59).
+- Entscheidung 90/639/EWG der Kommission vom 12. November 1990 zur Festlegung der Bezeichnungen von Sorten, die aus den in der Entscheidung 89/7/EWG aufgeführten Gemüsesorten entwickelt worden sind (ABl. L 348 vom 12.12.1990, S. 1-59).
 
 - Entscheidung 2000/165/EG der Kommission vom 15. Februar 2000 zur Regelung der Durchführung gemeinschaftlicher Vergleichsprüfungen und -tests mit Saatgut und Vermehrungsmaterial bestimmter Pflanzen gemäss den Richtlinien 66/401/EWG, 66/402/EWG, 66/403/EWG und 69/208/EWG des Rates (ABl. L 52 vom 25.2.2000, S. 41-43).
 
@@ -148,7 +148,7 @@ Nationale Regelungen zu den folgenden, im EWR-Abkommen integrierten Erlassen:
 
 - Beschluss 2006/934/EG der Kommission vom 14. Dezember 2006 zur Fortführung der 2005 begonnenen gemeinschaftlichen Vergleichsprüfungen und -tests mit Saatgut und Vermehrungsmaterial von Asparagus officinalis L. gemäss der Richtlinie 2002/55/EG des Rates im Jahr 2007 (ABl. L 355 vom 15.12.2006, S. 104).
 
-- Entscheidung der Kommission vom 18. Dezember 2006 über einen zeitlich begrenzten Versuch im Rahmen der Richtlinie 66/401/EWG des Rates über den Verkehr mit Futterpflanzensaat-gut im Hinblick auf die Erhöhung des Höchstgewichts einer Partie (ABl. L 32 vom 6.2.2007, S. 161-163), zuletzt geändert durch den Beschluss 2010/667/EU (ABl. L 288 vom 5.11.2010, S. 23).
+- Entscheidung der Kommission vom 18. Dezember 2006 über einen zeitlich begrenzten Versuch im Rahmen der Richtlinie 66/401/EWG des Rates über den Verkehr mit Futterpflanzensaatgut im Hinblick auf die Erhöhung des Höchstgewichts einer Partie (ABl. L 32 vom 6.2.2007, S. 161-163), zuletzt geändert durch den Beschluss 2010/667/EU (ABl. L 288 vom 5.11.2010, S. 23).
 
 - 2007/853/EG: Beschluss der Kommission vom 13. Dezember 2007 zur Fortführung der 2005 begonnenen gemeinschaftlichen Vergleichsprüfungen und -tests mit Saatgut und Vermehrungsmaterial von Asparagus officinalis gemäss der Richtlinie 2002/55/EG des Rates im Jahr 2008 (ABl. L 335 vom 20.12.2007, S. 59).
 
@@ -158,7 +158,7 @@ Nationale Regelungen zu den folgenden, im EWR-Abkommen integrierten Erlassen:
 
 - Entscheidung 2009/109/EG der Kommission vom 9. Februar 2009 zur Durchführung eines zeitlich befristeten Versuchs mit bestimmten Ausnahmeregelungen für den Verkehr mit Saatgutmi-schungen, die zur Nutzung als Futterpflanzen gemäss der Richtlinie 66/401/EWG des Rates bestimmt sind, um festzustellen, ob bestimmte in den Richtlinien 66/401/EWG, 66/402/EWG, 2002/55/EG oder 2002/57/EG des Rates nicht aufgeführte Arten die Anforderungen für eine Aufnahme in Art. 2 Abs. 1 Abschnitt A der Richtlinie 66/401/EWG erfüllen (ABl. L 40 vom 11.2.2009, S. 26-30).
 
-- Beschluss 2010/468/EU der Kommission vom 27. August 2010 über das vorübergehende Inverkehrbringen bestimmter Sorten von Avena strigosa Schreb., die nicht im Gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten oder in den einzel-staatlichen Sortenkatalogen der Mitgliedstaaten aufgeführt sind (ABl. L 226 vom 28.8.2010, S. 46-47), zuletzt geändert durch den Beschluss 2011/43/EU (ABl. L 19 vom 22.1.2011, S. 19).
+- Beschluss 2010/468/EU der Kommission vom 27. August 2010 über das vorübergehende Inverkehrbringen bestimmter Sorten von Avena strigosa Schreb., die nicht im Gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten oder in den einzelstaatlichen Sortenkatalogen der Mitgliedstaaten aufgeführt sind (ABl. L 226 vom 28.8.2010, S. 46-47), zuletzt geändert durch den Beschluss 2011/43/EU (ABl. L 19 vom 22.1.2011, S. 19).
 
 - Beschluss 2011/180/EU der Kommission vom 23. März 2011 zur Durchführung der Richtlinie 2002/55/EG des Rates in Bezug auf die Voraussetzungen, unter denen das Inverkehrbringen von Kleinpackungen mit Mischungen von Standardsaatgut verschiede-ner Gemüsesorten der gleichen Art gestattet werden darf (ABl. L 78 vom 24.3.2011, S. 55-56).
 
@@ -176,7 +176,7 @@ Teil 2 (gegenseitige Anerkennung der Bescheinigungen)
 
 A. Auf die EWR-EFTA-Staaten anwendbare Rechtserlasse:
 
-Nationale Regelungen zu den folgenden, im EWR-Abkommen integrier-ten Erlassen:
+Nationale Regelungen zu den folgenden, im EWR-Abkommen integrierten Erlassen:
 
 1. Grundlegende Bestimmungen
 
@@ -190,7 +190,7 @@ Nationale Regelungen zu den folgenden, im EWR-Abkommen integrier-ten Erlassen:
 
 - Entscheidung 87/309/EWG der Kommission vom 2. Juni 1987 zur Genehmigung der vorschriftsmässigen Kennzeichnung der Verpackungen von Saatgut bestimmter Futterpflanzen (ABl. L 155 vom 16.6.1987, S. 26), zuletzt geändert durch die Entscheidung 97/125/EG (ABl. L 48 vom 19.2.1997, S. 35-36).
 
-- Entscheidung 92/195/EWG der Kommission vom 17. März 1992 über die Durchführung eines zeitlich begrenzten Versuchs im Rahmen der Richtlinie 66/401/EWG über den Verkehr mit Fut-terpflanzensaatgut im Hinblick auf die Erhöhung des Höchstgewichts einer Partie (ABl. L 88 vom 3.4.1992, S. 59-60), zuletzt geändert durch die Entscheidung 96/203/EG (ABl. L 65 vom
+- Entscheidung 92/195/EWG der Kommission vom 17. März 1992 über die Durchführung eines zeitlich begrenzten Versuchs im Rahmen der Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut im Hinblick auf die Erhöhung des Höchstgewichts einer Partie (ABl. L 88 vom 3.4.1992, S. 59-60), zuletzt geändert durch die Entscheidung 96/203/EG (ABl. L 65 vom
 
 15.3.1996, S. 41).
 
@@ -206,7 +206,7 @@ Nationale Regelungen zu den folgenden, im EWR-Abkommen integrier-ten Erlassen:
 
 3.4.2004, S. 3).
 
-- Entscheidung 2002/454/EG der Kommission vom 12. Juni 2002 über einen zeitlich begrenzten Versuch im Rahmen der Richtlinie 66/401/EWG des Rates über den Verkehr mit Futterpflanzensaat-gut im Hinblick auf die Erhöhung des Höchstgewichts einer Partie (ABl. L 155 vom 14.6.2002, S. 57-58).
+- Entscheidung 2002/454/EG der Kommission vom 12. Juni 2002 über einen zeitlich begrenzten Versuch im Rahmen der Richtlinie 66/401/EWG des Rates über den Verkehr mit Futterpflanzensaatgut im Hinblick auf die Erhöhung des Höchstgewichts einer Partie (ABl. L 155 vom 14.6.2002, S. 57-58).
 
 - Entscheidung 2004/266/EG der Kommission vom 17. März 2004 zur Genehmigung des Aufdrucks der vorgeschriebenen Angaben in unverwischbarer Farbe auf den Verpackungen von Saatgut von Futterpflanzen (ABl. L 83 vom 20.3.2004, S. 23-25).
 
