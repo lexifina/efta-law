@@ -106,7 +106,7 @@ On 12 December 2009, a Bill authorising the Icelandic authorities to enter into 
 
 ( [10] ) Ibid 2.3 Short description of the project, the site and the former military area
 
-(20) Initially, Verne planned to construct, in three phases over a seven year period, a campus of high-reliability, high power density wholesale data centre in Reykjanesbær, which is in the south-western part of Iceland; the Data Centre ( [11] ).
+(20) Initially, Verne planned to construct, in three phases over a seven year period, a campus of high-reliability, high power density wholesale data centre in Reykjanesbær, which is in the southwestern part of Iceland; the Data Centre ( [11] ).
 
 (21) The total investment cost for the whole project, as initially planned by Verne, was in 2010 estimated at USD 726 million. ( [12] )
 
