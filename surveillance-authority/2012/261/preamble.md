@@ -480,7 +480,7 @@ II. ASSESSMENT
 
 (88) A further examination is needed for the individual measures covered by the Agreement on Licensing and Charges in order to determine whether and to which extent they confer an economic advantage on Verne.
 
-2.1.3.1 F i x e d t a x r a t e o f 1 . 6 5 % - p r o p e r t y t a x
+2.1.3.1 Fixed tax rate of 1. 65% - property tax
 
 (89) Verne is guaranteed to pay property tax rate of 1.65% annually (as currently generally levied by the Munici pality), also for the future in the event that the tax rate would be increased, in lieu of the property tax levied
 
@@ -488,7 +488,7 @@ II. ASSESSMENT
 
 ( [48] ) See to that effect Case C-387/92 Banco Exterior de España [1994] ECR I-877, paragraph 14; and Case C-222/04 Cassa di Risparmio di Firenze and Others [2006] ECR I-289, paragraph 132. ( [49] ) See point 2 of the Business Taxation Guidelines. under Act 4/1995 ( [50] ). By fixing the currently applicable tax rate as a maximum ceiling for an indefinite period of time, the provision guaranteed Verne a degree of planning security regarding property tax which other economic operators do not enjoy. This guarantee against future legislative or administrative changes in itself constitutes state aid within the meaning of Article 61(1) EEA.
 
-2.1.3.2 F i x e d t a x b a s e I S K 1 030 600 000 – p r o p e r t y t a x
+2.1.3.2 Fixed tax base ISK 1030600000 – property tax
 
 (90) The fixed tax base for municipal property tax under the Agreement on Licensing and Charges was ISK 1 030 600 000, adjusted by the Icelandic construction costs index ( [51] ). Under Act No 4/1995 all companies pay property tax calculated on the basis of the official assessment of land and buildings, as established each year. At the time of entering into the Agreement on Licensing and Charges the official valuation of the land leased and buildings owned by Verne had been estab lished as follows (in 2008, which would under statutory rules form the basis for property tax levied in 2009):
 
@@ -508,21 +508,21 @@ Total value ISK 1 359 050 000
 
 (91) According to this, the tax base for Verne under the Agreement on Licensing and Charges was fixed below what would have been the case under the statutory rules. (ISK 1 030 600 000 instead of ISK 1 359 050 000). The reduced tax base relieves Verne of charges that should normally be borne by the company and confers therefore an advantage on Verne.
 
-2.1.3.3 D e f e r r e d i n d e x a t i o n o f t h e t a x b a s e – p r o p e r t y t a x
+2.1.3.3 Deferred indexation of the tax base – property tax
 
 (92) Fixing the base construction cost index at the time of start of operations by Verne relieves the company of charges that it would pay under the normal statutory rules, whereas owners of real estate and lessees of land
 
 ( [50] ) Article 2.1.3 of the Agreement on Licensing and Charges. ( [51] ) Article 2.1.4 of the Agreement on Licensing and Charges. under statutory rules pay property tax on the basis of the value as assessed at the time when they buy/lease the real estate and re-established annually. These costs would normally be borne by the company, relief from them confers therefore an advantage on Verne.
 
-2.1.3.4 P r o p e r t y t a x l e v i e d a s o f 1 J a n u a r y 2 0 1 1
+2.1.3.4 Property tax levied as of 1 January 2011
 
 (93) Under Act 4/1995 municipal property tax in Icelandis levied on all buildings which have been subject to official valuation the previous year. The buildings purchased by Verne in 2008 had been subject to official valuation at the time of purchase. Thus, the tax free period from the time of purchase until 1 January 2011 provided for under the Agreement on Licensing and Charges ( [52] ) relieves Verne of charges that should normally be borne by the company and confers therefore an advantage on Verne. The measure constitutes therefore state aid within the meaning of Article 61(1) EEA
 
-2.1.3.5 F i x e d t a x b a s e f o r f u t u r e b u i l d i n g s – p r o p e r t y t a x
+2.1.3.5 Fixed tax base for future buildings – property tax
 
 (94) Instead of applying the official valuation as the tax base as stipulated in Act 4/1995, the tax base for the future buildings constructed on the site is the lesser of (i) the costs of the build-out of the exterior shells and (ii) 85 500 ISK per square meter, indexed to the Icelandic Building Cost Index (beginning in the month in which Verne commences customer operations/the building becomes operational) pro-rata according to occupancy rate. ( [53] ) Insofar as Verne will construct buildings (or already has), this will relieve Verne of charges that should normally be borne by the company and confers therefore an advantage on Verne.
 
-2.1.3.6 N o s t r e e t c o n s t r u c t i o n t a x o n e x i s t i n g b u i l d i n g s
+2.1.3.6 No street construction tax on existing buildings
 
 (95) Article 3 of Act 153/2006 on street construction tax (gatnagerðargjald), stipulates that street construction tax is a one-off fee municipalities in Icelandshall levy on real estate in all urban areas. Under the Act the munici palities have an obligation to levy the tax and can decide the tax rate up to a maximum of 15% of the official building cost pr. m [2] as established by Statistics Iceland, the centre for official statistics in Iceland. The tax base is the construction permitted on the relevant site according to the urban planning or construction permit issued.
 
@@ -596,7 +596,7 @@ f) No streetconstruction tax on existing buildings; and g) 25% street constructi
 
 (112) In relation to the sale by public authorities of land or buildings to an undertaking or to an individual involved in an economic activity it must be pointed out that the Court has held that such a sale may include elements of state aid, in particular where it is not made at market value, that is to say, where it is not sold at the price which a private market investor, operating in normal competitive conditions, would have been able to fix. ( [61] )
 
-2.2.2.1 T h e R e a l E s t a t e P u r c h a s e A g r e e m e n t
+2.2.2.1 The Real Estate Purchase Agreement
 
 (113) The Treasury sold five buildings to Verne on 26 February 2008. To assess the presence of aid in this case the Authority applies the Guidelines on State Aid Elements in Sales of Land and Buildings by Public Authorities (“the Guidelines”). The Guidelines are based on the test of the private operator in a market economy; the private investor test.
 
@@ -740,7 +740,7 @@ For the sake of completeness, it may be added here that this does not include th
 
 (154) Furthermore, the Authority notes that the provisions on special obligations prescribed under Section 2.2 c) in the Guidelines do not apply in this case, as the Real Estate Purchase Agreement does not contain any such obligations which would confer an economic burden on Verne within the meaning of the Guidelines. ( [86] ) Economic burden related to obligations incumbent on all owners of real estate under the ordinary law a further not to be discounted from the purchase price, as stipulated in the Guidelines. Finally, primary costs as stipulated in Section 2.2 d) of the Guidelines are not relevant in this case ( [87] ) and cannot be used to establish minimum benchmark.
 
-2.2.2.2 T h e G r o u n d L e a s e A g r e e m e n t a s a m e n d e d b y t h e S u p p l e m e n t a r y L e a s e A g r e e m e n t
+2.2.2.2 The Ground Lease Agreement as amended by the Supplementary Lease Agreement
 
 (155) It is recalled that should the measures in the Ground Lease Agreement as amended by the Supplementary Lease Agreement have been carried out in accordance with the market economy investor principle, i.e. if the State’s terms in the Ground Lease Agreement and the Supplementary Lease Agreement were on market terms the transaction would not involve state aid.
 
