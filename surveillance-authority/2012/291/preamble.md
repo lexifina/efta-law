@@ -46,7 +46,7 @@ By letter dated 24 March 2011 (4), the Authority received one comment from inter
 
 (4)
 
-By letter of 31 March 2011, the Icelandic authorities submitted a restructuring plan for Arion Bank. An updated restructuring plan was submitted by email on 30 April 2012.
+By letter of 31 March 2011, the Icelandic authorities submitted a restructuring plan for Arion Bank. An updated restructuring plan was submitted by e-mail on 30 April 2012.
 
 (5)
 
