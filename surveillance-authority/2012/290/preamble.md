@@ -26,7 +26,7 @@ I. FACTS
 
 (3) By letter dated 15 December 2010 ([3]) the Authority informed the Icelandic authorities that it had decided to initiate the procedure laid down in Article 1(2) of Part I of Protocol 3 in respect of the measures undertaken by the Icelandic State to restore certain operations of (old) Landsbanki Islands hf and establish and capitalise New Landsbanki Islands (NBI hf) (the opening decision). The Authority also required that a detailed restructuring plan for Landsbankinn be submitted within 31 March 2011.
 
-(4) By email of 24 March 2011, the Authority received one comment from interested parties, which was forwarded to the Icelandic authorities on 25 May 2011. The Icelandic authorities did not respond to this comment.
+(4) By e-mail of 24 March 2011, the Authority received one comment from interested parties, which was forwarded to the Icelandic authorities on 25 May 2011. The Icelandic authorities did not respond to this comment.
 
 ([1]) This document is made available for information purposes only. In this public version, some information has been omitted so as not to divulge confidential information. This is denoted by […] or a range in square brackets providing for a non-confidential approximation of the relevant figure.
 
