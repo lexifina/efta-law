@@ -102,7 +102,7 @@ According to the Icelandic authorities, Icelandic rules in some respects go beyo
 
 — Considerably more detailed provisions are set on how stress tests are to be carried out than in the EU directives.
 
-— Financial undertakings must keep a special registry (a credit registry) of all parties to whom they extend credit and submit an updated list to FME at the end of each month. Furthermore, a similar list shall be sent on parties closely connected with financial undertakings, their Boards of Directors and managers and groups of connected clients, to the extent that these parties are not on the abovementioned list. This list will provide a better opportunity to monitor inter-linkages between financial undertakings, their directors and management.
+— Financial undertakings must keep a special registry (a credit registry) of all parties to whom they extend credit and submit an updated list to FME at the end of each month. Furthermore, a similar list shall be sent on parties closely connected with financial undertakings, their Boards of Directors and managers and groups of connected clients, to the extent that these parties are not on the abovementioned list. This list will provide a better opportunity to monitor interlinkages between financial undertakings, their directors and management.
 
 — If FME is of the opinion that the borrowing of a single party on the credit registry, which is not subject to official supervision of financial activities, could have a systemic impact, it may demand information from the party concerned on its obligations.
 
