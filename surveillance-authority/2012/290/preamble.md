@@ -248,15 +248,15 @@ For the smaller financial undertakings, the required IT services were of crucial
 
 (62) Landsbanki's successor, Landsbankinn, is a universal bank offering a comprehensive set of financial services to individuals, households, corporations and professional investors in Iceland. Landsbankinn is the largest bank in Iceland. Total assets amounted to 1 135 billion ISK at the end of 2011, and it has 1142 employees. According to the restructuring plan, Landsbankinn is mainly active in the following areas:
 
-3.1.2.1. R e t a i l b a n k i n g
+3.1.2.1. Retail banking
 
 (63) The Retail Banking division handles all general service to individuals and small and medium sized companies. With 520 employees, 410 working out of the various branches, this is the Bank's largest division. According to the information provided by the Icelandic authorities, Landsbankinn has a market share of [> 25] % in the retail sector.
 
-3.1.2.2. C o r p o r a t e b a n k i n g
+3.1.2.2. Corporate banking
 
 (64) Corporate Banking deals with large companies and municipalities and larger financing projects. Three depart ments within the Corporate Banking division handle lending: Industry, Trade & Services, Fisheries & Seafood and Construction & General Credit Management. The division has 40 employees. According to the information provided by the Icelandic authorities, Landsbankinn has a market share of [> 30] % in this market segment.
 
-3.1.2.3. M a r k e t s , T r e a s u r y a n d A s s e t M a n a g e m e n t
+3.1.2.3. Markets, Treasury and Asset Management
 
 (65) The Treasury is responsible for the Bank's liquidity and funding, manages market risk, market making in the foreign exchange (‘FX’) market, money market and listed securities. The Markets division handles FX sales and securities brokerage in bonds, equities and derivatives to professional clients.
 
@@ -322,11 +322,11 @@ Loans and advances to financial institutions 337 003 5 291
 
 (79) The State provided Tier I capital twice — once, when New Landsbanki was created in 2008, and then again when the bank was fully capitalised in 2009, after an agreement with the creditors of the old bank had been reached.
 
-3.4.1.1. I n i t i a l c a p i t a l
+3.4.1.1. Initial capital
 
 (80) The state provided 775 million ISK ([29]) (5 million Euros) in cash as initial capital to the new bank. In addition it issued a commitment to contribute up to 200 billion ISK to the new bank in return for all of its equity. This figure was calculated as 10 % of an initial assessment of the likely size of the bank's risk weighted asset balance, and was formally included in the state budget for the year 2009 as an allocation of government funds to address the extraordinary circumstances in financial markets. This allocation of capital was intended to provide an adequate guarantee of the operability of the bank until issues relating to its final recapitalisation could be resolved, including the size of its opening balance based on the valuation of compensation payable to the old bank for assets transferred from it.
 
-3.4.1.2. T h e f i n a l c a p i t a l i s a t i o n o f L a n d s b a n k i n n
+3.4.1.2. The final capitalisation of Landsbankinn
 
 (81) On 20 July 2009 the Icelandic Government announced that it had determined the basis for the capitalisation of Landsbankinn and reached an agreement on a process for how the old banks would be compensated for the transfer of net assets. It also announced that the state would capitalise the new bank. Final agreement on the capi talisation was reached on 15 December 2009 (eventually to the total sum of 150 billion ISK, of which the state provided 121,225 billion ISK) when agreement was reached on compensation to creditors for the net value of the assets and liabilities transferred to Landsbankinn. As described above, the capital requirements imposed by the FME stipulated that Landsbankinn should hold at least 12 % Core Tier I Capital ([30]) and an additional 4 % of Tier II Capital as a ratio of risk-weighted assets. When Landsbankinn was formally capitalised on 20 January 2010, the Core Tier I Capital ratio of the bank was approximately 15 %. The FME granted temporary relief from the (overall) 16 % requirement conditional upon the submission of an acceptable plan illustrating how the full amount would be achieved. In June 2010 the bank reported that its Core Tier I exceeded 16 % and on that basis the FME permanently exempted Landsbankinn from the requirement to hold Tier II capital as long as its Core Tier I ratio remains above 16 %.
 
@@ -562,7 +562,7 @@ In fact, according to the restructuring plan, it currently holds 42,5 % liquid a
 
 (128) In the restructuring plan the Icelandic authorities have submitted a base and 3 stress scenarios for Landsbankinn with the aim of demonstrating Landsbankinn's ability to achieve long-term viability, and its resilience to adverse macroeconomic developments.
 
-3.5.2.1. T h e b a s e s c e n a r i o
+3.5.2.1. The base scenario
 
 (129) The restructuring plan as described above constitutes the base case. According to the Icelandic authorities, the underlying macroeconomic indicators are similar to those of the CBI's baseline forecast for the next years, and are reflected below in table 5:
 
