@@ -150,7 +150,7 @@ Considerably more detailed provisions are set on how stress tests are to be carr
 
 —
 
-Financial undertakings must keep a special registry (a credit registry) of all parties to whom they extend credit and submit an updated list to FME at the end of each month. Furthermore, a similar list shall be sent on parties closely connected with financial undertakings, their Boards of Directors and managers and groups of connected clients, to the extent that these parties are not on the abovementioned list. This list will provide a better opportunity to monitor inter-linkages between financial undertakings, their directors and management.
+Financial undertakings must keep a special registry (a credit registry) of all parties to whom they extend credit and submit an updated list to FME at the end of each month. Furthermore, a similar list shall be sent on parties closely connected with financial undertakings, their Boards of Directors and managers and groups of connected clients, to the extent that these parties are not on the abovementioned list. This list will provide a better opportunity to monitor interlinkages between financial undertakings, their directors and management.
 
 —
 

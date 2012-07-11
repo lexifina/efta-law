@@ -84,7 +84,7 @@ In their notification of the aid granted to Arion Bank, the Icelandic authoritie
 
 (12)
 
-The global reduction in liquidity in financial markets that began in 2007 eventually led to the collapse of the three main Icelandic banks, whose business operations had become increasingly dependent on raising funding through international markets. The reasons for the demise of the Icelandic banks were however complex and numerous. The SIC investigated the reasons which led to the collapse of the main banks, and it is notable that the majority of the conclusions applied to all three banks and many are interrelated. Causes of failure related to the banks' activities are briefly summarised below.
+The global reduction in liquidity in financial markets that began in 2007 eventually led to the collapse of the three main Icelandic banks, whose business operations had become increasingly dependent on raising funding through international markets. The reasons for the demise of the Icelandic banks were however complex and numerous. The SIC investigated the reasons which led to the collapse of the main banks, and it is notable that the majority of the conclusions applied to all three banks and many are inter-related. Causes of failure related to the banks' activities are briefly summarised below.
 
 Excessive and unsustainable expansion
 
@@ -252,7 +252,7 @@ According to recent information from the Icelandic authorities (26), competition
 
 (47)
 
-In addition, the domestic market has shrunk considerably as certain submarkets have disappeared or are largely subdued. The near disappearance of the stock market and the introduction of capital controls have reduced operations in the stock and currency markets and resulted in limited investment options. With the level of investments in the economy at a historically low level and households and companies generally highly leveraged, demand for credit is low. Since the collapse, the banks have concentrated their efforts on internal issues and restructuring of their loan portfolios as well as the restructuring of some of their major corporate clients.
+In addition, the domestic market has shrunk considerably as certain sub-markets have disappeared or are largely subdued. The near disappearance of the stock market and the introduction of capital controls have reduced operations in the stock and currency markets and resulted in limited investment options. With the level of investments in the economy at a historically low level and households and companies generally highly leveraged, demand for credit is low. Since the collapse, the banks have concentrated their efforts on internal issues and restructuring of their loan portfolios as well as the restructuring of some of their major corporate clients.
 
 (48)
 
