@@ -18,11 +18,11 @@ Annex VIII Referred to in Subparagraph b) of Article 3.21 (Annexes) regarding Fi
 
 Annex IX Referred to in Subparagraph c) of Article 3.21 (Annexes) regarding Telecomunications Services
 
-Annex X Referred to in Article 3.17 (Lists of Reservations and Committments) and in Subparagraph d) of Article 3.21 (Annexes) regarding Lists of Reservations and Com-mittments
+Annex X Referred to in Article 3.17 (Lists of Reservations and Committments) and in Subparagraph d) of Article 3.21 (Annexes) regarding Lists of Reservations and Committments
 
 1 Die Anhänge sind nur in englischer Originalsprache verfügbar und können auf der Internetseite der EFTA unter folgender Adresse eingesehen werden: http://www.efta.int/free-trade/free-trade-agreements/hongkong.aspx.
 
-Appendix 1 to Annex X First List of Reservations of Hong Kong, China, Second List of Reservations of Hong Kong, China, List of Com-mittments on Movement of Natural Persons of Hong Kong, China Appendix 2 to Annex X List of Reservations of Iceland Appendix 3 to Annex X List of Reservations of Liechtenstein Appendix 4 to Annex X List of Reservations of Norway Appendix 5 to Annex X List of Reservations of Switzerland
+Appendix 1 to Annex X First List of Reservations of Hong Kong, China, Second List of Reservations of Hong Kong, China, List of Committments on Movement of Natural Persons of Hong Kong, China Appendix 2 to Annex X List of Reservations of Iceland Appendix 3 to Annex X List of Reservations of Liechtenstein Appendix 4 to Annex X List of Reservations of Norway Appendix 5 to Annex X List of Reservations of Switzerland
 
 Annex XI Referred to in Subparagraph 1 a) of Article 4.4 (Reservations) regarding Investment Reservations
 
