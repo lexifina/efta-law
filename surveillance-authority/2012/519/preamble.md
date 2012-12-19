@@ -56,7 +56,7 @@ By letter dated 19 June 2007, the Authority requested further information from t
 
 (6)
 
-By email dated 20 February 2008, the complainant submitted further information (Event No 466226).
+By e-mail dated 20 February 2008, the complainant submitted further information (Event No 466226).
 
 (7)
 
@@ -64,11 +64,11 @@ By letter submitted electronically on 2 April 2008, the Authority requested yet 
 
 (8)
 
-The complainant submitted further information by emails dated 25 May 2008 (Event No 478132), 2 June 2008 (Event No 479743), 9 July 2008 (Events No 489623 and 489626), 14 August 2008 (Event No 489591), 15 August 2008 (Event No 488527), 20 January 2009 (Event No 505210) and 22 January 2009 (Event No 505503).
+The complainant submitted further information by e-mails dated 25 May 2008 (Event No 478132), 2 June 2008 (Event No 479743), 9 July 2008 (Events No 489623 and 489626), 14 August 2008 (Event No 489591), 15 August 2008 (Event No 488527), 20 January 2009 (Event No 505210) and 22 January 2009 (Event No 505503).
 
 (9)
 
-During the beginning of 2010, the Authority and the Norwegian authorities had informal contact both via telephone and email regarding the case. Information received by the Authority in this context was consolidated in a letter submitted to the Authority electronically on 21 April 2010 by the Norwegian authorities (Event No 554417).
+During the beginning of 2010, the Authority and the Norwegian authorities had informal contact both via telephone and e-mail regarding the case. Information received by the Authority in this context was consolidated in a letter submitted to the Authority electronically on 21 April 2010 by the Norwegian authorities (Event No 554417).
 
 (10)
 
@@ -120,11 +120,11 @@ Guarantees granted by AS Sporveisbussene to the benefit of its subsidiaries Arct
 
 (17)
 
-The Authority commenced a reassessment of the complaint, and by email dated 25 October 2011 to the Norwegian authorities (Event No 613053) requested additional information. The Norwegian authorities responded in a telephone conference on 28 October 2011. Additionally, the Norwegian authorities provided further information in meetings in Oslo on 29 November 2011 and in Brussels on 9 December 2011 and 17 January 2012. By emails of 13 December 2011 (Event No 621639) and 20 January 2012 (Event No 622816), the Norwegian authorities submitted further information.
+The Authority commenced a reassessment of the complaint, and by e-mail dated 25 October 2011 to the Norwegian authorities (Event No 613053) requested additional information. The Norwegian authorities responded in a telephone conference on 28 October 2011. Additionally, the Norwegian authorities provided further information in meetings in Oslo on 29 November 2011 and in Brussels on 9 December 2011 and 17 January 2012. By e-mails of 13 December 2011 (Event No 621639) and 20 January 2012 (Event No 622816), the Norwegian authorities submitted further information.
 
 (18)
 
-By letter dated 27 January 2012 (Event No 622888), the Authority requested further information from the Norwegian authorities (6). The Norwegian authorities responded by letter dated 22 February 2012 (Events No 625908, 625916, 625949, 626065 and 626066) and emails of 5 March 2012 (Events No 627096 and 627097).
+By letter dated 27 January 2012 (Event No 622888), the Authority requested further information from the Norwegian authorities (6). The Norwegian authorities responded by letter dated 22 February 2012 (Events No 625908, 625916, 625949, 626065 and 626066) and e-mails of 5 March 2012 (Events No 627096 and 627097).
 
 1.4. Formal investigation
 
@@ -134,7 +134,7 @@ By Decision No 123/12/COL of 28 March 2012 (“the opening decision”) the Auth
 
 (20)
 
-By letter dated 4 June 2012 (Event No 636738), the Norwegian authorities submitted comments to the opening decision. By email of 28 June 2012 (Event No 639422), the Authority requested further information. By email of 7 September 2012 (Event No 645982), the Norwegian authorities responded. By emails exchanged between 9 and 23 November 2012 (Events No 653229, 653257, 653526, 654300, 654332, 654345 and 654470), the Authority requested and received, from the Norwegian authorities, further information.
+By letter dated 4 June 2012 (Event No 636738), the Norwegian authorities submitted comments to the opening decision. By e-mail of 28 June 2012 (Event No 639422), the Authority requested further information. By e-mail of 7 September 2012 (Event No 645982), the Norwegian authorities responded. By e-mails exchanged between 9 and 23 November 2012 (Events No 653229, 653257, 653526, 654300, 654332, 654345 and 654470), the Authority requested and received, from the Norwegian authorities, further information.
 
 (21)
 
