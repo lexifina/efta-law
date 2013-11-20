@@ -224,7 +224,7 @@ The Authority concludes from the foregoing that the occupational pension scheme 
 
 By letter of 26 July 2013 (Event No 678676), the complainant was informed by the Authority of its intention to close the complaint case and was invited to submit observations to the case by 6 September 2013.
 
-The complainant replied by email of 9 September 2013 (Event No 682426), raising no new points beyond what has already been dealt with by the Authority in its letter of 26 July 2013.
+The complainant replied by e-mail of 9 September 2013 (Event No 682426), raising no new points beyond what has already been dealt with by the Authority in its letter of 26 July 2013.
 
 The analysis of this case has shown that there has not been any breach of EEA law which would justify the launch of an infringement procedure against Norway pursuant to Article 31 SCA.
 
