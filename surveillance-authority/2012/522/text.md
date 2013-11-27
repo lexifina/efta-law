@@ -472,7 +472,209 @@ Explanatory note regarding the methodology for defining the sectors and subsecto
 
 ( [2] ) Production Communautaire list, available at http://ec.europa.eu/eurostat/ramon/nomenclatures/-index.cfm?TargetUrl=LST_NOM_ DTL&StrNom=PRD_2010&StrLanguageCode=EN&IntPcKey=&StrLayoutCode=HIERARCHIC
 
-( [3] ) Commission Decision 2011/278/EU of 27 April 2011 determining transitional Union-wide rules for harmonised free allocation of emission allowances pursuant to Article 10a of Directive 2003/87/EC of the European Parliament and of the Council, OJ L 130, 17.5.2011, p. 1. Annex I.2 to this Decision lists a number of products where such fuel substitutability has been deemed to exist, at least to a certain extent. The Decision has been incorporated into the EEA Agreement in point 21(a)(l)(c) of Annex XX. Products for which inter-exchangeability of electricity and fuels was established in Annex 1(2) of Decision
+( [3] ) Commission Decision 2011/278/EU of 27 April 2011 determining transitional Union-wide rules for harmonised free allocation of emission allowances pursuant to Article 10a of Directive 2003/87/EC of the European Parliament and of the Council, OJ L 130, 17.5.2011, p. 1. Annex I.2 to this Decision lists a number of products where such fuel substitutability has been deemed to exist, at least to a certain extent. The Decision has been incorporated into the EEA Agreement in point 21(a)(l)(c) of Annex XX.
+
+Appendix III L
+
+296/42 Electricity consumption efficiency benchmarks for products covered by the NACE codes in Appendix II
+
+NACE4 | Product benchmark (1 ) | Bench- mark value | Benchmark unit | Unit of production (2 ) | Product definition (2 ) | Processes covered by product BM (2 ) | Relevant prodcom-code (rev 1.1) | Description
+
+2742 | Primary aluminium | 14,256 | MWh/t product (AC consumption) | Tonne of unwrought non- alloy liquid aluminium | Unwrought non- alloy liquid aluminium from electrolysis | Unwrought non-alloy liquid aluminium from electrolysis, including pollution control units, auxiliary processes and the cast house. In addition to the definitions of the product in 2011/278/EU the anode plant (pre-bake anodes) is included. In case anodes are provided from a standalone plant in Europe, this plant should not be compensated as already comprised in the BM. In case anodes are produced outside Europe a correction may be applied. | 27421130 | Unwrought non-alloy aluminium (excluding powders and flakes)
+
+EN
+
+Official
+
+Journal
+
+| | | | | | | 27421153 | Unwrought aluminium alloys in primary form (excluding aluminium powders and flakes)
+
+of the
+
+European
+
+2742 | Alumina (refining) | 0,225 | MWh/t product | Tonne of alumina | | All processes directly or indirectly linked to the production of alumina | 27421200 | Aluminium oxide (excluding artificial corundum)
+
+Union
+
+2710 | Basic Oxygen steel | 0,036 | MWh/t product | Tonne of crude (cast) steel | | Secondary metallurgy, refractories preheating, auxiliaries (in particular dedusting) and casting installations up to cut-off of crude steel products | 2710T122 | non-alloy steel produced by other processes than in electric furnaces
+
+| | | | | | | 2710T132 | alloy steel other than stainless steel produced by other processes than in electric furnaces
+
+| | | | | | | 2710T142 | stainless and heat resisting steel produced by other processes than in electric furnaces
+
+7.11.2013
+
+NACE4 | Product benchmark (1 ) | Bench- mark value | Benchmark unit | Unit of production (2 ) | Product definition (2 ) | Processes covered by product BM (2 ) | Relevant prodcom-code (rev 1.1) | Description
+
+7.11.2013
+
+2710 | EAF carbon steel | 0,283 | tCO 2/t product | Tonne of crude secondary steel ex- caster. | Steel containing less than 8 % metallic alloying elements and tramp elements to such levels limiting the use to those applications where no high surface quality and processability is required. | All processes directly or indirectly linked to the process units electric arc furnace — secondary metallurgy — casting and cutting — post-combustion unit — dedusting unit — vessels heating stands — casting ingots preheating stands — scrap drying and — scrap preheating — are included. | 2710T121 | Crude steel: non-alloy steel produced in electric furnaces
+
+EN
+
+Official
+
+Journal
+
+| | (based on 10 % best average) | | | | | 2710T131 | Crude steel: alloy steel other than stainless steel produced in electric furnaces
+
+of the
+
+European
+
+| | | | | | | 2710T141 | Crude steel: stainless and heat resisting steel produced in electric furnaces
+
+Union
+
+2710 | EAF high alloy steel | 0,352 | tCO 2/t product | Tonne of high alloy crude steel | Steel containing 8 % or more metallic alloying elements or where high surface quality and process ability is required | All processes directly or indirectly linked to the process units — electric arc furnace — secondary metallurgy — casting and cutting — post-combustion unit — dedusting unit — vessels heating stands — casting ingots preheating stands | 2710T121 | Crude steel: non-alloy steel produced in electric furnaces
+
+L
+
+NACE4 | Product benchmark (1 ) | Bench- mark value | Benchmark unit | Unit of production (2 ) | Product definition (2 ) | Processes covered by product BM (2 ) | Relevant prodcom-code (rev 1.1) | Description
+
+L
+
+| | | | | | — slow cooling pit — scrap drying and — scrap preheating are included. The process units FeCr converter and cryogenic storage of industrial gases are not included. | |
+
+EN
+
+| | (based on 10 % best average) | | | | | 2710T142 | stainless and heat resisting steel produced by other processes than in electric furnaces
+
+Official
+
+2710 | FeSi | 8,540 | MWh/t product | Tonne of final FeSi- 75 | FeSi-75 | All processes directly linked to operation of the furnaces. Auxiliaries are not included | 27102020/ 24101230 | Ferro-silicon-75 % Si content
+
+Journal
+
+of the
+
+2710 | FeMn HC | 2,760 | MWh/t product | Tonne of final High Carbon FeMn | High Carbon FeMn | All processes directly linked to the furnaces. Auxiliary processes are not included | 27102010 | Ferro-manganese (in accordance with BREF)
+
+European
+
+Union
+
+2710 | SiMn | 3,850 | MWh/t product | Tonne of final SiMn | Silico-manganese of different carbon content, including SiMn, Low Carbon SiMn, Very Low Carbon SiMn | All processes directly linked to the operation of the furnaces. Auxiliary processes are not included | 27102030 | Silico-manganese excluding FeSiMn
+
+2413 | Cl2 | 2,461 | MWh/t product | Tonne of chlorine | Chlorine | All processes directly or indirectly linked to the electrolysis unit, including auxiliaries like motors | 24131111 | Chlorine
+
+7.11.2013
+
+NACE4 | Product benchmark (1 ) | Bench- mark value | Benchmark unit | Unit of production (2 ) | Product definition (2 ) | Processes covered by product BM (2 ) | Relevant prodcom-code (rev 1.1) | Description
+
+7.11.2013
+
+2413 | Si metal | 11,870 | MWh/t product | Tonne of Si metal | Silicon with a grade 90-99,99 % | All processes directly linked to the furnaces. Auxiliary processes are not included | 24131155 | Silicon containing by weight < 99,99 % of silicon
+
+EN
+
+2413 | Hyperpure polysilicon | 60,000 | MWh/t product | Tonne of hyperpure Si metal | Silicon with a grade > 99,99 % | All processes directly or indirectly linked to the furnace, including auxiliaries | 24131153 | Silicon containing by weight >= 99,99 % of silicon
+
+2413 | SiC | 6,200 | MWh/t product | Tonne of 100 % SiC | Silicon carbide with 100 % purity | All processes directly or indirectly linked to the furnace, including auxiliaries | 24135450 | Carbides whether or not chemically defined
+
+Official
+
+Journal
+
+of
+
+2414 | High Value Chemicals | 0,702 | tCO 2/t product | Tonne of high value chemical (HVC) (Tonne of acetylene, ethylene, propylene, butadiene, benzene and hydrogen) | Mix of high value chemicals (HVC) expressed as total mass of acetylene, ethylene, propylene, butadiene, benzene and hydrogen excluding HVC from supplemental feed (hydrogen, ethylene, other HVC) with an ethylene content in the total product mix of at least 30 mass-percent and a content of HVC, fuel gas, butenes and liquid hydro carbons of together at least 50 mass- percent of the total product mix. | All processes directly or indirectly linked to the production of high value chemicals as purified product or intermediate product with concentrated content of the respective HVC in the lowest tradable form (raw C4, unhydrogenated pygas) are included except C4 extraction (butadiene plant), C4-hydrogenation, hydrotreating of pyrolysis gasoline and aromatics extraction and logistics/storage for daily operation. | Several prodcom-codes under NACE 2414 |
+
+the
+
+European
+
+Union
+
+L
+
+NACE4 | Product benchmark (1 ) | Bench- mark value | Benchmark unit | Unit of production (2 ) | Product definition (2 ) | Processes covered by product BM (2 ) | Relevant prodcom-code (rev 1.1) | Description
+
+L
+
+| | | | | | | 24141120 | Saturated acyclic hydrocarbons
+
+| | | | | | | 24141130 | Unsaturated acyclic hydrocarbons; ethylene
+
+EN
+
+| | | | | | | 24141140 | Unsaturated acyclic hydrocarbons; propene (propylene)
+
+| | | | | | | 24141150 | Unsaturated acyclic hydrocarbons; butene (butylene) and isomers thereof
+
+Official
+
+| | | | | | | 24141160 | Unsaturated acyclic hydrocarbons;buta-1.3- diene and isoprene
+
+Journal
+
+| | | | | | | 24141190 | Unsaturated acyclic hydrocarbons (excluding ethylene, propene- butene, buta-1.3-diene and isoprene)
+
+of the
+
+European
+
+| | | | | | | 24/20141223 | Benzene
+
+Union
+
+2414 | Aromatics | 0,030 | tCO 2/t product | CO 2 weighted tonne | Mix of aromatics expressed as CO 2 weighted tonne (CWT) | All processes directly or indirectly linked to aromatics subunits — pygas hydrotreater — benzene/toluene/xylene (BTX) extraction — TDP — HAD — xylene isomerisation — p-xylene units — cumene production and — cyclo-hexane production are included. | Several prodcom-codes under NACE 2414. See guidance document 9 for the direct emissions for the full list. |
+
+7.11.2013
+
+NACE4 | Product benchmark (1 ) | Bench- mark value | Benchmark unit | Unit of production (2 ) | Product definition (2 ) | Processes covered by product BM (2 ) | Relevant prodcom-code (rev 1.1) | Description
+
+7.11.2013
+
+2414 | Black carbon | 1,954 | tCO 2/t product | Tonne of furnace carbon black (saleable unit, > 96 %) | Furnace carbon black. Gas- and lamp black products are not covered by this benchmark | All processes directly or indirectly linked to the production of furnace carbon black as well as finishing, packaging and flaring are included. | 24131130 | Carbon (carbon blacks and other forms of carbon, n.e.c.)
+
+EN
+
+2414 | Styrene | 0,527 | tCO 2/t product | Tonne of styrene (saleable product) | Styrene monomer (vinyl benzene, CAS number: 100-42-5) | All processes directly or indirectly linked to the production of — styrene as well as — the intermediate product ethylbenzene (with the amount used as feed for the styrene production) are included. | 24141250 | Styrene
+
+Official
+
+2414 | Ethylene oxide/ ethylene glycols EO/EG | 0,512 | tCO 2/t product | Tonne of EO- equivalents (EOE), defined as the amount of EO (in mass) that is embedded in one mass unit of any of the specific glycols. | The ethylene oxide/ ethylene glycol benchmark covers the products — Ethylene oxide (EO, high purity) — Monoethylene glycol (MEG, standard grade + fiber grade (high purity)) — Diethylene glycol (DEG) — Triethylene glycol (TEG) The total amount of products is expressed in terms of EO-equivalents (EOE), which are defined as the amount of EO (in mass) that is embedded in one mass unit of the specific glycol | All processes directly or indirectly linked to the process units EO production, EO purification and glycol section are included. | 24146373 | Oxirane (ethylene oxide)
+
+Journal
+
+of the
+
+European
+
+Union
+
+L
+
+NACE4 | Product benchmark (1 ) | Bench- mark value | Benchmark unit | Unit of production (2 ) | Product definition (2 ) | Processes covered by product BM (2 ) | Relevant prodcom-code (rev 1.1) | Description
+
+L
+
+| | | | | | | 24142310 | Ethylene glycol (ethanediol)
+
+| | | | | | | 24146333 | 2,2-Oxydiethanol (diethylene glycol; digol)
+
+EN
+
+2743 | Zinc electrolysis | 4,000 | MWh/t product | Tonne of zinc | Primary zinc | All processed directly or indirectly linked to the zinc elctrolysis unit including auxiliaries | 27431230 | Unwrought non-alloy zinc (excluding zinc dust, powders and flakes)
+
+| | | | | | | 2743125 | Unwrought zinc alloys (excluding zinc dust, powders and flakes)
+
+2415 | Ammonia | 1,619 | tCO 2/t product | Tonne of ammonia produced as saleable (net) production and 100 % purity. | Ammonia (NH 3), to be recorded in tons produced | All processes directly or indirectly linked to the production of the ammonia and the intermediate product hydrogen are included | 24151075 | Anhydrous ammonia
+
+Official
+
+Journal
+
+of (1 ) For products shaded in light grey interchangeability between electricity and fuels was established and the benchmark is provided in terms of tCO 2 (2 ) Production units, definitions and processes covered, which are shaded in dark grey are based on Commission Decision 2011/278/EU of 27 April 2011 determining transitional Union-wide rules for harmonised free allocation of emission the allowances pursuant to Article 10a of Directive 2003/87/EC European
+
+Union
+
+7.11.2013
+
+Products for which inter-exchangeability of electricity and fuels was established in Annex 1(2) of Decision
 
 2011/278/EU ( [1] )
 
