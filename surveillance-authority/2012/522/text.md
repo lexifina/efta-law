@@ -180,7 +180,7 @@ In this formula, Ai t is the aid intensity at year t, expressed as a fraction (e
 
 29. If an installation manufactures products that are eligible for aid (i.e. they fall within the eligible sectors or subsectors listed in Appendix II) and products that are not eligible for aid, the maximum aid payable shall be calculated only for the products that are eligible for aid.
 
-30. Aid may be paid to the beneficiary in the year in which the costs are incurred or in the following year. If aid is paid in the year in which the costs are incurred, an ex-post payment adjustment mechanism must be in place to ensure that any overpayment of aid will be repaid before 1 July in the following year
+30. Aid may be paid to the beneficiary in the year in which the costs are incurred or in the following year. If aid is paid in the year in which the costs are incurred, an ex-post payment adjustment mechanism must be in place to ensure that any over-payment of aid will be repaid before 1 July in the following year
 
 Incentive effect
 
@@ -480,7 +480,7 @@ Appendix III L
 
 NACE4 | Product benchmark (1 ) | Bench- mark value | Benchmark unit | Unit of production (2 ) | Product definition (2 ) | Processes covered by product BM (2 ) | Relevant prodcom-code (rev 1.1) | Description
 
-2742 | Primary aluminium | 14,256 | MWh/t product (AC consumption) | Tonne of unwrought non- alloy liquid aluminium | Unwrought non- alloy liquid aluminium from electrolysis | Unwrought non-alloy liquid aluminium from electrolysis, including pollution control units, auxiliary processes and the cast house. In addition to the definitions of the product in 2011/278/EU the anode plant (pre-bake anodes) is included. In case anodes are provided from a standalone plant in Europe, this plant should not be compensated as already comprised in the BM. In case anodes are produced outside Europe a correction may be applied. | 27421130 | Unwrought non-alloy aluminium (excluding powders and flakes)
+2742 | Primary aluminium | 14,256 | MWh/t product (AC consumption) | Tonne of unwrought non- alloy liquid aluminium | Unwrought non- alloy liquid aluminium from electrolysis | Unwrought non-alloy liquid aluminium from electrolysis, including pollution control units, auxiliary processes and the cast house. In addition to the definitions of the product in 2011/278/EU the anode plant (pre-bake anodes) is included. In case anodes are provided from a stand-alone plant in Europe, this plant should not be compensated as already comprised in the BM. In case anodes are produced outside Europe a correction may be applied. | 27421130 | Unwrought non-alloy aluminium (excluding powders and flakes)
 
 EN
 
