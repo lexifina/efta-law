@@ -66,7 +66,7 @@ the cluster companies, its strong cooperation with knowledge partners and the te
 
 (12) The Norwegian authorities note that the measure addresses a well-identified market failure in the form of positive externalities and imperfect information that hinder the development of innovation clusters. They argue that state aid is an appropriate instrument to address this market failure, as has already been concluded by the Authority in Decision No. 09/11/COL. Furthermore, they have submitted an evaluation study[5] conducted by the independent consultancy Oxford Research in 2013, which shows that the aid has contributed to new networks and increased collaboration between undertakings, the development of research and education as well as the internationalisation of the cluster companies. According to the Norwegian authorities, the aid is also proportionate and limited to the minimum necessary, which is ensured in particular by the rigorous selection and evaluation mechanisms contained in the NCE scheme.
 
-(13) Regarding the effect of the intended measure on trade and competition, the Norwegian authorities highlight that there is a large number of undertakings involved in the cluster, limiting the economic effect of the aid for the individual participant. The activities supported by aid are precompetitive and do not have a direct impact on the market structure or commercial transactions. All activities and information sharing are conducted on an open-access basis. The aid to NCE Aquaculture is granted on the basis of detailed analysis and the effects are monitored through a thorough evaluation system. The evaluations demonstrate that the aid results in increased information sharing, collaboration, R&D&I activity and value creation and thus contributes positively to the sectors both regionally and internationally.
+(13) Regarding the effect of the intended measure on trade and competition, the Norwegian authorities highlight that there is a large number of undertakings involved in the cluster, limiting the economic effect of the aid for the individual participant. The activities supported by aid are pre-competitive and do not have a direct impact on the market structure or commercial transactions. All activities and information sharing are conducted on an open-access basis. The aid to NCE Aquaculture is granted on the basis of detailed analysis and the effects are monitored through a thorough evaluation system. The evaluations demonstrate that the aid results in increased information sharing, collaboration, R&D&I activity and value creation and thus contributes positively to the sectors both regionally and internationally.
 
 II. ASSESSEMENT
 
@@ -162,7 +162,7 @@ competition. As set out in paragraph 14 of the R&D&I Guidelines, the assessment 
 
 (36) Following paragraph 135 of the R&D&I Guidelines, the level of the Authority’s scrutiny in the framework of the more detailed assessment is proportional to the risk of distortion of competition. This means that the scope of the analysis depends on the nature of the case. State aid for activities that are far away from the market is therefore less likely to give rise to very extensive scrutiny.
 
-(37) The notified measure concerns operating aid to an innovation cluster. This type of aid supports the management and marketing of the cluster, as well as the organisation of training programs, workshops and conferences to support knowledge-sharing and networking between the members of the cluster. These activities are generally precompetitive and distant from commercial market transactions.
+(37) The notified measure concerns operating aid to an innovation cluster. This type of aid supports the management and marketing of the cluster, as well as the organisation of training programs, workshops and conferences to support knowledge-sharing and networking between the members of the cluster. These activities are generally pre-competitive and distant from commercial market transactions.
 
 (38) The Authority therefore considers that the notified measure carries a lesser risk of distortion of competition. As a result, the aid does not warrant extensive scrutiny and the more detailed assessment set out below will be limited to a lesser level of scrutiny.
 
@@ -214,7 +214,7 @@ cluster’s size, scope and R&D&I activities, and documents the contribution of 
 
 3.2.2.1 Limited potential for distortions of dynamic incentives
 
-(53) Firstly, the Authority notes that the notified aid for cluster animation relates to precompetitive activities that are distant from commercial market transactions.
+(53) Firstly, the Authority notes that the notified aid for cluster animation relates to pre-competitive activities that are distant from commercial market transactions.
 
 (54) Secondly, the total aid amount of a maximum of NOK 50 million (approximately EUR 6.25 million), disbursed over a period of ten years, has to be considered in relation to the total size of the cluster as well as of the sector involved.[10] Furthermore, the overall fish farming sector in Norway is very large.[11] The Authority therefore considers that the comparatively low aid amount is unlikely to have any major impact on competition within the sector.
 
