@@ -210,7 +210,7 @@ aid to NCE Micro and Nanotechnology reaching up to NOK 50 million (approx. EUR 6
 
 (45) Following paragraph 135 of the R&D&I Guidelines, the level of the Authority’s scrutiny in the framework of the more detailed assessment is proportional to the risk of distortion of competition. This means that the scope of the analysis depends on the nature of the case. State aid for activities that are far away from the market is therefore less likely to give rise to very extensive scrutiny.
 
-(46) The notified measure concerns operating aid to an innovation cluster. This type of aid supports the management and marketing of the cluster, as well as the organisation of training programs, workshops and conferences to support knowledge-sharing and networking between the members of the cluster. These activities are generally precompetitive and distant from commercial market transactions.
+(46) The notified measure concerns operating aid to an innovation cluster. This type of aid supports the management and marketing of the cluster, as well as the organisation of training programs, workshops and conferences to support knowledge-sharing and networking between the members of the cluster. These activities are generally pre-competitive and distant from commercial market transactions.
 
 (47) The Authority therefore considers that the notified measure carries a lesser risk of distortion of competition. As a result, the aid does not warrant extensive scrutiny and the more detailed assessment set out below will be limited to a lesser level of scrutiny.
 
@@ -268,7 +268,7 @@ counterfactual study that comes to the conclusion that without the aid, these po
 
 3.2.2.1 Limited potential for distortions of dynamic incentives
 
-(62) Firstly, the Authority notes that the notified aid for cluster animation relates to precompetitive activities that are distant from commercial market transactions.
+(62) Firstly, the Authority notes that the notified aid for cluster animation relates to pre-competitive activities that are distant from commercial market transactions.
 
 (63) Secondly, the annual aid granted to the cluster is on average NOK 5 million (approximately EUR 625 000) and the total aid amount of a maximum of NOK 50 million (approximately EUR 6.25 million), disbursed over a period of ten years. There are about 35 companies participating in NCE Micro and Nanotechnology[24]. Given the number and diversity of companies involved in the cluster, the Authority considers that the individual aid amount is unlikely to have any major impact on competition. Furthermore, the global market for nanomaterials is estimated at 11 million tonnes at a market value of €20 billion.[25] Consequently, the impact of the aid in the sector is likely to be low.
 
