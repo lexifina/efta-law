@@ -222,7 +222,7 @@ result in total aid to NCE Raufoss reaching up to NOK 50 million (approx. EUR 6.
 
 (44) Following paragraph 135 of the R&D&I Guidelines, the level of the Authority’s scrutiny in the framework of the more detailed assessment is proportional to the risk of distortion of competition. This means that the scope of the analysis depends on the nature of the case. State aid for activities that are far away from the market is therefore less likely to give rise to very extensive scrutiny.
 
-(45) The notified measure concerns operating aid to an innovation cluster. This type of aid supports the management and marketing of the cluster, as well as the organisation of training programs, workshops and conferences to support knowledge-sharing and networking between the members of the cluster. These activities are generally precompetitive and distant from commercial market transactions.
+(45) The notified measure concerns operating aid to an innovation cluster. This type of aid supports the management and marketing of the cluster, as well as the organisation of training programs, workshops and conferences to support knowledge-sharing and networking between the members of the cluster. These activities are generally pre-competitive and distant from commercial market transactions.
 
 (46) The Authority therefore considers that the notified measure carries a lesser risk of distortion of competition. As a result, the aid does not warrant extensive scrutiny and the more detailed assessment set out below will be limited to a lesser level of scrutiny.
 
@@ -278,7 +278,7 @@ result in total aid to NCE Raufoss reaching up to NOK 50 million (approx. EUR 6.
 
 3.2.2.1 Limited potential for distortions of dynamic incentives
 
-(61) Firstly, the Authority notes that the notified aid for cluster animation relates to precompetitive activities that are distant from commercial market transactions.
+(61) Firstly, the Authority notes that the notified aid for cluster animation relates to pre-competitive activities that are distant from commercial market transactions.
 
 (62) Secondly, the annual aid granted to the cluster is on average NOK 5 million (approximately EUR 625 000) and the total aid amounts at NOK 50 million (approximately EUR 6.25 million), disbursed over a period of ten years. There are about 40 companies participating in NCE Raufoss. Furthermore, according to the information provided by the Norwegian Authorities, the expected turnover of the cluster taking into account the turnover of the new members is estimated at NOK 7.2 billion.[28] Given the number of companies involved in the cluster, their diversification and its economic strength, the Authority considers that the individual aid amount is unlikely to have any major impact on competition.
 
