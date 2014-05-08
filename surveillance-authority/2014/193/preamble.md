@@ -54,7 +54,7 @@ By letter dated 24 January 2013 (Event No 660815), the Icelandic authorities pre
 
 (6)
 
-On 18 April 2013, Decision No 3/13/COL was published in the Official Journal of the European Union and in the EEA Supplement. Interested parties were given one month to submit comments on the Authority's opening decision. The Authority received comments from one interested party, i.e. the Norwegian ICT industry (IKT Norge AS), by email dated 27 May 2013 (Event No 678429) and letter dated 15 August 2013 (Event No 680377).
+On 18 April 2013, Decision No 3/13/COL was published in the Official Journal of the European Union and in the EEA Supplement. Interested parties were given one month to submit comments on the Authority's opening decision. The Authority received comments from one interested party, i.e. the Norwegian ICT industry (IKT Norge AS), by e-mail dated 27 May 2013 (Event No 678429) and letter dated 15 August 2013 (Event No 680377).
 
 (7)
 
