@@ -90,7 +90,7 @@ It is all the more important that public funds are carefully used in this sector
 
 (4)
 
-These guidelines summarise the principles of the Authority's policy in applying the state aid rules of the EEA Agreement to measures that support the deployment of broadband networks in general (Section 2). They explain the application of these principles in the assessment of aid measures for the rapid rollout of basic broadband and very high speed, next generation access (NGA) networks (in Section 3). The Authority will apply the guidelines in the assessment of state aid for broadband. This will increase the legal certainty and transparency of its decision-making.
+These guidelines summarise the principles of the Authority's policy in applying the state aid rules of the EEA Agreement to measures that support the deployment of broadband networks in general (Section 2). They explain the application of these principles in the assessment of aid measures for the rapid roll-out of basic broadband and very high speed, next generation access (NGA) networks (in Section 3). The Authority will apply the guidelines in the assessment of state aid for broadband. This will increase the legal certainty and transparency of its decision-making.
 
 2. THE MAIN PRINCIPLES OF THE AUTHORITY'S POLICY ON STATE AID FOR BROADBAND
 
@@ -126,7 +126,7 @@ The use of State resources: The transfer of State resources may take many forms 
 
 (7)
 
-Undertaking: State measures supporting broadband investments usually address the exercise of an economic activity, such as the construction, operation and granting of access to broadband infrastructure or enabling the provision of connectivity to end users. Also the State itself can carry out an economic activity when it operates and exploits (parts of) a broadband infrastructure, for instance via an in-house company or as part of the State administration. The construction of a broadband network infrastructure with a view of its future commercial exploitation by the State or third party operators, will also constitute an economic activity (7). The rollout of a broadband network for non-commercial purposes might not constitute state aid (8), because the network construction does not favour any undertaking (9). However, if such a network is subsequently opened for the use of broadband investors or operators, state aid is likely to be involved (10).
+Undertaking: State measures supporting broadband investments usually address the exercise of an economic activity, such as the construction, operation and granting of access to broadband infrastructure or enabling the provision of connectivity to end users. Also the State itself can carry out an economic activity when it operates and exploits (parts of) a broadband infrastructure, for instance via an in-house company or as part of the State administration. The construction of a broadband network infrastructure with a view of its future commercial exploitation by the State or third party operators, will also constitute an economic activity (7). The roll-out of a broadband network for non-commercial purposes might not constitute state aid (8), because the network construction does not favour any undertaking (9). However, if such a network is subsequently opened for the use of broadband investors or operators, state aid is likely to be involved (10).
 
 (8)
 
@@ -200,7 +200,7 @@ For the calculation of the SGEI compensation the principles of the SGEI package 
 
 In many circumstances, it may be appropriate to fix the compensation amount on an ex ante basis, so as to cover the expected funding gap over a given period, rather than to establish the compensation merely on the basis of costs and revenues as they occur. In the former model, there are typically more incentives for the company to contain costs and to develop the business over time (35). Where an SGEI mission for the deployment of a broadband network is not based on the deployment of a publicly-owned infrastructure adequate review and clawback mechanisms should be put in place to prevent the SGEI provider from obtaining an undue advantage by retaining ownership of the network that was financed with public funds when the SGEI concession expires.
 
-2.4. Administrative and regulatory measures supporting broadband rollout falling outside the scope of EEA state aid rules
+2.4. Administrative and regulatory measures supporting broadband roll-out falling outside the scope of EEA state aid rules
 
 (24)
 
@@ -208,7 +208,7 @@ EFTA States may choose several types of measures in order to accelerate the depl
 
 (25)
 
-Given that generally a large part of the cost of deploying NGA networks is in the civil engineering work (36), EFTA States may decide in accordance with the regulatory framework for electronic communications (37), for instance, to facilitate the acquisition process of rights of ways, to require that network operators coordinate their civil engineering works and/or that they share part of their infrastructure. In the same vein, EFTA States may also require that for any new constructions (including new water, energy, transport or sewage networks) and/or buildings a connection suitable for NGA should be in place. Third parties may also place at their own cost their passive network infrastructure when general civil engineering works are carried out in any event. This opportunity should be offered in a transparent and non-discriminatory way to all interested operators and should in principle be open to all potential users and not just electronic communications operators (i.e. electricity gas, water utilities etc.) (38). A centralised inventory of the existing infrastructure (subsidised or otherwise), possibly also including planned works, could help the rollout of commercial broadband (39). Existing infrastructure does not only concern telecommunication infrastructure, such as wired, wireless or satellite infrastructure, but also alternative infrastructures (sewers, manholes, etc.) of other industries (such as utilities) (40).
+Given that generally a large part of the cost of deploying NGA networks is in the civil engineering work (36), EFTA States may decide in accordance with the regulatory framework for electronic communications (37), for instance, to facilitate the acquisition process of rights of ways, to require that network operators coordinate their civil engineering works and/or that they share part of their infrastructure. In the same vein, EFTA States may also require that for any new constructions (including new water, energy, transport or sewage networks) and/or buildings a connection suitable for NGA should be in place. Third parties may also place at their own cost their passive network infrastructure when general civil engineering works are carried out in any event. This opportunity should be offered in a transparent and non-discriminatory way to all interested operators and should in principle be open to all potential users and not just electronic communications operators (i.e. electricity gas, water utilities etc.) (38). A centralised inventory of the existing infrastructure (subsidised or otherwise), possibly also including planned works, could help the roll-out of commercial broadband (39). Existing infrastructure does not only concern telecommunication infrastructure, such as wired, wireless or satellite infrastructure, but also alternative infrastructures (sewers, manholes, etc.) of other industries (such as utilities) (40).
 
 2.5. The compatibility assessment under Article 61(3)(c) of the EEA Agreement
 
@@ -306,7 +306,7 @@ In addition to the involvement of NRAs, National Competition Authorities may als
 
 (40)
 
-So that the measure is properly designed, the balancing test further requires that state aid is an appropriate policy instrument to address the problem. In this respect, whilst ex ante regulation has in many cases facilitated broadband deployment in urban and more densely populated areas, it may not be a sufficient instrument to enable the supply of broadband service, especially in underserved areas where the inherent profitability of investment is low (53). Likewise, although they can contribute positively to broadband penetration (54), demand-side measures in favour of broadband (such as vouchers for end users) cannot always solve the lack of broadband provision (55). Hence, in some situations there may be no alternative to granting public funding to overcome the lack of broadband connectivity. Granting authorities shall also take into account spectrum (re-)allocations leading to possible network rollout in the target areas that could achieve the objectives of the granting authorities without the provision of direct grants.
+So that the measure is properly designed, the balancing test further requires that state aid is an appropriate policy instrument to address the problem. In this respect, whilst ex ante regulation has in many cases facilitated broadband deployment in urban and more densely populated areas, it may not be a sufficient instrument to enable the supply of broadband service, especially in underserved areas where the inherent profitability of investment is low (53). Likewise, although they can contribute positively to broadband penetration (54), demand-side measures in favour of broadband (such as vouchers for end users) cannot always solve the lack of broadband provision (55). Hence, in some situations there may be no alternative to granting public funding to overcome the lack of broadband connectivity. Granting authorities shall also take into account spectrum (re-)allocations leading to possible network roll-out in the target areas that could achieve the objectives of the granting authorities without the provision of direct grants.
 
 (4) Existence of incentive effect
 
@@ -456,7 +456,7 @@ Only grey areas that meet the eligibility criteria listed above will undergo the
 
 (68)
 
-When in a given geographical zone there are or there will be in the near future at least two basic broadband networks of different operators and broadband services are provided under competitive conditions (infrastructure-based competition (82)), it can be assumed that there is no market failure. Accordingly, there is very little scope for State intervention to bring further benefits. On the contrary, State support for the funding of the construction of an additional broadband network with comparable capabilities will, in principle, lead to an unacceptable distortion of competition, and the crowding out of private investors. Accordingly, in the absence of a clearly demonstrated market failure, the Authority will take a negative view of measures to fund the rollout of an additional broadband infrastructure in a ‘black area’ (83).
+When in a given geographical zone there are or there will be in the near future at least two basic broadband networks of different operators and broadband services are provided under competitive conditions (infrastructure-based competition (82)), it can be assumed that there is no market failure. Accordingly, there is very little scope for State intervention to bring further benefits. On the contrary, State support for the funding of the construction of an additional broadband network with comparable capabilities will, in principle, lead to an unacceptable distortion of competition, and the crowding out of private investors. Accordingly, in the absence of a clearly demonstrated market failure, the Authority will take a negative view of measures to fund the roll-out of an additional broadband infrastructure in a ‘black area’ (83).
 
 3.3. The distinction between white, grey and black areas for NGA networks
 
@@ -514,7 +514,7 @@ Technological neutrality: As different technological solutions exist to provide 
 
 (f)
 
-Use of existing infrastructure: Since the re-usability of existing infrastructure is one of the main determinants for the cost of broadband rollout, EFTA States should encourage bidders to have recourse to any available existing infrastructure so as to avoid unnecessary and wasteful duplication of resources and to reduce the amount of public funding. Any operator which owns or controls infrastructure (irrespective of whether it is actually used) in the target area and which wishes to participate in the tender, should fulfil the following conditions: (i) to inform the aid granting authority and the NRA about that infrastructure during the public consultation; (ii) to provide all relevant information to other bidders at a point in time which would allow the latter to include such infrastructure in their bid. EFTA States should setup a national database on the availability of existing infrastructures that could be reused for broadband rollout.
+Use of existing infrastructure: Since the re-usability of existing infrastructure is one of the main determinants for the cost of broadband roll-out, EFTA States should encourage bidders to have recourse to any available existing infrastructure so as to avoid unnecessary and wasteful duplication of resources and to reduce the amount of public funding. Any operator which owns or controls infrastructure (irrespective of whether it is actually used) in the target area and which wishes to participate in the tender, should fulfil the following conditions: (i) to inform the aid granting authority and the NRA about that infrastructure during the public consultation; (ii) to provide all relevant information to other bidders at a point in time which would allow the latter to include such infrastructure in their bid. EFTA States should setup a national database on the availability of existing infrastructures that could be reused for broadband roll-out.
 
 (g)
 
@@ -856,7 +856,7 @@ The Authority will review the present Guidelines in line with future revisions o
 
 (114) At this stage of market development, a point-to-point topology can be effectively unbundled. If the selected bidder rolls out a point-to-multipoint topology network, it shall have a clear obligation to provide effective unbundling via wavelength division multiplexing (WDM) as soon as the access is standardized and commercially available. Until WDM unbundling becomes effective, the selected bidder shall be required to provide access seekers with a virtual unbundling product, as close as possible to physical unbundling.
 
-(115) If they are indirect beneficiaries, when they obtain access at the wholesale level, third-party operators may have to give bitstream access themselves. In spite of the fact that aid was only granted for passive infrastructure, also active access was requested for instance in Commission Decision in Case N 330/2010 — France, Programme national Très Haut Débit.
+(115) If they are indirect beneficiaries, when they obtain access at the wholesale level, third-party operators may have to give bit-stream access themselves. In spite of the fact that aid was only granted for passive infrastructure, also active access was requested for instance in Commission Decision in Case N 330/2010 — France, Programme national Très Haut Débit.
 
 (116) Such as Customer premise equipment (CPEs) or other equipment needed to operate the network. If it proves necessary to upgrade certain parts of the network in order to provide effective access, this shall be foreseen in the granting authorities' plans, for example: foreseeing adequately sized ducts, increasing the size of street cabinets to provide effective unbundling etc.
 
@@ -884,7 +884,7 @@ The Authority will review the present Guidelines in line with future revisions o
 
 (128) See paragraph (59) to (61) above.
 
-(129) This would normally be the case when, due to the aid, market operators cannot recoup the infrastructure investments undertaken in an appropriate period taking into account normal amortisation time. The following (interconnected) factors will in particular be taken into account: the size of the investment, how recent it is, the minimum period required in order to get an adequate return on the investment and the likely effect of the rollout of the new subsidised ultrafast network on the number of subscribers to the existing NGA networks and the relative subscription prices.
+(129) This would normally be the case when, due to the aid, market operators cannot recoup the infrastructure investments undertaken in an appropriate period taking into account normal amortisation time. The following (interconnected) factors will in particular be taken into account: the size of the investment, how recent it is, the minimum period required in order to get an adequate return on the investment and the likely effect of the roll-out of the new subsidised ultrafast network on the number of subscribers to the existing NGA networks and the relative subscription prices.
 
 (130) OJ L 73, 19.3.2009, p. 23, EEA Supplement No 15, 19.3.2009, p. 1. See http://www.eftasurv.int/?1=1&showLinkID=15119&1=1
 
@@ -908,7 +908,7 @@ State operated broadband network or parts thereof: State aid can also be involve
 
 4.
 
-Broadband network, managed by a concessionary: EEA States may also fund the rollout of a broadband network, that remains in public ownership, but whose operation will be offered through a competitive tender procedure to a commercial operator to manage and exploit it at the wholesale level (9). Also in this case, as the network is constructed with a view to its exploitation, the measure may constitute state aid. The operator managing and exploiting the network as well as third-party electronic communication providers seeking wholesale access to the network will also be considered aid beneficiaries.
+Broadband network, managed by a concessionary: EEA States may also fund the roll-out of a broadband network, that remains in public ownership, but whose operation will be offered through a competitive tender procedure to a commercial operator to manage and exploit it at the wholesale level (9). Also in this case, as the network is constructed with a view to its exploitation, the measure may constitute state aid. The operator managing and exploiting the network as well as third-party electronic communication providers seeking wholesale access to the network will also be considered aid beneficiaries.
 
 (1) ‘Gap funding’ refers to the difference between investment costs and expected profits for private investors.
 
@@ -938,7 +938,7 @@ Access segment: ‘last mile’ segment connection the backhaul network with the
 
 Backhaul network: The part of the broadband network, which constitutes the intermediate link between the backbone network and the access network and carries data to and from the global network.
 
-Bitstream access: Wholesale access provider installs a high speed access link to the customer premises and makes this access link available to third parties.
+Bit-stream access: Wholesale access provider installs a high speed access link to the customer premises and makes this access link available to third parties.
 
 Dark fibre: Unlit fibre without transmission systems connected.
 
@@ -966,16 +966,16 @@ Point-to-Point: Network topology whereby the customer lines remain dedicated all
 
 Wholesale access products: Access enables an operator to utilise the facilities of another operator. The wholesale access products that can be provided over the subsidised network are the following:
 
-— FTTH/FTTB network: ducts access, access to dark fibre, unbundled access to the local loop (WDM-PON or optical distribution frame (ODF) unbundling), and bitstream access.
+— FTTH/FTTB network: ducts access, access to dark fibre, unbundled access to the local loop (WDM-PON or optical distribution frame (ODF) unbundling), and bit-stream access.
 
-— Cable networks: duct access and bitstream access.
+— Cable networks: duct access and bit-stream access.
 
-— FTTC networks: duct access, sub-loop unbundling and bitstream access.
+— FTTC networks: duct access, sub-loop unbundling and bit-stream access.
 
 — Passive network infrastructure: duct access, access to dark fibre and/or unbundled access to the local loop. In case of an integrated operator: the access obligations (differing from the passive infrastructure access) shall be imposed in accordance with the provisions of the NGA Recommendation.
 
-— ADSL-based broadband networks: unbundled access to the local loop, bitstream access.
+— ADSL-based broadband networks: unbundled access to the local loop, bit-stream access.
 
-— Mobile or wireless networks: bitstream, sharing of physical masts and access to the backhaul networks.
+— Mobile or wireless networks: bit-stream, sharing of physical masts and access to the backhaul networks.
 
-— Satellite platform: bitstream access.
+— Satellite platform: bit-stream access.
