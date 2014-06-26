@@ -38,7 +38,7 @@ I. FACTS
 
 (1)
 
-By letter dated 15 April 2010 (Event No 553725), Den Norske Forleggerforening, the Norwegian Publishers Association (‘NPA’), sent the Authority a complaint alleging that unlawful state aid has been granted to the Nasjonal digital læringsarena (‘NDLA’). By email of 15 July 2011 (Event No 608593) the complainant provided additional information.
+By letter dated 15 April 2010 (Event No 553725), Den Norske Forleggerforening, the Norwegian Publishers Association (‘NPA’), sent the Authority a complaint alleging that unlawful state aid has been granted to the Nasjonal digital læringsarena (‘NDLA’). By e-mail of 15 July 2011 (Event No 608593) the complainant provided additional information.
 
 (2)
 
@@ -640,7 +640,7 @@ From the facts set out in Section I.4.6 above, it is apparent that the NDLA does
 
 (103)
 
-In cases in which the activity in question is carried out by entities other than the State itself, one of the issues to be determined is whether the recipient of the funds (public or private) is subject to the control of the State and in particular whether the recipient merely applies the law and cannot influence the statutory conditions of the service (i.e. the amount of the contributions, the use of assets and the fixing of the level of benefits) (102). If, on the contrary, the recipient has significant discretion vis-avis the State as regards the commercial parameters of its activities (e.g. prices, costs, assets and employees), it would be more likely to constitute an undertaking.
+In cases in which the activity in question is carried out by entities other than the State itself, one of the issues to be determined is whether the recipient of the funds (public or private) is subject to the control of the State and in particular whether the recipient merely applies the law and cannot influence the statutory conditions of the service (i.e. the amount of the contributions, the use of assets and the fixing of the level of benefits) (102). If, on the contrary, the recipient has significant discretion vis-a-vis the State as regards the commercial parameters of its activities (e.g. prices, costs, assets and employees), it would be more likely to constitute an undertaking.
 
 (104)
 
