@@ -2,7 +2,7 @@
 
 Appendix 4 Amounts referred to in Paragraph 1(B) of Article 19 and Paragraph 3 of Article 22 of Annex I
 
-Appendix 5 Period of Time and Procedure for the Presentation of a Proof of Origin or Re-imbursement of Tariffs in accordance with Paragraph 3 of Article 21 of Annex I
+Appendix 5 Period of Time and Procedure for the Presentation of a Proof of Origin or Reimbursement of Tariffs in accordance with Paragraph 3 of Article 21 of Annex I
 
 Annex II Referred to in Article 1.8 regarding Electronic Commerce
 
