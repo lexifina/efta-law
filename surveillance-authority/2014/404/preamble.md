@@ -288,7 +288,7 @@ a news clip from Ríkisútvarpið (the Icelandic National Broadcaster), dated 4 
 
 (30)
 
-On 3 October 2013, the Authority received comments from Becromal. Becromal also submitted a letter from the Minister of Industry who was in office from 24 May 2007 until 10 May 2009, copies of email correspondence with officials at the Ministry of Industry and a business plan from 2007. Moreover, at Becromal's request, a meeting was held in Brussels on 29 April 2014 to discuss the case and the Authority's preliminary findings.
+On 3 October 2013, the Authority received comments from Becromal. Becromal also submitted a letter from the Minister of Industry who was in office from 24 May 2007 until 10 May 2009, copies of e-mail correspondence with officials at the Ministry of Industry and a business plan from 2007. Moreover, at Becromal's request, a meeting was held in Brussels on 29 April 2014 to discuss the case and the Authority's preliminary findings.
 
 (31)
 
