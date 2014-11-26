@@ -26,7 +26,7 @@ I. FACTS
 
 1. Procedure
 
-(1) By letter of 2 October 2014,[1] the Norwegian authorities notified the Authority of certain amendments to the Norwegian Special Tax System for Shipping (the “Special Tax System for Shipping” or the “Scheme”), pursuant to Article 1(3) of Part I of Protocol 3. By email of 15 October 2014,[2] the Authority asked the Norwegian authorities to clarify some aspects of the amendments to the Scheme. The Norwegian authorities provided their answers to the Authority’s questions by email on 4 November 2014.[3] By email of 13 November 2014,[4] the Authority asked the Norwegian authorities to confirm the exact scope of the notification. The Norwegian authorities provided its reply to the Authority by email of 14 November 2014.[5]
+(1) By letter of 2 October 2014,[1] the Norwegian authorities notified the Authority of certain amendments to the Norwegian Special Tax System for Shipping (the “Special Tax System for Shipping” or the “Scheme”), pursuant to Article 1(3) of Part I of Protocol 3. By e-mail of 15 October 2014,[2] the Authority asked the Norwegian authorities to clarify some aspects of the amendments to the Scheme. The Norwegian authorities provided their answers to the Authority’s questions by e-mail on 4 November 2014.[3] By e-mail of 13 November 2014,[4] the Authority asked the Norwegian authorities to confirm the exact scope of the notification. The Norwegian authorities provided its reply to the Authority by e-mail of 14 November 2014.[5]
 
 1 Event No 724266.
 
