@@ -600,7 +600,7 @@ The Authority recognises that alternative trading platforms are an important par
 
 (78)
 
-However, operators of alternative trading platforms may not necessarily be small enterprises when they are established. Equally, the maximum amount of aid permissible as start-up aid under the General Block Exemption Regulation may not be sufficient to support the establishment of the platform. Moreover, in order to attract sufficient resources for the establishment and the rollout of new platforms, it may be necessary to provide fiscal incentives to corporate investors. Finally, the platform may not only list SMEs, but also undertakings which exceed the thresholds in the definition of SME.
+However, operators of alternative trading platforms may not necessarily be small enterprises when they are established. Equally, the maximum amount of aid permissible as start-up aid under the General Block Exemption Regulation may not be sufficient to support the establishment of the platform. Moreover, in order to attract sufficient resources for the establishment and the roll-out of new platforms, it may be necessary to provide fiscal incentives to corporate investors. Finally, the platform may not only list SMEs, but also undertakings which exceed the thresholds in the definition of SME.
 
 (79)
 
