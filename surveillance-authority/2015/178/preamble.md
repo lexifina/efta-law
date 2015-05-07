@@ -24,19 +24,19 @@ I. FACTS
 
 1. Procedure (1) By letter of 14 March 2014 (Doc. No 702668), the Norwegian authorities pre-notified aid to the Municipality of Tromsø. The pre-notification was received and registered by the Authority on 17 March 2014.
 
-(2) By email dated 4 April 2014 (Doc. No 704566), the Authority requested additional information from the Norwegian authorities.
+(2) By e-mail dated 4 April 2014 (Doc. No 704566), the Authority requested additional information from the Norwegian authorities.
 
 (3) By letter dated 8 May 2014 (Doc. No 707496), the Norwegian authorities replied to the information request.
 
-(4) By email dated 4 August 2014 (Doc. No 718067) the Authority requested additional information from the Norwegian authorities.
+(4) By e-mail dated 4 August 2014 (Doc. No 718067) the Authority requested additional information from the Norwegian authorities.
 
-(5) By emails dated 11 (Doc. No 718067) and 15 August (Doc. No 718504) the Norwegian authorities replied to the information request.
+(5) By e-mails dated 11 (Doc. No 718067) and 15 August (Doc. No 718504) the Norwegian authorities replied to the information request.
 
 ________________________________________________________________________
 
 Rue Belliard 35, B-1040 Brussels, tel: (+32)(0)2 286 18 11, fax: (+32)(0)2 286 18 00, www.eftasurv.int
 
-(6) By email dated 8 September 2014 (Doc. No 721205), the Authority informed the Norwegian authorities that in case they wished to notify the project, it would be recommendable to provide additional information enabling the Authority to conduct a net present value assessment, as well as information on which entity would be the recipient of aid.
+(6) By e-mail dated 8 September 2014 (Doc. No 721205), the Authority informed the Norwegian authorities that in case they wished to notify the project, it would be recommendable to provide additional information enabling the Authority to conduct a net present value assessment, as well as information on which entity would be the recipient of aid.
 
 (7) In the period of November–December 2014, informal exchanges were conducted with the Norwegian authorities regarding the net present value assessment.
 
