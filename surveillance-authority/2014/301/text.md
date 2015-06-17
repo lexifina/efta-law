@@ -1700,7 +1700,7 @@ the aid intensity and maximum aid intensities are calculated as defined in parag
 
 (c)
 
-aid is granted as a lump sum that can be paid to the beneficiary in the year in which the costs are incurred or in the following year. If the aid is paid in the year in which the costs are incurred, an ex post monitoring mechanism needs to be put in place to ensure that any overpayment of aid is repaid before 1 July of the following year.
+aid is granted as a lump sum that can be paid to the beneficiary in the year in which the costs are incurred or in the following year. If the aid is paid in the year in which the costs are incurred, an ex post monitoring mechanism needs to be put in place to ensure that any over-payment of aid is repaid before 1 July of the following year.
 
 3.7.2. Aid in the form of reductions in the funding of support for energy from renewable sources (72)
 
@@ -1750,7 +1750,7 @@ Contracting Parties may take measures to ensure that gross value added data used
 
 (183)
 
-Contracting Parties can grant the aid in the form of a reduction from charges, or as a fixed annual compensation amount (tax refund), or as a combination of the two (79). Where the aid is granted in the form of a reduction from charges, an ex post monitoring mechanism needs to be put in place to ensure that any overpayment of aid will be repaid before 1 July of the following year. Where the aid is granted in the form of a fixed annual compensation amount, it must be calculated on the basis of historical data, i.e. the observed levels of electricity consumption and the gross value added in a given base year. The amount of compensation shall not exceed the aid amount the undertaking would have received in the base year, applying the parameters set out in this Section.
+Contracting Parties can grant the aid in the form of a reduction from charges, or as a fixed annual compensation amount (tax refund), or as a combination of the two (79). Where the aid is granted in the form of a reduction from charges, an ex post monitoring mechanism needs to be put in place to ensure that any over-payment of aid will be repaid before 1 July of the following year. Where the aid is granted in the form of a fixed annual compensation amount, it must be calculated on the basis of historical data, i.e. the observed levels of electricity consumption and the gross value added in a given base year. The amount of compensation shall not exceed the aid amount the undertaking would have received in the base year, applying the parameters set out in this Section.
 
 3.7.3. Transitional rules for aid granted to reduce the burden related to funding support for energy from renewable sources
 
@@ -1818,7 +1818,7 @@ The Authority considers that for Projects of Common Interest as defined in Regul
 
 (198)
 
-For energy infrastructure projects falling under paragraph 197 and partially or wholly exempted from internal energy market legislation, and for projects not falling under paragraph 197, the Authority will carry out a case-by-case assessment of the need for State aid. In its assessment, the Authority will consider the following factors: (i) to what extent a market failure leads to a suboptimal provision of the necessary infrastructure; (ii) to what extent the infrastructure is open to third party access and subject to tariff regulation; and (iii) to what extent the project contributes to the EEA's security of energy supply.
+For energy infrastructure projects falling under paragraph 197 and partially or wholly exempted from internal energy market legislation, and for projects not falling under paragraph 197, the Authority will carry out a case-by-case assessment of the need for State aid. In its assessment, the Authority will consider the following factors: (i) to what extent a market failure leads to a sub-optimal provision of the necessary infrastructure; (ii) to what extent the infrastructure is open to third party access and subject to tariff regulation; and (iii) to what extent the project contributes to the EEA's security of energy supply.
 
 (199)
 
@@ -3474,7 +3474,7 @@ Manufacture of motor vehicles
 
 2920
 
-Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semitrailers
+Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers
 
 2931
 
