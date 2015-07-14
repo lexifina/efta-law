@@ -18,7 +18,7 @@ to approve the national programme established by Iceland for the control of salm
 
 THE EFTA SURVEILLANCE AUTHORITY,
 
-Having regard to the Act referred to at point 8b of Part 7.1 of Chapter I of Annex I to EEA Agreement (Regulation (EC) No 2160/2003 of the European Parliament and of the Council of 17 November 2003 on the control of salmonella and other specified foodborne zoonotic agents (1)),
+Having regard to the Act referred to at point 8b of Part 7.1 of Chapter I of Annex I to EEA Agreement (Regulation (EC) No 2160/2003 of the European Parliament and of the Council of 17 November 2003 on the control of salmonella and other specified food-borne zoonotic agents (1)),
 
 Having regard to the Act referred to at point 17 of Part 6.1 of Chapter I of Annex I to the EEA Agreement (Regulation (EC) No 853/2004 of the European Parliament and of the Council of 29 April 2004 laying down specific hygiene rules for food of animal origin (2)),
 
