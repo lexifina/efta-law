@@ -70,7 +70,7 @@ By letter of 10 October 2014 ([7]), the Authority forwarded these to the Norwegi
 
 ([8]) Documents No 730559, 730560 and 730561.
 
-([9]) The Authority has received a number of emails from the Complainant and IN providing additional information. TellUs sent an email dated 1 January 2015 (Document No 734800). IN sent several emails Documents No 742759 (mail dated 16 January 2015), 744264 (mail dated 5 February 2015), 753927 (mail dated 14 April 2015), 754218 (mail dated 17 April 2015), 757843 (mail dated 20 May 2015) and 758656 (mail dated 29 May 2015) and had a conference call with IN on 16 April 2015.
+([9]) The Authority has received a number of emails from the Complainant and IN providing additional information. TellUs sent an email dated 1 January 2015 (Document No 734800). IN sent several e-mails Documents No 742759 (mail dated 16 January 2015), 744264 (mail dated 5 February 2015), 753927 (mail dated 14 April 2015), 754218 (mail dated 17 April 2015), 757843 (mail dated 20 May 2015) and 758656 (mail dated 29 May 2015) and had a conference call with IN on 16 April 2015.
 
 ([10]) In particular, visitnorway.com had 22,5 million visits and 50 million page views in 2013 and 21,3 million visits and 50,3 million page views in 2014. See information available at: http://www.slideshare.net/hanspetteraalmo/new-structure-for-destinations-on-visitnorwayvom and Document No 758656.
 
@@ -338,7 +338,7 @@ any translation cost. In other words, the premium partners lose the translation 
 
 (78) Replying to the comments of the Complainant, the Norwegian authorities underline that IN is not a competitor of New Mind | tellUs. It is true that granting access to visitnorway.com to the RTBs and the DMOs has led to services previously offered by external IT companies becoming partly redundant, but IN is not competing directly with the Complainant. In other words, IN is not replacing New Mind | tellUs as an IT supplier, but some of the functionalities (such as TellUs search) are no longer needed or technically feasible.
 
-(79) The Norwegian authorities have also submitted to the Authority evidence to demonstrate that IN has informed the RTBs and the DMOs of the opening decision. IN sent emails to all premium partners (alleged beneficiaries of State aid) and IN's website also referred to the opening decision ([59]).
+(79) The Norwegian authorities have also submitted to the Authority evidence to demonstrate that IN has informed the RTBs and the DMOs of the opening decision. IN sent e-mails to all premium partners (alleged beneficiaries of State aid) and IN's website also referred to the opening decision ([59]).
 
 (80) Finally, replying to the latest mail received from the Complainant ([60]) (cited in recital 69 above), the Norwegian authorities considered that the issue pointed out by New Mind | tellUs was already duly replied to. Therefore, there was no need for further clarifications ([61]).
 
