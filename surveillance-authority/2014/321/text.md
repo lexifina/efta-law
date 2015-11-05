@@ -472,7 +472,7 @@ Structural measures — divestments and reduction of business activities
 
 (80) Measures to limit distortions of competition should not lead to a deterioration in the structure of the market.
 
-Structural measures should therefore normally take the form of divestments on a going concern basis of viable standalone businesses that, if operated by a suitable purchaser, can compete effectively in the long term. In the event that such an entity is not available, the beneficiary could carve out and subsequently divest an existing and appropriately funded activity, creating a new and viable entity that should be able to compete in the market.
+Structural measures should therefore normally take the form of divestments on a going concern basis of viable stand-alone businesses that, if operated by a suitable purchaser, can compete effectively in the long term. In the event that such an entity is not available, the beneficiary could carve out and subsequently divest an existing and appropriately funded activity, creating a new and viable entity that should be able to compete in the market.
 
 Structural measures that take the form of divestment of assets alone and do not involve the creation of a viable entity able to compete in the market are less effective in preserving competition and will therefore only be accepted in exceptional cases where the Contracting Party concerned demonstrates that no other form of structural measures would be feasible or that other structural measures would seriously jeopardise the economic viability of the undertaking.
 
