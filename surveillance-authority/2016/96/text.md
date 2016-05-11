@@ -82,9 +82,9 @@ In light of the above information and the reasoning provided by the Norwegian Go
 
 By letters of 4 December 2015 (Documents No 782384, 782382 and 782385), the Internal Market Affairs Directorate informed the complainants in Cases No 75183, 75794 and 75863 of its intention to propose the Authority closes the complaint cases. Case No 76284 will be pursued further, as it also concerns the issue of how the rights of non-economically active Norwegian nationals should be assessed, the issue at stake in Case No 73930, incl. other cases.
 
-By email of 6 January 2016 (Document No 786959), the complainant in Case No 75863 replied to the letter, but did not give any specific comments on the content of the letter.
+By e-mail of 6 January 2016 (Document No 786959), the complainant in Case No 75863 replied to the letter, but did not give any specific comments on the content of the letter.
 
-By email of 9 January 2016 (Document No 787282), the complainant in Case No 75794 replied to the letter. In the email, the complainant detailed her experience with UDI following her original complaint, but did not give any specific comments on the content of the letter.
+By e-mail of 9 January 2016 (Document No 787282), the complainant in Case No 75794 replied to the letter. In the e-mail, the complainant detailed her experience with UDI following her original complaint, but did not give any specific comments on the content of the letter.
 
 The complainant in Case No 75183 did not reply to the letter.
 
