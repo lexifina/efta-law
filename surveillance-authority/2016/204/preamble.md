@@ -78,7 +78,7 @@ The Icelandic authorities provided the requested information by letter dated 20 
 
 (9) As the debt with the CBI consisted of short-term collateralised lending, instant repayment would have had a serious impact on ISB's liquidity position and could have jeopardised the restructuring of the bank. According to the CBI, the alternative would have been for the CBI to collect the debt, which would have left the CBI with the mortgage loan portfolio. This would have been difficult for a central bank to manage. Selling the mortgage loan portfolio at the time was also not considered an option, taking into account the financial crisis and the very few potential purchasers on the market.
 
-(10) Therefore, ISB sought to renegotiate the debt with the CBI, in order to convert it into a long-term debt with a reasonable amortisation profile, to avoid a further negative impact on ISB's liquidity position. Following negotiations between ISB and the CBI, an agreement was reached on 11 September 2009, resulting in ISB issuing a standalone bond to the CBI in the amount of ISK 55,6 billion. The bond was asset-backed with the same, or similar, mortgage loan portfolio as the covered bonds that were issued by Glitnir in the past. The bond is over-collateralised with a loan-to-value (‘LTV’) ratio of 70 % ([1]). The bond's maturity is 10 years, with an interest rate of 4,5 %, CPI linked (i.e. consumer price-indexed).
+(10) Therefore, ISB sought to renegotiate the debt with the CBI, in order to convert it into a long-term debt with a reasonable amortisation profile, to avoid a further negative impact on ISB's liquidity position. Following negotiations between ISB and the CBI, an agreement was reached on 11 September 2009, resulting in ISB issuing a stand-alone bond to the CBI in the amount of ISK 55,6 billion. The bond was asset-backed with the same, or similar, mortgage loan portfolio as the covered bonds that were issued by Glitnir in the past. The bond is over-collateralised with a loan-to-value (‘LTV’) ratio of 70 % ([1]). The bond's maturity is 10 years, with an interest rate of 4,5 %, CPI linked (i.e. consumer price-indexed).
 
 2.3. LOAN AGREEMENT CONCLUDED WITH ARION
 
@@ -136,7 +136,7 @@ The Icelandic authorities provided the requested information by letter dated 20 
 
 5.1. GENERAL
 
-(25) The CBI notes that the restructuring of the Icelandic financial system, its legal foundation, and the government's execution of it, have been previously addressed by the Authority, inter alia, in the ISB and Arion restructuring aid decisions. According to the CBI, it is not logical to take the measures under investigation in this case out of their context and to assess them as standalone instruments.
+(25) The CBI notes that the restructuring of the Icelandic financial system, its legal foundation, and the government's execution of it, have been previously addressed by the Authority, inter alia, in the ISB and Arion restructuring aid decisions. According to the CBI, it is not logical to take the measures under investigation in this case out of their context and to assess them as stand-alone instruments.
 
 (26) According to the CBI, it is unrealistic for a central bank to enforce collateral like the one in question in the case of Kaupthing (Arion) and ISB. In appropriating such collateral, the CBI would have taken on the role of a commercial bank with one of the largest household loan portfolios in Iceland. This would have been inconsistent with its role as a central bank. There was also an important risk of destabilising the operations of Arion and ISB, which would have jeopardised financial stability. The Authority must bear in mind that the CBI has a legal obligation to promote financial stability. If the CBI had collected the claim on ISB, ISB's liquidity would have been rendered too weak to operate as a healthy bank and consequently the CBI would not have been in a position to collect all of its claim.
 
@@ -164,7 +164,7 @@ The Icelandic authorities provided the requested information by letter dated 20 
 
 6.1. GENERAL
 
-(35) Arion also argues that the measures under investigation in this case cannot be taken out of their context and assessed as standalone instruments. Arion suggests that the Authority has already investigated and approved the restructuring and capitalisation of Arion in its Arion restructuring aid decision.
+(35) Arion also argues that the measures under investigation in this case cannot be taken out of their context and assessed as stand-alone instruments. Arion suggests that the Authority has already investigated and approved the restructuring and capitalisation of Arion in its Arion restructuring aid decision.
 
 (36) Arion notes that denominating the loan in foreign currencies instead of ISK was in line with the terms of the settlement agreement, which provided that Arion should pay interest and instalments in foreign currencies to the extent the bank was able to and that it was only allowed to pay in ISK in exceptional circumstances. Arion also notes that Article 4 of the settlement agreement provided that the borrower may, with the permission of the
 
