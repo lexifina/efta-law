@@ -62,7 +62,7 @@ The Norwegian Government, however, consistently replies that there are no system
 
 Although the Authority is occasionally informed that residence cards for TCN family members of returning Norwegian nationals are issued within longer time limits than the six month term foreseen in Article 10 of Directive 2004/38/EC, it does not have a reason to conclude that the non-compliance with the term is systemic rather than occasional and due to complexities in individual cases.
 
-The Authority was informed by email of 3 February 2017 (Doc No 839530) that in February 2015, the complainant’s husband was issued with a residence card.
+The Authority was informed by e-mail of 3 February 2017 (Doc No 839530) that in February 2015, the complainant’s husband was issued with a residence card.
 
 By letter of 1 March 2017 (Doc No 839532), the Internal Market Affairs Directorate informed the complainant of its intention to propose to the Authority that the case be closed. The complainant was invited to submit any observations on the Internal Market Affairs Directorate’s assessment of the complaint or to present any new information by 3 April 2017.
 
