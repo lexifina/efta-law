@@ -40,7 +40,7 @@ On 10 May 2016 (Doc. No. 803840), the Authority sent a request of information to
 
 On 7 July 2016, a meeting between the Authority and the complainant took place at the Authority’s premises, during which the complainant provided a presentation explaining its views on the legal issues of the case (Doc. No. 811915).
 
-By email of 16 August 2016 (Doc. No. 814840), the complainant informed the Authority that it had instituted proceedings against the award of a public contract. The complainant also announced to provide the Authority with the information it had requested at the meeting of 7 July 2016.
+By e-mail of 16 August 2016 (Doc. No. 814840), the complainant informed the Authority that it had instituted proceedings against the award of a public contract. The complainant also announced to provide the Authority with the information it had requested at the meeting of 7 July 2016.
 
 On 8 September 2016 (Doc. No. 77606), the Authority sent a request for information to Norway, to which the Norwegian Government replied by letter dated 10 October 2016 (Doc. No. 821847).
 
