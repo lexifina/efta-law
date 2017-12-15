@@ -20,7 +20,7 @@ Subject: Employee share option tax scheme
 
 (2) The Authority has based its decision on the following considerations.
 
-2 Procedure (3) The Norwegian authorities notified the measure by letter of 18 October 2017. The Norwegian authorities updated the notification on 4 December 2017. The Norwegian authorities provided further clarifications by email of 6 December 2017.
+2 Procedure (3) The Norwegian authorities notified the measure by letter of 18 October 2017. The Norwegian authorities updated the notification on 4 December 2017. The Norwegian authorities provided further clarifications by e-mail of 6 December 2017.
 
 3 Description of the measure
 
