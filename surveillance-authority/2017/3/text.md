@@ -1046,7 +1046,7 @@ The reference system is composed of a consistent set of rules that generally app
 
 134.
 
-In the case of taxes, the reference system is based on such elements as the tax base, the taxable persons, the taxable event and the tax rates. For example, a reference system could be identified with regard to the corporate income tax system (205), the VAT system (206), or the general system of taxation of insurance (207). The same applies to special-purpose (standalone) levies, such as levies on certain products or activities having a negative impact on the environment or health, which do not really form part of a wider taxation system. As a result, and subject to special cases illustrated in paragraphs 129 to 131 above, the reference system is, in principle, the levy itself (208).
+In the case of taxes, the reference system is based on such elements as the tax base, the taxable persons, the taxable event and the tax rates. For example, a reference system could be identified with regard to the corporate income tax system (205), the VAT system (206), or the general system of taxation of insurance (207). The same applies to special-purpose (stand-alone) levies, such as levies on certain products or activities having a negative impact on the environment or health, which do not really form part of a wider taxation system. As a result, and subject to special cases illustrated in paragraphs 129 to 131 above, the reference system is, in principle, the levy itself (208).
 
 5.2.3.2. Derogation from the system of reference
 
@@ -1324,7 +1324,7 @@ the fixed basis regime is justified by the concern to avoid disproportionate adm
 
 b)
 
-on average, the fixed basis regime does not have the effect of implying a lower tax burden for those undertakings as compared to other undertakings excluded from its scope and does not entail advantages for a subcategory of beneficiaries of the regime.
+on average, the fixed basis regime does not have the effect of implying a lower tax burden for those undertakings as compared to other undertakings excluded from its scope and does not entail advantages for a sub-category of beneficiaries of the regime.
 
 5.4.7. Anti-abuse rules
 
