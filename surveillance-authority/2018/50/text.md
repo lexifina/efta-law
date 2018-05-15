@@ -18,7 +18,7 @@ On 22 August 2017, the EFTA Surveillance Authority (“the Authority”) receive
 
 By a letter of 13 September 2017, the Authority asked the Norwegian Government to provide information concerning the procedure for handling requests for access to information.[3] Norway responded to this request for information by a letter dated 31 October 2017, in which it provided the information requested.[4]
 
-By an email of 15 January 2018, the complainant informed the Authority that, on , the Police District sent him some redacted documents in response to his request for access to information.[5]
+By an e-mail of 15 January 2018, the complainant informed the Authority that, on , the Police District sent him some redacted documents in response to his request for access to information.[5]
 
 As the entry into force of the Joint Committee Decision on Directive 2013/37 is pending fulfilment of constitutional requirements, the implementation and application of that Directive by Norway is not relevant in this case.
 
