@@ -44,7 +44,7 @@ for example - by a bankrupt party within the meaning of Chapter XX of Act No. 21
 
 The Authority therefore concluded in the reasoned opinion that Article 99(2)(n) of Act No. 161/2002 did not correctly implement the substantive elements of the exception in Article 30(1) of the Directive on the application of another law than that of the home State (lex loci concursus) of a financial credit institution. The Authority was further of the opinion that correct implementation of Article 30(1) was not secured by jurisprudence of the Icelandic Supreme Court.
 
-By letter dated 4 April 2018 (Doc No 907184), the Ministry informed the Authority that a bill had been submitted to the Parliament, amending the abovementioned provisions, which was approved during the first reading on 22 March 2018. By email dated 26 April 2018 (Doc No 914975), the Icelandic Government informed the Authority that the Act had been adopted, after further reading by the Parliament.
+By letter dated 4 April 2018 (Doc No 907184), the Ministry informed the Authority that a bill had been submitted to the Parliament, amending the abovementioned provisions, which was approved during the first reading on 22 March 2018. By e-mail dated 26 April 2018 (Doc No 914975), the Icelandic Government informed the Authority that the Act had been adopted, after further reading by the Parliament.
 
 At the package meeting in Iceland on 6 June 2018, the representatives of the Icelandic Government presented the content of the amending Act No. 34/2018 to the Authority’s representatives. In the opinion of the Authority, the Act remedies the above-described shortcomings under Act No. 161/2002 and adequately implements Articles 23, 25 and 30(1) of the Directive into national law.
 
