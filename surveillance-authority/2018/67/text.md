@@ -60,7 +60,7 @@ Recital 30 of Directive 2001/83/EC[5] provides:
 
 ―In this connection persons moving around within the Community have the right to carry a reasonable quantity of medicinal products lawfully obtained for their personal use. It must also be possible for a person established in one Member State to receive from another Member State a reasonable quantity of medicinal products intended for his personal use.‖
 
-Article 71(2) of Directive 2001/83/EC states that where Member States provide for the subcategory of medicinal products, subject to special medical prescription, they shall take account of the following factors:
+Article 71(2) of Directive 2001/83/EC states that where Member States provide for the sub-category of medicinal products, subject to special medical prescription, they shall take account of the following factors:
 
 ―— the medicinal product contains, in a non-exempt quantity, a substance classified as a narcotic or a psychotropic substance within the meaning of the international conventions in force, such as the United Nations Conventions of 1961 and 1971, or
 
