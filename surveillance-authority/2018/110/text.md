@@ -96,7 +96,7 @@ The Authority is thus of the view that the adopted amendments to the provisions 
 
 By letter of 21 November 2018,[19] the Directorate informed the complainant of its intention to propose to the Authority that the case be closed. The complainant was invited to submit any observations on the Directorate’s assessment or present any new information by 12 December 2018.
 
-The complainant replied by email of 22 November 2018,[20] stating that it fully accepted the result of the Authority’s proceedings and did not have any additional comments or observations.
+The complainant replied by e-mail of 22 November 2018,[20] stating that it fully accepted the result of the Authority’s proceedings and did not have any additional comments or observations.
 
 There are, therefore, no grounds for pursuing this case further.
 
