@@ -20,7 +20,7 @@ Summary (1) The EFTA Surveillance Authority (“the Authority”) wishes to info
 
 (2) The Authority has based its decision on the following considerations.
 
-Procedure (3) By letter dated 11 May 2017 ([2]), Nelfo, a trade organisation for electro, IT, ecom, system integrators and lift companies in Norway, submitted a complaint, alleging that the Municipality of Bergen has been granting unlawful state aid to BKK acting through different wholly owned subsidiaries, by way of different measures in relation to the streetlight infrastructure in Bergen.
+Procedure (3) By letter dated 11 May 2017 ([2]), Nelfo, a trade organisation for electro, IT, e-com, system integrators and lift companies in Norway, submitted a complaint, alleging that the Municipality of Bergen has been granting unlawful state aid to BKK acting through different wholly owned subsidiaries, by way of different measures in relation to the streetlight infrastructure in Bergen.
 
 (4) By letter dated 1 June 2017 ([3]), the Authority forwarded the complaint to the Norwegian authorities, and invited them to comment on it. By letters dated 27 June 2017 and 5 July 2017 ([4]), the Norwegian authorities responded.
 
