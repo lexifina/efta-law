@@ -432,7 +432,7 @@ In the event that the ownership composition changes, without Nordea’s prior wr
 
 “First, if individual aid awards are made without further implementing measures being adopted, the essential elements of the aid scheme in question must necessarily emerge from the provisions identified as the basis for the scheme.
 
-Secondly, where the national authorities apply that scheme, those authorities cannot have any margin of discretion as regards the determination of the essential elements of the aid in question and whether it should be awarded. For the existence of such implementing measures to be precluded, the national authorities’ power should be limited to the technical application of the provisions that allegedly constitute the scheme in question, if necessary after verifying that the applications meet the preconditions for benefiting from that scheme.
+Secondly, where the national authorities apply that scheme, those authorities cannot have any margin of discretion as regards the determination of the essential elements of the aid in question and whether it should be awarded. For the existence of such implementing measures to be precluded, the national authorities’ power should be limited to the technical application of the provisions that allegedly constitute the scheme in question, if necessary after verifying that the applications meet the pre-conditions for benefiting from that scheme.
 
 Thirdly, it follows from Article 1(d) of Regulation 2015/1589 that the acts on which the aid scheme is based must define the beneficiaries in a general and abstract manner, even if the aid granted to them remains indefinite.”
 
