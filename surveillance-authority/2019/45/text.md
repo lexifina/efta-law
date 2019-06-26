@@ -18,7 +18,7 @@ Whereas:
 
 On 23 September 2015, the EFTA Surveillance Authority (“the Authority”) received a complaint against the Norwegian Government. The complaint alleged that Norway was infringing the complainant’s right to free movement and family reunification under Directive 2004/38/EC, as her husband’s application for a residence card in Norway was rejected on the grounds that their marriage was considered to be a marriage of convenience.
 
-Following the receipt of the complaint, the Authority sent an email to the complainant on 22 December 2015, asking for a copy of the decision of the Directorate of Immigration rejecting her husband’s application for a residence card in order to be able to assess the case. This request was repeated in an email dated 8 March 2019. However, the Authority has not received any further information from the complainant on the relevant decision of the Directorate of Immigration.
+Following the receipt of the complaint, the Authority sent an e-mail to the complainant on 22 December 2015, asking for a copy of the decision of the Directorate of Immigration rejecting her husband’s application for a residence card in order to be able to assess the case. This request was repeated in an e-mail dated 8 March 2019. However, the Authority has not received any further information from the complainant on the relevant decision of the Directorate of Immigration.
 
 2 Assessment
 
