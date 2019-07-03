@@ -54,7 +54,7 @@ This proposal was preliminary discussed at the package meeting in Norway in Octo
 
 3 See the follow-up letter to the package meeting, Doc No 1039214.
 
-The proposed amendments to the Norwegian interest limitation rules were adopted by the Parliament on 20 December 2018, with a date for entry into force on 1 January 2019 [4]. By email of 21 December 2018 (Doc No 1045817), the Norwegian Government informed the Authority about the adoption of the amendments.
+The proposed amendments to the Norwegian interest limitation rules were adopted by the Parliament on 20 December 2018, with a date for entry into force on 1 January 2019 [4]. By e-mail of 21 December 2018 (Doc No 1045817), the Norwegian Government informed the Authority about the adoption of the amendments.
 
 3 Assessment
 
