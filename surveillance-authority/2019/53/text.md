@@ -34,7 +34,7 @@ After having examined the complaint in detail and taking into account the inform
 
 2 Correspondence
 
-The Authority’s Internal Market Affairs Directorate (“Directorate”) sent a request for information to the Norwegian Government by letter dated 16 January 2018 (Doc No 892738), to which the Norwegian Government replied by letter dated 19 February 2018 (Doc No 898511). The complainant subsequently submitted further information and arguments by emails dated 1 March 2018 (Doc No 900484) and 2 March 2018 (Doc No 900897).
+The Authority’s Internal Market Affairs Directorate (“Directorate”) sent a request for information to the Norwegian Government by letter dated 16 January 2018 (Doc No 892738), to which the Norwegian Government replied by letter dated 19 February 2018 (Doc No 898511). The complainant subsequently submitted further information and arguments by e-mails dated 1 March 2018 (Doc No 900484) and 2 March 2018 (Doc No 900897).
 
 By letter of 26 March 2018 (Doc No 904685), the Directorate informed the complainant of its intention to propose to the Authority that the case be closed. The complainant was invited to submit any observations on the Directorate’s assessment of the complaint or present any new information by 28 April 2018.
 
