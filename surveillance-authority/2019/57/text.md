@@ -96,7 +96,7 @@ externalities). Nationwide eHealth solutions can also, at least to some extent, 
 
 (24) Furthermore, health data is a valuable common good, decisive for governance and modern research, in addition to being particularly sensitive from a data protection point of view.
 
-(25) For those reasons, Norway’s central health administration decided that it needs to step in and take stronger control of the development and rollout of nationwide eHealth in Norway.
+(25) For those reasons, Norway’s central health administration decided that it needs to step in and take stronger control of the development and roll-out of nationwide eHealth in Norway.
 
 3.3.3 The current Norwegian providers of eHealth (26) Currently, there are two entities active in delivering eHealth to Norway nationwide: NHN and NDE.
 
@@ -296,7 +296,7 @@ This information is uploaded from the Norwegian Patient Register.
 
 (97) In addition to enabling the amendment of information, the SCR also provides an application programming interface (API) that enables the SCR to export data to EMR systems. Again, this requires that the EMR provider develop an integration solution.
 
-(98) NDE is today responsible for the SCR. That responsibility includes ownership, oversight, user support and further development. The solution was bought on the market following a public tender. NHN is responsible for SCR’s operation and a private operator operates a “read-only” copy as a backup.
+(98) NDE is today responsible for the SCR. That responsibility includes ownership, oversight, user support and further development. The solution was bought on the market following a public tender. NHN is responsible for SCR’s operation and a private operator operates a “read-only” copy as a back-up.
 
 (99) Aside from patients who can access their SCR, health care professionals working as GPs, in emergency care centres or in hospitals have access to the SCR. In the future, the Norwegian authorities will likely expand the SCR user base to municipal care services.
 
@@ -444,7 +444,7 @@ iv. The SCR was established on the basis of Section 13 of the Patients’ Medica
 
 what is strictly required by the legal provision if that is considered necessary to fulfil the state’s public duties. It is therefore not necessary to assess whether the State is obligated by law to provide each particular feature of the eHealth solutions and how those features correspond to specific legal obligations. What is important is the general objectives pursued through providing these eHealth solutions,[32] i.e. ensuring and facilitating the fulfilment of legal obligations.
 
-(133) To the extent that competition exists, it appears to be more of a complimentary nature, or a remnant from a time predating the rollout of the respective eHealth solution. Furthermore, the Norwegian authorities have confirmed that Norway does not intend to promote competition with its backbone eHealth solutions. Norway has not created a market for parallel backbone national eHealth solutions, but is taking and maintaining control of these solutions. There is, however, competition for the sub-contracts necessary for building this national infrastructure and, as previously noted, many of the technical solution or services relating to eHealth have been purchased from private providers following a public open tender procedure.
+(133) To the extent that competition exists, it appears to be more of a complimentary nature, or a remnant from a time predating the roll-out of the respective eHealth solution. Furthermore, the Norwegian authorities have confirmed that Norway does not intend to promote competition with its backbone eHealth solutions. Norway has not created a market for parallel backbone national eHealth solutions, but is taking and maintaining control of these solutions. There is, however, competition for the sub-contracts necessary for building this national infrastructure and, as previously noted, many of the technical solution or services relating to eHealth have been purchased from private providers following a public open tender procedure.
 
 (134) As concerns the operations of the various registers, described in Section 3.8. above, it follows from case law that the collection of data to be used for public purposes on the basis of a statutory obligation imposed on the undertakings concerned to disclose such data fall within the exercise of public powers and as a result such activity does not constitute economic activity.[33] The administrative health registers and the national health registers all contain sensitive personal and patient related data, the collection of which is used for public purposes and is regulated by law, for example by the Act on Health Registers and Treatment of Health Data. Consequently, the Authority considers that the operations of those registers do not constitute an economic activity.
 
