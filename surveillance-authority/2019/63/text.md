@@ -30,7 +30,7 @@ _______________________________________________________________________
 
 Rue Belliard 35, B-1040 Brussels, tel: (+32)(0)2 286 18 11, fax: (+32)(0)2 286 18 00, www.eftasurv.int
 
-The complainant informed the Authority by email dated 18 October 2016 (Doc No 822810), that a more thorough examination was being carried out after the complainant had appealed the first decision. By email dated 30 May 2017 (Doc No 858174), the complainant informed the Authority that the appeal had led to a positive outcome, and that the Norwegian Food Safety Authority had found him qualified to be registered as – what he describes as – “a Norwegian Veterinary Specialist”. In addition, he indicated that he considered that the case could be closed.
+The complainant informed the Authority by e-mail dated 18 October 2016 (Doc No 822810), that a more thorough examination was being carried out after the complainant had appealed the first decision. By e-mail dated 30 May 2017 (Doc No 858174), the complainant informed the Authority that the appeal had led to a positive outcome, and that the Norwegian Food Safety Authority had found him qualified to be registered as – what he describes as – “a Norwegian Veterinary Specialist”. In addition, he indicated that he considered that the case could be closed.
 
 Assessment
 
