@@ -60,7 +60,7 @@ On 15 November 2018 (Doc No 1038446), the Authority addressed a further request 
 
 The issue raised in the abovementioned requests for information was discussed at the package meeting of 4 June 2019 in Iceland [7]. The Icelandic Government undertook to organise a meeting with the IBA in order to discuss which steps have to be made in order to ensure equal treatment of third-country national family members of EEA nationals with regard to their participation in officially organised basketball matches in Iceland.
 
-By email of 19 August 2019 (Doc No 1084678), Iceland informed the Authority that, on 9 July 2019, the Icelandic Government held a meeting with the Chairman of the IBA to discuss the matter. The conclusion of the meeting was that the IBA has committed to ensure equal treatment of third-country national family members of EEA nationals through an interpretation and application of Article 18 (currently, Article 16) of the IBA Regulation. Consequently, the Icelandic Government considers that there is no need for an amendment to Article 18 (currently, Article 16) or other provisions of the IBA Regulation.
+By e-mail of 19 August 2019 (Doc No 1084678), Iceland informed the Authority that, on 9 July 2019, the Icelandic Government held a meeting with the Chairman of the IBA to discuss the matter. The conclusion of the meeting was that the IBA has committed to ensure equal treatment of third-country national family members of EEA nationals through an interpretation and application of Article 18 (currently, Article 16) of the IBA Regulation. Consequently, the Icelandic Government considers that there is no need for an amendment to Article 18 (currently, Article 16) or other provisions of the IBA Regulation.
 
 3 Assessment
 
@@ -80,7 +80,7 @@ However, according to information provided by the Icelandic Government, the IBA 
 
 By letter of 19 September 2019 (Doc No 1084967), the Internal Market Affairs Directorate of the Authority informed the complainant of its intention to propose to the Authority that the case be closed. The complainant was invited to submit any observations on the Internal Market Affairs Directorate’s assessment of the complaint or present any new information by 20 October 2019.
 
-By email of 30 September 2019 (Doc No 1089938), the complainant informed the Authority that he had no comments to that letter.
+By e-mail of 30 September 2019 (Doc No 1089938), the complainant informed the Authority that he had no comments to that letter.
 
 There are, therefore, no grounds for pursuing this case further.
 
