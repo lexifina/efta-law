@@ -22,7 +22,7 @@ The complaint further alleged that this infringes Regulation (EC) No 883/2004 of
 
 The complainants have been insured for a number of years by an insurance undertaking established in Austria. Repealing the previously possible exemption from mandatory health insurance in Liechtenstein in Article 11(2) second sentence of the KVG and Article 33 of the KVV without transitional measures
 
-1 Act of 24 November 1971 on Health Insurance (Gesetz vom 24. November 1971 über die Krankenversiche-rung (KVG)), LR 832.10, as last amended.
+1 Act of 24 November 1971 on Health Insurance (Gesetz vom 24. November 1971 über die Krankenversicherung (KVG)), LR 832.10, as last amended.
 
 2 Ordinance of 14 March 2000 on the Health Insurance Act (Verordnung vom 14. März 2000 zum Gesetz über die Krankenversicherung (KVV)), LR 832.101, as last amended.
 
