@@ -42,7 +42,7 @@ Rue Belliard 35, B-1040 Brussels, tel: +32 2 286 18 11, www.eftasurv.int on the 
 
 1.3 Request for information (4) On 20 October 2017, the Authority sent an information request to the Norwegian authorities ([9]). On 22 November 2017, the Norwegian authorities and the Authority held a videoconference to discuss the information request. By letter of 8 December 2017, the Norwegian authorities responded ([10]).
 
-1.4 Additional information from the second complainant (5) On 19 September 2017, the second complainant submitted additional information ([11]). On 6 November 2017, the second complainant submitted supplementary information ([12]). On 9 November 2017, the Authority informed the Norwegian authorities of additional information from one of the complainants ([13]). On 22 November and 13 December 2017, the Norwegian authorities and the Authority discussed the case in video-conferences. On 1 December 2017, the Norwegian authorities submitted further information to the Authority ([14]).
+1.4 Additional information from the second complainant (5) On 19 September 2017, the second complainant submitted additional information ([11]). On 6 November 2017, the second complainant submitted supplementary information ([12]). On 9 November 2017, the Authority informed the Norwegian authorities of additional information from one of the complainants ([13]). On 22 November and 13 December 2017, the Norwegian authorities and the Authority discussed the case in videoconferences. On 1 December 2017, the Norwegian authorities submitted further information to the Authority ([14]).
 
 (6) On 26 October 2018, the second complainant submitted further additional information ([15]).
 
