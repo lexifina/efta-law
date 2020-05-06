@@ -52,7 +52,7 @@ The case was discussed with the Norwegian Government at the package meeting of 2
 
 On 19 December 2017 (Doc No 857192), the Authority issued a reasoned opinion to Norway, in which it maintained its conclusions set out in the letter of formal notice. Namely, that by excluding non-resident pensioners from benefiting from the deductions and limitations available to Norwegian residents where, because of the modest amount of their pensions, they are not taxable in the EEA State of residence, Norway was in breach of Article 28 EEA.
 
-Norway replied to the reasoned opinion by email of 4 April 2018 (Doc No 906928), stating that it had been decided to establish a refund procedure, which was not likely to require changes in Norwegian law and which would be put in place by the end of 2018.
+Norway replied to the reasoned opinion by e-mail of 4 April 2018 (Doc No 906928), stating that it had been decided to establish a refund procedure, which was not likely to require changes in Norwegian law and which would be put in place by the end of 2018.
 
 3 See the follow-up letter to the package meeting, Doc No 726564.
 
@@ -64,7 +64,7 @@ Norway replied to the reasoned opinion by email of 4 April 2018 (Doc No 906928),
 
 At the package meeting on 25 and 26 October 2018 [7], the representatives of the Norwegian Government explained that, after further examination, it appeared that the implementation of the refund procedure required changes to national legislation. Therefore, the relevant proposal was being drafted and would be submitted to the Parliament in May 2019, as part of the Revised National Budget of 2019, with the planned entry into force on 1 July 2019. The proposal would include refunds for the income year 2018, as previously foreseen.
 
-By email of 22 August 2019 (Doc No 1084675), the Norwegian Government informed the Authority that the draft proposal was being finalised and would be introduced before the Parliament in autumn 2019.
+By e-mail of 22 August 2019 (Doc No 1084675), the Norwegian Government informed the Authority that the draft proposal was being finalised and would be introduced before the Parliament in autumn 2019.
 
 At the package meeting on 24 and 25 October 2019 [8], the representatives of the Norwegian Government informed the Authority that the proposal at issue was made part of the draft National Budget of 2020, which was published on 7 October 2019. The proposal would be adopted in 2019 and would come into force on 1 January 2020. The refund mechanism would include refunds for the tax year 2019.
 
@@ -94,9 +94,9 @@ paragraph of the Act. The deductions are calculated according to the ratio of in
 
 Taxpayers must document that the conditions for the reduction of the withholding tax are fulfilled.
 
-By email of 16 April 2020 (Doc No 1127638), the Authority asked the Norwegian Government to provide further clarifications concerning the scope of the provision in Section 17-10, first paragraph, letter b of the Tax Act.
+By e-mail of 16 April 2020 (Doc No 1127638), the Authority asked the Norwegian Government to provide further clarifications concerning the scope of the provision in Section 17-10, first paragraph, letter b of the Tax Act.
 
-By email of 21 April 2020 (Doc No 1128953), the Norwegian Government specified that the above provision would cover, among others, Norwegian nationals who are in a situation similar to that assessed in the judgment Commission v Estonia [10] and EEA nationals who have earned their right to a Norwegian pension while working and residing in Norway. Both these situations fulfil the requirement that the pension must be earned by using one’s right of the free movement of workers. Although in principle covered by Section 17-10, first paragraph, letter b of the Tax Act, whether the taxpayer can rely on that reduction will be dependent on the other requirements of Section 17-10, first paragraph of the Tax Act being fulfilled: the taxpayer must be resident in an EEA country other than Norway and not have been able to take advantage of his home country’s rules on personal deductions for tax purposes.
+By e-mail of 21 April 2020 (Doc No 1128953), the Norwegian Government specified that the above provision would cover, among others, Norwegian nationals who are in a situation similar to that assessed in the judgment Commission v Estonia [10] and EEA nationals who have earned their right to a Norwegian pension while working and residing in Norway. Both these situations fulfil the requirement that the pension must be earned by using one’s right of the free movement of workers. Although in principle covered by Section 17-10, first paragraph, letter b of the Tax Act, whether the taxpayer can rely on that reduction will be dependent on the other requirements of Section 17-10, first paragraph of the Tax Act being fulfilled: the taxpayer must be resident in an EEA country other than Norway and not have been able to take advantage of his home country’s rules on personal deductions for tax purposes.
 
 Following receipt of the information referred to above it appears that the provision in question, i. e. Section 17-10 of the Tax Act, has remedied the breach of Article 28 EEA referred to in the Authority’s letter of formal notice and reasoned opinion.
 
