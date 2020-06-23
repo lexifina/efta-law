@@ -68,7 +68,7 @@ Rue Belliard 35, B-1040 Brussels, tel: +32 2 286 18 11, www.eftasurv.int
 
 2. The beneficiaries will have to deduct payments under schemes and measures that do not constitute state aid within the meaning of Article 61(1) of the EEA Agreement, but are schemes and measures that reduce the costs of the beneficiaries. These are:
 
-i. aid received under the grant scheme for self-employed persons;[8] ii. reductions in variable expenses because of reduced demand; iii. deductions for savings from temporary lay-offs;
+i. aid received under the grant scheme for self-employed persons;[8] ii. reductions in variable expenses because of reduced demand; iii. deductions for savings from temporary layoffs;
 
 iv. deductions for savings because of temporary reversal of deficits.
 
