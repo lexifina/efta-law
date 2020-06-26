@@ -74,7 +74,7 @@ De schuldsaneringsregeling natuurlijke personen” [5].
 
 Therefore, it seemed that the procedure referred to in the complaint was not classified in the Netherlands as insolvency proceedings. The Authority’s Internal Market Affairs Directorate accordingly, provisionally, concluded that this procedure could not be considered to have the same substantive elements as the insolvency proceedings referred to in Article 31 first paragraph fifth point of the ITA (namely bankruptcy or composition with creditors).
 
-By email of 17 January 2019 (Doc No 1047435), the Authority invited the complainant to provide additional information concerning the exact nature of the proceedings referred to in the complaint. However, the complainant has not replied to this request.
+By e-mail of 17 January 2019 (Doc No 1047435), the Authority invited the complainant to provide additional information concerning the exact nature of the proceedings referred to in the complaint. However, the complainant has not replied to this request.
 
 3.3 Conclusion concerning the existence of the restriction
 
