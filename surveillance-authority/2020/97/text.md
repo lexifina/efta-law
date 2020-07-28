@@ -78,7 +78,7 @@ The map over the green areas is updated at least every 14 days, meaning it may b
 
 (16) Norwegian airports can be divided in two groups: (a) the network of 42 airports owned by Avinor, and (b) other airports, typically operated by undertakings owned mainly by municipalities and/or counties.
 
-(17) Avinor operates 41 of its 42 airports, with Haugesund Airport operated by LUD. Therefore, Haugesund Airport is the only one of Avinor’s airports that is operated by a concessionaire with separate operating licenses and certificates from the Norwegian Civil Aviation Authority (Luftfartstilsynet). The airport is financially standalone and it is not part of the internal subsidy arrangements in the Avinor network.
+(17) Avinor operates 41 of its 42 airports, with Haugesund Airport operated by LUD. Therefore, Haugesund Airport is the only one of Avinor’s airports that is operated by a concessionaire with separate operating licenses and certificates from the Norwegian Civil Aviation Authority (Luftfartstilsynet). The airport is financially stand-alone and it is not part of the internal subsidy arrangements in the Avinor network.
 
 (18) Furthermore, since LUD only started operating the airport in May 2019 it has been running a negative balance, and is therefore unable to obtain grants under the COVID-19 grant scheme for undertakings suffering a substantial loss of turnover[13] (“the general compensation scheme”).
 
