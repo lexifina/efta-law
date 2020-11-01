@@ -44,7 +44,7 @@ in Anerkennung der Bedeutung von guter Unternehmensführung und verantwortungsvo
 
 überzeugt, dass dieses Abkommen die Wettbewerbsfähigkeit ihrer Unternehmen auf den Weltmärkten verbessern und Bedingungen schaffen wird, die für die Wirtschafts-, Handels- und Investitionsbeziehungen zwischen den Vertragsparteien förderlich sind;
 
-haben zur Erreichung dieser Ziele folgendes umfassendes Wirtschafts-partnerschaftsabkommen (nachfolgend als dieses "Abkommen" bezeichnet) abgeschlossen:
+haben zur Erreichung dieser Ziele folgendes umfassendes Wirtschaftspartnerschaftsabkommen (nachfolgend als dieses "Abkommen" bezeichnet) abgeschlossen:
 
 Kapitel 1
 
