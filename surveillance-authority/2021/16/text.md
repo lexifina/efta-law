@@ -30,7 +30,7 @@ Subject: COVID-19 NOR – amendments to the Grant scheme for undertakings suffer
 
 1 Reference is made to Article 4(3) of the Part II of Protocol 3 to the Agreement between the EFTA States on the Establishment of a Surveillance Authority and a Court of Justice.
 
-2 Document Nos 1186662 and 1186664. The Norwegian authorities provided clarifications by email of 10 March 2021 (Document No 1186661).
+2 Document Nos 1186662 and 1186664. The Norwegian authorities provided clarifications by e-mail of 10 March 2021 (Document No 1186661).
 
 3 Due to a clerical error, Decision 164/20/COL refers to this decision as concerning the third amendment of the scheme. Decision 164/20/COL was, however, the third decision concerning the scheme, and thus related to the second amendment.
 
