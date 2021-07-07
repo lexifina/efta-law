@@ -22,7 +22,7 @@ Subject: Tax incentives in favour of emission friendly vehicles until the end of
 
 3 Description of the measures
 
-3.1 Background 3.1.1 Introduction (3) The term EFVs comprises zero or low emission vehicles falling under the scope of the measures. Specifically, the term comprises several vehicle categories, namely vehicles powered by electricity, hydrogen or methane/methanol, including buses and motorbikes, plug-in hybrid electric vehicles, bicycles, electric bicycles and light electric motorbikes. The definition of each subcategory is based on the definitions laid out in the relevant sector-specific legislation in Iceland, namely the Road Traffic Act No 77/2019[3] (“the Road Traffic Act”), and relevant identification numbers in the customs tariff.
+3.1 Background 3.1.1 Introduction (3) The term EFVs comprises zero or low emission vehicles falling under the scope of the measures. Specifically, the term comprises several vehicle categories, namely vehicles powered by electricity, hydrogen or methane/methanol, including buses and motorbikes, plug-in hybrid electric vehicles, bicycles, electric bicycles and light electric motorbikes. The definition of each sub-category is based on the definitions laid out in the relevant sector-specific legislation in Iceland, namely the Road Traffic Act No 77/2019[3] (“the Road Traffic Act”), and relevant identification numbers in the customs tariff.
 
 (4) The measures consist of the following tax incentives for EFVs:
 
