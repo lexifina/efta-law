@@ -44,7 +44,7 @@ On 2 July 2021, the complainant withdrew its complaint concerning alleged unlawf
 
 On 2 July 2021, the complainant sent additional information sustaining the complaint concerning the alleged discriminatory tariffs (Doc No 1231737). By this letter, the complainant asked the Authority to take a position on future tariffs that may be adopted in Norway and to take into account that the regional grid operators MIP Industrinett AS and Linea AS applied the 2015 Statnett tariff model.
 
-By letter of 12 October 2021, the Authority’s IMA informed the complainant of its intention to propose to the Authority that the case should be closed (Doc No 1229727). The complainant was invited to submit any observations on the proposed closure and to present any new information by 12 November 2021. A meeting was held with the complainant on 4 November 2021. By emails of 5 November 2021, the complainant was granted an extension to submit its observations or present new information by 6 December 2021 (Doc No 1245859).
+By letter of 12 October 2021, the Authority’s IMA informed the complainant of its intention to propose to the Authority that the case should be closed (Doc No 1229727). The complainant was invited to submit any observations on the proposed closure and to present any new information by 12 November 2021. A meeting was held with the complainant on 4 November 2021. By e-mails of 5 November 2021, the complainant was granted an extension to submit its observations or present new information by 6 December 2021 (Doc No 1245859).
 
 By letter of 6 December 2021 (Doc No 1254185), the complainant replied to IMA’s letter.
 
