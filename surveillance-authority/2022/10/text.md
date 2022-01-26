@@ -660,25 +660,25 @@ Other ferro-manganese containing by weight less or equal than 2 % carbon
 
 24.10
 
-Ferrosilicon
+Ferro-silicon
 
 8,54
 
 MWh/t product
 
-Ferrosilicon, containing by weight > 55 % of silicon
+Ferro-silicon, containing by weight > 55 % of silicon
 
 1,09
 
-Ferrosilicon, containing by weight > 55 % of silicon
+Ferro-silicon, containing by weight > 55 % of silicon
 
 24.10.12.35
 
-Ferrosilicon, containing by weight > 55 % of silicon
+Ferro-silicon, containing by weight > 55 % of silicon
 
 24.10
 
-Ferrosilicon
+Ferro-silicon
 
 Fall back approach
 
@@ -686,7 +686,7 @@ Fall back approach
 
 24.10.12.36
 
-Ferrosilicon, containing by weight <= 55 % silicon and >= 4 % but <= 10 % of magnesium
+Ferro-silicon, containing by weight <= 55 % silicon and >= 4 % but <= 10 % of magnesium
 
 24.10
 
@@ -738,7 +738,7 @@ Unwrought non-alloy aluminium
 
 Unwrought non-alloy aluminium from electrolysis
 
-Unwrought non-alloy aluminium from electrolysis including production control units, auxiliary processes and cast house. Also include anode plant (pre-bake). In case anodes are provided from a standalone plant in EU, this plant should not be compensated. For anode produced outside EU, a correction may be applied
+Unwrought non-alloy aluminium from electrolysis including production control units, auxiliary processes and cast house. Also include anode plant (pre-bake). In case anodes are provided from a stand-alone plant in EU, this plant should not be compensated. For anode produced outside EU, a correction may be applied
 
 24.42.11.30
 
