@@ -86,7 +86,7 @@ Avenue des Arts 19H, B-1000 Brussels, tel: +32 2 286 18 11, www.eftasurv.int dur
 
 According to the Norwegian authorities, as a result, undertakings in these industries are at risk of laying off their employees.
 
-(6) The Norwegian authorities consider that lay-offs, due to temporary public containment measure, increase the risk of long-term job losses that could result in a long-lasting damage to the Norwegian economy.
+(6) The Norwegian authorities consider that layoffs, due to temporary public containment measure, increase the risk of long-term job losses that could result in a long-lasting damage to the Norwegian economy.
 
 3.2 Objective (7) The objective of the measure is to avoid that undertakings particularly affected by the new containment measures have to lay off employees.
 
@@ -194,7 +194,7 @@ This is in line with the requirement to interpret exceptions, such as Article 61
 
 (43) In order to ensure uniform application of the state aid rules throughout the European Economic Area, in line with the objective of homogeneity established in Article 1 of the EEA Agreement, ESA applies the compatibility conditions set out in the Temporary Framework to state aid granted by the EEA EFTA States under Article 61(3)(b) in the context of the COVID-19 outbreak.
 
-7.2 Aid in form of wage subsidies for employees to avoid lay-offs during the COVID-19 outbreak (44) The measure is one of a series of measures conceived at national level by the Norwegian authorities to remedy a serious disturbance in their economy. The importance of the measure, in order to preserve employment and economic continuity, is widely accepted, and it can be reasonably anticipated to produce the desired effects and contribute to the overall recovery of the Norwegian economy. Furthermore, the measure has been designed to meet the requirements of a specific category of aid (“Aid in the form of wage subsidies for employees to avoid lay-offs during the COVID-19 outbreak”), described in Section 3.10 of the Temporary Framework.
+7.2 Aid in form of wage subsidies for employees to avoid layoffs during the COVID-19 outbreak (44) The measure is one of a series of measures conceived at national level by the Norwegian authorities to remedy a serious disturbance in their economy. The importance of the measure, in order to preserve employment and economic continuity, is widely accepted, and it can be reasonably anticipated to produce the desired effects and contribute to the overall recovery of the Norwegian economy. Furthermore, the measure has been designed to meet the requirements of a specific category of aid (“Aid in the form of wage subsidies for employees to avoid layoffs during the COVID-19 outbreak”), described in Section 3.10 of the Temporary Framework.
 
 (45) Under the current circumstances, temporary amounts of aid contributing to the wage costs of undertakings, which, due to the COVID-19 outbreak, would otherwise lay off personnel can be an appropriate, necessary and targeted solution.
 
@@ -202,7 +202,7 @@ This is in line with the requirement to interpret exceptions, such as Article 61
 
  There is a risk of undertakings laying off employees due to decline in turnover resulting from the new containment measures (see paragraph (5)).
 
-By partially compensating for the cost of employing eligible employees who are redundant because of the new containment measure (see paragraph (16) and (18) above), the aid granted under the measure is aimed at avoiding lay-offs during the COVID-19 outbreak (see also paragraph (7) above). The measure therefore complies with point 43(a) of the Temporary Framework.
+By partially compensating for the cost of employing eligible employees who are redundant because of the new containment measure (see paragraph (16) and (18) above), the aid granted under the measure is aimed at avoiding layoffs during the COVID-19 outbreak (see also paragraph (7) above). The measure therefore complies with point 43(a) of the Temporary Framework.
 
 7 Communication from the Commission – Temporary framework for State aid measures to support the economy in the current COVID-19 outbreak of 19 March 2020, OJ C 91, 20.3.2020, p. 1, amended six times, (i) on 3.4.2020, OJ C 112, 4.4.2020, p. 1, (ii) on 8.5.2020, OJ C 164, 13.5.2020, p. 3, (iii) on 29.6.2020, OJ C 218, 2.7.2020, p. 3, (iv) on 13.10.2020, OJ C 340, 13.10.2020, p. 1, (v) on 28.01.2021, OJ C 34, 01.02.2021, p 6. and (vi) on 18.11. 2021, OJ C 473, 24.11.2021, p. 1.
 
