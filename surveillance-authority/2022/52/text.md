@@ -40,7 +40,7 @@ Avenue des Arts 19H, B-1000 Brussels, tel: +32 2 286 18 11, www.eftasurv.int
 
 (8) In this regard, the Norwegian authorities also highlight that social media, search engines and streaming services are owned mainly by large multinational corporations with limited investments in new editorial and original news and current affairs content. According to the Norwegian Media Diversity Commission, “social media, search engines and aggregators have become the most important arenas for communication in many groups, especially for younger users, and has thus become increasingly important as sources of news”.[3]
 
-(9) Journalistic content is to a large extent shared, linked, reworked and republished by others. The Norwegian authorities consider that this may lead to suboptimal investments in editorial content.
+(9) Journalistic content is to a large extent shared, linked, reworked and republished by others. The Norwegian authorities consider that this may lead to sub-optimal investments in editorial content.
 
 (10) With the measure, the Norwegian authorities aim to enhance media companies’ ability to produce, develop and disseminate electronic news content and to incentivise well-established media undertakings to further increase their contribution to quality journalism.
 
