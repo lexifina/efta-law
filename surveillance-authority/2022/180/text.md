@@ -828,7 +828,7 @@ Qatar,[27] with a capacity to make 17,400 bpd[28] of diesel. This SynCOR Ammonia
 
 • Modularisation of the clean ammonia process to minimise the impact on the local site during the plant development phase;
 
-• Ammonia engine to allow backup power to be provided from a clean source of energy;
+• Ammonia engine to allow back-up power to be provided from a clean source of energy;
 
 (129) These technologies, central to the achievement of the objectives of the Barents Blue project, will be developed as part of the Barents Blue project as detailed in the table below.
 
@@ -1064,7 +1064,7 @@ TiO[2] slag and high purity iron Table 5: Work packages of the Tizir project.
 
 (177) The Norwegian authorities note that only WP2 and WP3 are being supported under Hy2Use. The possible future full-scale implementation (WP4) will not be aided as part of Hy2Use.
 
-(178) The objective of WP2 and WP3 is to verify that the […] process can be used as an alternative process for pre-reducing ilmenite by using hydrogen. The planned R&D&I project has two phases. The first phase involves implementing a pilot installation in […] (WP2). The […] pilot will be a standalone installation under simulated industrial conditions. The second phase (WP3) involves the building of a system prototype demonstration in an operational environment i.e. an upscaled pilot, scale of 1/100, at Tizir’s plant in Tyssedal (“demonstration plant”). The demonstration plant will be integrated with continuous delivery of hydrogen from a third party supplier to verify real industrial operations. If successful, an investment decision to implement the process at full scale can be taken (WP4).
+(178) The objective of WP2 and WP3 is to verify that the […] process can be used as an alternative process for pre-reducing ilmenite by using hydrogen. The planned R&D&I project has two phases. The first phase involves implementing a pilot installation in […] (WP2). The […] pilot will be a stand-alone installation under simulated industrial conditions. The second phase (WP3) involves the building of a system prototype demonstration in an operational environment i.e. an upscaled pilot, scale of 1/100, at Tizir’s plant in Tyssedal (“demonstration plant”). The demonstration plant will be integrated with continuous delivery of hydrogen from a third party supplier to verify real industrial operations. If successful, an investment decision to implement the process at full scale can be taken (WP4).
 
 (179) The most important milestones of the Tizir project are detailed in the table below:
 
