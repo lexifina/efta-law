@@ -156,7 +156,7 @@ governed through a parliamentary system. While the City Council[35] is the highe
 
 (34) The objective is to allow the persons qualifying for the measure to build up equity through payments and price increase, which in the longer term should allow them to enter the housing market. The measure therefore aims at countering the challenges described in Section 3.1.2.1 and mitigate the consequences described in Section 3.1.4.
 
-(35) In order to attain these goals, the measure offers the possibility of buying housing through a sales price lower than the market price, either as a standalone alternative, or in combination with alternative purchase arrangements that are described in further detail in Section 3.4 below.
+(35) In order to attain these goals, the measure offers the possibility of buying housing through a sales price lower than the market price, either as a stand-alone alternative, or in combination with alternative purchase arrangements that are described in further detail in Section 3.4 below.
 
 3.3 The beneficiaries (36) The measure is administered by the Agency, as further described below in Section 3.7. The measure is operated without a profit objective and the Agency is only intended to be a vehicle for granting benefits to the intended beneficiaries of the measure, which are described in Section 3.6 below.[39] Nevertheless, the Agency will be the undertaking receiving the State resources, cf. Section 4 below.
 
