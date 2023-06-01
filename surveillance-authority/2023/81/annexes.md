@@ -884,7 +884,7 @@ Belgium
 
 Telephone: +32 2 286 18 11
 
-Email: registry@eftasurv.int
+E-mail: registry@eftasurv.int
 
 (128)
 
