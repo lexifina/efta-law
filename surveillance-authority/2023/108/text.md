@@ -186,7 +186,7 @@ Final Score 4.70 5.40 4.13
 
 (50) Moreover, the Norwegian authorities have submitted that the applicants must provide information about any other public funding they have received prior to applying for aid under the measure for the same eligible costs. This would be taken account of in the assessment of the project’s cost effectiveness.
 
-(51) The Norwegian authorities have confirmed that if the project receives any other public funding following an award under the measure, which would be taken account of through reductions in the pay-outs of aid under the measure.
+(51) The Norwegian authorities have confirmed that if the project receives any other public funding following an award under the measure, which would be taken account of through reductions in the payouts of aid under the measure.
 
 (52) All grants above EUR 100 000 will be published in the national State aid register.[16]
 
