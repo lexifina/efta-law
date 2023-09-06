@@ -44,7 +44,7 @@ The case was discussed by the Directorate and the Norwegian Government at the pa
 
 By letter of 11 November 2021, the Norwegian Government replied to the Directorate’s request for information (Document No 1247728).
 
-By email of 17 November 2021, the Norwegian Government informed the Directorate that it had established in 2019 an expert group to give advice on how to reduce the amounts of hazardous waste for disposal, and to find a solution to ensure sufficient treatment capacity in the future (Document No 1254208). The Norwegian Government included a link to the website containing information on this expert group,[7] and enclosed the expert group’s final report.[8]
+By e-mail of 17 November 2021, the Norwegian Government informed the Directorate that it had established in 2019 an expert group to give advice on how to reduce the amounts of hazardous waste for disposal, and to find a solution to ensure sufficient treatment capacity in the future (Document No 1254208). The Norwegian Government included a link to the website containing information on this expert group,[7] and enclosed the expert group’s final report.[8]
 
 By letter of 17 May 2023, the Directorate informed the complainant of its intention to propose to the Authority that the case be closed (Document No 1300486). The complainant was invited to submit observations on the Directorate’s assessment of the
 
