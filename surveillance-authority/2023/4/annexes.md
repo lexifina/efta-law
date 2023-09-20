@@ -1236,7 +1236,7 @@ The Commission will balance the positive effects of the planned aid on the suppo
 
 171.
 
-First, the Commission will assess the positive effects of the aid on the supported economic activities, including its contribution to digital policy objectives. The Member State must demonstrate, based on a counterfactual analysis, that the measure has positive effects compared to what would have happened without the aid. As indicated in Section 5.2.1, positive effects may include achieving the objectives of the State intervention, such as the rollout of a new network on the market delivering additional capacity and speed as well as lower prices and better choice for end users, and higher quality and innovation. This would also result in more access for end users to online resources and it is likely to stimulate an increase in demand. As a result, this may also contribute to the completion of the Digital Single Market and bring benefits to the Union economy as a whole.
+First, the Commission will assess the positive effects of the aid on the supported economic activities, including its contribution to digital policy objectives. The Member State must demonstrate, based on a counterfactual analysis, that the measure has positive effects compared to what would have happened without the aid. As indicated in Section 5.2.1, positive effects may include achieving the objectives of the State intervention, such as the roll-out of a new network on the market delivering additional capacity and speed as well as lower prices and better choice for end users, and higher quality and innovation. This would also result in more access for end users to online resources and it is likely to stimulate an increase in demand. As a result, this may also contribute to the completion of the Digital Single Market and bring benefits to the Union economy as a whole.
 
 172.
 
@@ -1542,7 +1542,7 @@ Member States should give their explicit unconditional agreement to the appropri
 
 (27) All mobile broadband systems (2G, 3G, 4G and 5G) are based on the International Telecommunication Union’s International Mobile Telecommunication (IMT) standards. IMT standards are specifications and requirements for high-speed mobile broadband service based on the technological progress in the relevant time frame. Mobile networks incorporate progressively the features and capabilities of new standards. In addition, the amount and type of spectrum used, with different propagation characteristics, have an important impact on the quality of service delivered. For instance, among the three pioneer bands identified for 5G services, it is currently estimated that the 700 MHz frequency band is more suitable for wide area and indoor coverage; 3.6 GHz (3.4-3.8 GHz) is characterised by high capacity but lower coverage than the 700 MHz band; the 26 GHz (24.25-27.5 GHz) is likely to be used to deploy hot-spots in small areas with very high demand (for example transport hubs, entertainment venues, industrial or retail sites or along major roads and railway tracks in rural areas) and will not be used to create wide area coverage. New mobile generations may also use frequency bands initially used by previous generations.
 
-(28) Subsequent versions of 2G (so called 2G enhanced or 2.xG) were superior to 2G itself. Incremental upgrades over 3G (3.xG versions) had better performances compared to 3G. Also for 4G, the 4.5G cellular communication system is better than 4G in several aspects. 4.5G is the outcome of the evolution of LTE whose legacy is LTE-Advanced. The initial rollout of 5G network will likely focus on enhanced mobile broadband services (one of the sets of use cases defined for 5G). 5G standalone networks are expected to provide significant improvements in speed and latency while supporting a greater density of connected devices compared to previous generations and make available new features such as network slicing that in turn will enables new sets of use cases for 5G.
+(28) Subsequent versions of 2G (so called 2G enhanced or 2.xG) were superior to 2G itself. Incremental upgrades over 3G (3.xG versions) had better performances compared to 3G. Also for 4G, the 4.5G cellular communication system is better than 4G in several aspects. 4.5G is the outcome of the evolution of LTE whose legacy is LTE-Advanced. The initial roll-out of 5G network will likely focus on enhanced mobile broadband services (one of the sets of use cases defined for 5G). 5G standalone networks are expected to provide significant improvements in speed and latency while supporting a greater density of connected devices compared to previous generations and make available new features such as network slicing that in turn will enables new sets of use cases for 5G.
 
 (29) 5G non-standalone networks may use new equipment and 5G frequencies to deliver better quality of service but may still use 4G network elements.
 
@@ -1602,7 +1602,7 @@ Member States should give their explicit unconditional agreement to the appropri
 
 (57) For instance, Article 109 of Directive (EU) 2018/1972 provides for the obligation of electronic communications operators to make caller location information available as soon as the call reaches the authority handling the emergency call. It is also mandatory to make network-based and the more accurate handset-derived location information available to the most appropriate public safety answering point.
 
-(58) See, for instance, Commission Decision C(2020) 8939 final of 16 December 2020, case SA.54684 – Germany – High-capacity mobile infrastructure rollout in Brandenburg (OJ C 60, 19.2.2021, p. 2); and Commission Decision C(2021) 1532 final of 10 March 2021, case SA.56426 – Germany – High-performance mobile infrastructure rollout in Lower Saxony (OJ C 144, 23.4.2021, p. 2); Commission Decision C(2021) 3565 final of 25 May 2021, case SA.59574 – Germany – Deployment of high-performance mobile infrastructure in Germany (OJ C 410, 8.10.2021, p. 1).
+(58) See, for instance, Commission Decision C(2020) 8939 final of 16 December 2020, case SA.54684 – Germany – High-capacity mobile infrastructure roll-out in Brandenburg (OJ C 60, 19.2.2021, p. 2); and Commission Decision C(2021) 1532 final of 10 March 2021, case SA.56426 – Germany – High-performance mobile infrastructure roll-out in Lower Saxony (OJ C 144, 23.4.2021, p. 2); Commission Decision C(2021) 3565 final of 25 May 2021, case SA.59574 – Germany – Deployment of high-performance mobile infrastructure in Germany (OJ C 410, 8.10.2021, p. 1).
 
 (59) This may be the case where the architecture of the existing backhaul network is not in line with backhaul users’ needs in terms of capacity or dimensioning.
 
@@ -1642,7 +1642,7 @@ Member States should give their explicit unconditional agreement to the appropri
 
 (77) See also footnote 27.
 
-(78) See, for instance, Commission Decision C(2020) 8939 final of 16 December 2020, case SA.54684 – Germany – High-capacity mobile infrastructure rollout in Brandenburg (OJ C 60, 19.2.2021, p. 2).
+(78) See, for instance, Commission Decision C(2020) 8939 final of 16 December 2020, case SA.54684 – Germany – High-capacity mobile infrastructure roll-out in Brandenburg (OJ C 60, 19.2.2021, p. 2).
 
 (79) Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014 on public procurement and repealing Directive 2004/18/EC (OJ L 94, 28.3.2014, p. 65), and Directive 2014/23/EU of the European Parliament and of the Council of 26 February 2014 on the award of concession contracts (OJ L 94, 28.3.2014, p. 1).
 
@@ -2204,7 +2204,7 @@ Direct investment model: Member States build a fixed or mobile network and opera
 
 4.
 
-Concessionaire model: Member States finance the rollout of a fixed or mobile broadband network, that remains in public ownership, whereas its operation is offered through a competitive selection procedure to an electronic communication provider to manage and commercially exploit it. The network may be run by a broadband network operator to provide only wholesale services or, alternatively, to provide both wholesale and retails services.
+Concessionaire model: Member States finance the roll-out of a fixed or mobile broadband network, that remains in public ownership, whereas its operation is offered through a competitive selection procedure to an electronic communication provider to manage and commercially exploit it. The network may be run by a broadband network operator to provide only wholesale services or, alternatively, to provide both wholesale and retails services.
 
 (1) ‘Gap funding’ generally refers to the difference between investment costs and expected profits.
 
