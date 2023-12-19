@@ -516,7 +516,7 @@ Figure 5 – Illustration of calculations against the cap on payments from the S
 
 105 Notification, p. 31.
 
-4.6.2 The competitive procedure 4.6.2.1 The pre-qualification phase (96) As was identified in Section 4.5 above, the competitive procedure used to determine the beneficiary and aid amount will consist of two phases. The first phase is the pre-qualification phase. In this phase, interested parties must qualify to participate in the competition. The second phase is the competition phase, wherein the prequalified parties submit their bids.
+4.6.2 The competitive procedure 4.6.2.1 The pre-qualification phase (96) As was identified in Section 4.5 above, the competitive procedure used to determine the beneficiary and aid amount will consist of two phases. The first phase is the pre-qualification phase. In this phase, interested parties must qualify to participate in the competition. The second phase is the competition phase, wherein the pre-qualified parties submit their bids.
 
 (97) The Norwegian authorities first published a proposal for pre-qualification criteria on 6 December 2022. The deadline to provide comments to this public consultation was set to four weeks. A total of 130 responses were received. According to the Norwegian authorities, these were generally positive.[106]
 
@@ -610,7 +610,7 @@ budget which is non-negotiable. Therefore, according to the terms of the measure
 
 4.13 Prohibition on aid to undertakings in difficulty (116) The Norwegian authorities have committed to respecting the condition in CEEAG point 14 that aid cannot be awarded to undertakings in difficulty, as defined in the Guidelines on State aid for rescuing and restructuring non-financial undertakings in difficulty.[124] To this end, the bidders will be required to declare, before the auction described in Section 4.6.2.2 above, that they are not in difficulty within the meaning of these guidelines.[125]
 
-4.14 Prohibition on aid to undertakings subject to an outstanding recovery order (117) The Norwegian authorities have committed to ensuring that no aid will be granted to undertakings subject to an order to recover incompatible State aid, issued by ESA or the European Commission, which has yet to be effectively implemented. This will be ensured by requiring the prequalified applicants to declare, before the auction described in Section 4.6.2.2 above, that they have rescinded any advantage encompassed by such a recovery order.[126]
+4.14 Prohibition on aid to undertakings subject to an outstanding recovery order (117) The Norwegian authorities have committed to ensuring that no aid will be granted to undertakings subject to an order to recover incompatible State aid, issued by ESA or the European Commission, which has yet to be effectively implemented. This will be ensured by requiring the pre-qualified applicants to declare, before the auction described in Section 4.6.2.2 above, that they have rescinded any advantage encompassed by such a recovery order.[126]
 
 4.15 Prohibition on cumulation (118) The Norwegian authorities do not foresee that State aid under the measure can be combined with other State aid granted in support of the same eligible costs. Equally, the Norwegian authorities do not foresee that the aid under the measure can be combined with other centrally managed Union funding granted in support of the same eligible costs.[127]
 
