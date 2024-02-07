@@ -58,7 +58,7 @@ For information purposes only, the Authority’s Decision is accompanied by a te
 
 (7) By letter dated 24 November 2022, which was received and registered by the Authority on 28 November 2022 (Documents No. 1332074, 1332077, 1332078 and 1332079),[7] NVE-RME requested the Authority to decide on the Proposal in
 
-7 Document No. 1332077 was similar to Document No. 1332078. NVE-RME sent the correct document to the Authority on 12 September 2023 by email (Documents No. 1397298 and 1397297). accordance with point 47 of Annex IV of the EEA Agreement, in particular the adaptations set out in paragraph (d) thereof for the application of Article 8(1)(b) of the ACER Regulation, as incorporated into the EEA Agreement by Decision of the EEA Joint Committee No. 93/2017, and Article 9(11) of the CACM Regulation, as incorporated into the EEA Agreement by Decision of the EEA Joint Committee No.
+7 Document No. 1332077 was similar to Document No. 1332078. NVE-RME sent the correct document to the Authority on 12 September 2023 by e-mail (Documents No. 1397298 and 1397297). accordance with point 47 of Annex IV of the EEA Agreement, in particular the adaptations set out in paragraph (d) thereof for the application of Article 8(1)(b) of the ACER Regulation, as incorporated into the EEA Agreement by Decision of the EEA Joint Committee No. 93/2017, and Article 9(11) of the CACM Regulation, as incorporated into the EEA Agreement by Decision of the EEA Joint Committee No.
 
 204/2020 and having regard in particular to paragraph (9) of the preamble thereof.
 
