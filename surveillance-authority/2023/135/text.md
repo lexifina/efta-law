@@ -712,7 +712,7 @@ First, the prospect of a market-based return on the capital should be analysed w
 
 (124)
 
-Second, the return requirement was linked to the prospects of dividend pay-outs. In this regard, a key objective of the consolidation had been to exploit synergies through the co-location and coordination of household and commercial waste. Although the processing facility had primarily been built for the household waste management task, handling commercial waste within the same facilities would contribute significantly to revenues and to reducing the per-tonne processing cost.
+Second, the return requirement was linked to the prospects of dividend payouts. In this regard, a key objective of the consolidation had been to exploit synergies through the co-location and coordination of household and commercial waste. Although the processing facility had primarily been built for the household waste management task, handling commercial waste within the same facilities would contribute significantly to revenues and to reducing the per-tonne processing cost.
 
 (125)
 
