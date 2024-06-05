@@ -118,7 +118,7 @@ The Authority thus finds that the Norwegian Government has sufficiently addresse
 
 By letter of 31 January 2024,[24] the Directorate informed the complainant of its intention to propose to the Authority that the case be closed. The complainant was invited to submit any observations on the Directorate’s assessment of the complaint or present any new information by 29 February 2024.
 
-The complainant responded by email of 5 February 2024,[25] setting out the consequences of Norway’s deportation on him and his life and requesting the Authority not to close the case. By email of 16 February 2024,[26] the Directorate replied to the complainant, explaining the role of the Authority of ensuring that the EEA EFTA States comply with their obligations under EEA law. The Directorate, moreover, noted that any claim for damages for suffered loss would have to be dealt with at national level and that the complainant might be entitled to apply for the lifting of his entry ban to Norway.
+The complainant responded by e-mail of 5 February 2024,[25] setting out the consequences of Norway’s deportation on him and his life and requesting the Authority not to close the case. By e-mail of 16 February 2024,[26] the Directorate replied to the complainant, explaining the role of the Authority of ensuring that the EEA EFTA States comply with their obligations under EEA law. The Directorate, moreover, noted that any claim for damages for suffered loss would have to be dealt with at national level and that the complainant might be entitled to apply for the lifting of his entry ban to Norway.
 
 In light of this, the Authority does not consider that these observations from the complainant alter the conclusions set out in the letter of 31 January 2024.
 
