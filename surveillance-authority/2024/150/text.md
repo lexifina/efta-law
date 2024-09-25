@@ -84,7 +84,7 @@ For information purposes only, the Authority’s Decision is accompanied by a te
 
 3 THE AUTHORITY’S COMPETENCE TO DECIDE ON THE PROPOSAL
 
-7 By email of 26 July 2024, ACER shared with the Authority the word version of the draft decision (Documents No. 1473867 and 1473866).
+7 By e-mail of 26 July 2024, ACER shared with the Authority the word version of the draft decision (Documents No. 1473867 and 1473866).
 
 8 ACER Decision No. 16/2020 of 15 July 2020 on the methodology for classifying the activation purposes of balancing energy bids. The decision is available under this link: https://acer.europa.eu/sites/default/files/documents/Individual%20Decisions/ACER%20Decision% 2016-
 
