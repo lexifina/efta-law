@@ -86,7 +86,7 @@ For information purposes only, the Authority’s Decision is accompanied by text
 
 (12) This Decision is issued following the Authority’s review and amendment of the Proposals, in cooperation with ACER. Annexes I and II to this Decision set for Norway the mFRRIF, pursuant to Article 20 of the EB Regulation, as amended and approved by the Authority.
 
-8 NVE-RME shared Document No. 1451786 on 22 April 2024 by email (Document No. 1451785). 9 Documents No. 1461450, 1461476, 1461475, 1461478, 1461477, 1461469, 1461468, 1461474, 1461472, 1461467, 1461470, 1461473, 1461471, 1461464, 1461465, 1461460, 1461461, 1461458, 1461459, 1461456, 1461457, 1461454, 1461455, 1461452, 1461453, 1461462 and 1461463. (13) The Authority’s Decision sets the mFRRIF solely for Norway.
+8 NVE-RME shared Document No. 1451786 on 22 April 2024 by e-mail (Document No. 1451785). 9 Documents No. 1461450, 1461476, 1461475, 1461478, 1461477, 1461469, 1461468, 1461474, 1461472, 1461467, 1461470, 1461473, 1461471, 1461464, 1461465, 1461460, 1461461, 1461458, 1461459, 1461456, 1461457, 1461454, 1461455, 1461452, 1461453, 1461462 and 1461463. (13) The Authority’s Decision sets the mFRRIF solely for Norway.
 
 (14) For the purpose of this Decision, it is relevant to note that Statnett informally cooperated with the EU TSOs for the development of the mFRRIF, subject to the present Decision.
 
