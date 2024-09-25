@@ -126,7 +126,7 @@ Decision of the EEA Joint Committee No. 207/2020, which entered into force on 31
 
 (i) Article 12, which covers the designation of the entity that will perform all the functions of the aFRR-Platform;
 
-(j) Articles 13 to 21, which describe the transparency and reporting, governance and decision-making process of the aFRR-Platform, the annual work programme, the dispute resolution, the cooperation framework, the backup principles, the categorisation and sharing of the costs, the framework for harmonisation of terms and conditions related to the aFRR-Platform, the publication as well as the implementation; and
+(j) Articles 13 to 21, which describe the transparency and reporting, governance and decision-making process of the aFRR-Platform, the annual work programme, the dispute resolution, the cooperation framework, the back-up principles, the categorisation and sharing of the costs, the framework for harmonisation of terms and conditions related to the aFRR-Platform, the publication as well as the implementation; and
 
 (k) Article 22, which includes provisions on language.
 
