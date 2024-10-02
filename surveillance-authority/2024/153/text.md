@@ -46,7 +46,7 @@ Against this background, the Authority is unable to identify sufficient grounds 
 
 By a letter of 9 February 2024 (Doc No 1425471), the Internal Market Affairs Directorate informed the complainant of its intention to propose to the Authority that the case be closed. The complainant was invited to submit any observations on the Internal Market Affairs Directorate’s assessment of the complaint or present any new information by 9 March 2024.
 
-The complainant subsequently replied and received an extension until 14 March 2024 to submit further information (Doc No 1437338). On 14 March 2024, the Directorate received a reply from the complainant via email along with documents intended to support the complaint (Doc No 1443574, Doc No 1443576 and Doc No 1443577).
+The complainant subsequently replied and received an extension until 14 March 2024 to submit further information (Doc No 1437338). On 14 March 2024, the Directorate received a reply from the complainant via e-mail along with documents intended to support the complaint (Doc No 1443574, Doc No 1443576 and Doc No 1443577).
 
 The documents submitted on 14 March 2024 contained details and documentation of the court proceedings of the complainant against the relevant municipality in Norway referred to in the complaint, including decisions, rulings and appeals at various court levels. The documents also include documentation of court proceedings by the complainant against the tenant. In the Authority’s view, the
 
@@ -62,7 +62,7 @@ court judgments submitted by the complainant do not indicate a wrongful interpre
 
 The documentation further includes correspondence with the tenant and the competent municipality and state regarding the oil spill at the time, a lease agreement between the complainant and the tenant and reports prepared by the tenant and a consultant on behalf of the tenant detailing reparation measures undertaken after the oil spill, its investigation and consequences.
 
-On 10 April 2024, the complainant further sent the Authority an email (Doc No 1425471), noting that a recent ruling of the European Court of Human Rights may be of relevance to the assessment of the case.
+On 10 April 2024, the complainant further sent the Authority an e-mail (Doc No 1425471), noting that a recent ruling of the European Court of Human Rights may be of relevance to the assessment of the case.
 
 The Authority does not consider that these replies or the documentation provided alter the conclusions set out in the letter of 9 February 2024. The Authority maintains its conclusion that the case concerns an administrative decision in an individual case and that the information provided does not provide proof of general and consistent practice.
 
