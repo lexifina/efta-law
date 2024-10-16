@@ -88,7 +88,7 @@ For information purposes only, the Authority’s Decision is accompanied by a te
 
 10 NVE-RME sent a corrigendum on 24 October 2023 (Document No. 1407759).
 
-11 By email of 14 March 2024, ACER shared with the Authority the word version of the draft decision (Documents No. 1443852 and 1443853).
+11 By e-mail of 14 March 2024, ACER shared with the Authority the word version of the draft decision (Documents No. 1443852 and 1443853).
 
 NVE-RME referred these proposals to the Authority for a decision on 23 October 2023, by the same letter as for the Proposal. The Authority handles these proposals separately (Cases No 91265, 91266 and 91267).
 
