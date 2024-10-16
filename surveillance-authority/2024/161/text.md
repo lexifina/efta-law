@@ -86,7 +86,7 @@ For information purposes only, the Authority’s Decision is accompanied by a te
 
 11 NVE-RME sent a corrigendum on 24 October 2023 (Document No. 1407759).
 
-12 By email of 14 March 2024, ACER shared with the Authority the word version of the draft decision (Documents No 1443852 and 1443855).
+12 By e-mail of 14 March 2024, ACER shared with the Authority the word version of the draft decision (Documents No 1443852 and 1443855).
 
 13 Determined pursuant to Article 141 of the Commission Regulation (EU) 2017/1485 of 2 August 2017 establishing a guideline on electricity transmission system operation (’SO Regulation’). The SO Regulation (OJ L 220, 25.8.2017, p. 1) has been incorporated into point 51 of Annex IV to the EEA Agreement by Decision of the EEA Joint Committee No. 206/2020 of 11 December 2020. (15) The Authority’s Decision determines the Nordic aFRR Capacity Market Rules solely for Norway.
 
