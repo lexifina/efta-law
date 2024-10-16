@@ -90,7 +90,7 @@ vedtak-vedlegg-i.pdf. NVE-RME notified the Authority on 21 August 2023 of having
 
 11 NVE-RME sent a corrigendum on 24 October 2023 (Document No. 1407759).
 
-12 By email of 14 March 2024, ACER shared with the Authority the word version of the draft decision (Documents No. 1443852 and 1441341).
+12 By e-mail of 14 March 2024, ACER shared with the Authority the word version of the draft decision (Documents No. 1443852 and 1441341).
 
 (17) On 3 September 2018, the TSOs, including Statnett, published for public consultation the draft proposal for the Nordic Market-based Application methodology in accordance with Article 38(1)(b) of the EB Regulation.[13] The consultation lasted from 3 September 2018 to 4 October 2018.
 
