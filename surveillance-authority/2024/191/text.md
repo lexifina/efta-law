@@ -48,7 +48,7 @@ On 4 April 2024, the Internal Market Affairs Directorate (“the Directorate”)
 
 The complainant was invited by letter to submit any observations on the Directorate’s assessment or present any pertinent new information by 19 May 2024. The complainant was also notified that the information set out in their complaints and other correspondence would be used by the Authority as evidence to establish the factual and legal issues addressed in the lead case. Moreover, the complainant was informed by the Directorate as to how they could submit additional evidence in the future.
 
-By email of 8 April 2024, the complainant replied to this letter (Doc No 1448320). Among other things, the complainant highlighted that while Case 87599 concerns Hudning Lake East, the complaint at hand concerns the aquaculture industry. The complainant then reiterated its request to ESA to assess the legality of postponing the environmental deadlines to 2027 and 2033.
+By e-mail of 8 April 2024, the complainant replied to this letter (Doc No 1448320). Among other things, the complainant highlighted that while Case 87599 concerns Hudning Lake East, the complaint at hand concerns the aquaculture industry. The complainant then reiterated its request to ESA to assess the legality of postponing the environmental deadlines to 2027 and 2033.
 
 However, the Authority does not consider that this reply alters the conclusions set out in the letter of 4 April 2024.
 
