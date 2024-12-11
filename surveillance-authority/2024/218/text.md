@@ -224,7 +224,7 @@ Articles 3 to 5 on the IDCZCP methodology as set out in Annex I to this Decision
 
 6.2.3.5. Fundamentals of cross-zonal intraday capacity pricing methodology
 
-(59) Article 3 of the Proposal determines the main features and principles of the IDCZCP methodology based on the principles of the CACM Regulation and also takes into account general issues concerning possible double allocation of capacities in the continuous trading and the IDAs and the backup procedures in case the IDA failed.
+(59) Article 3 of the Proposal determines the main features and principles of the IDCZCP methodology based on the principles of the CACM Regulation and also takes into account general issues concerning possible double allocation of capacities in the continuous trading and the IDAs and the back-up procedures in case the IDA failed.
 
 (60) The Authority deleted paragraph (3) of Article 3, which specifies that the IDAs shall be facilitated by NEMOs. As the IDCZCP methodology is a TSOs proposal, the IDCZCP methodology cannot set specific obligations on NEMOs. Nevertheless, the Authority understands that the NEMOs’ obligation to develop, implement and operate IDAs is implicit and automatic once the TSOs’ common set of requirements for an efficient capacity allocation as referred to in Article 37(1)(a) of the CACM Regulation reflects this IDCZCP methodology, as explained in recital (14) of Annex I to this Decision.
 
