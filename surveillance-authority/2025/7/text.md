@@ -290,7 +290,7 @@ has revised the proposed R&D plan, focusing on the following aspects: scope, tim
 
 (c) compatibility of co-optimisation with Commission Regulation (EU) 2017/1485 of 2 August 2017 establishing a guideline on electricity transmission system operation (‘SO Regulation’);[21]
 
-(d) potential amendments to backup and fallback procedures for both day-ahead energy and balancing capacity. R&D should identify which procedures (backup, fallback and curtailment) need to be amended and how, whereas the actual amendment of these procedures is beyond the scope of the R&D phase;
+(d) potential amendments to back-up and fallback procedures for both day-ahead energy and balancing capacity. R&D should identify which procedures (back-up, fallback and curtailment) need to be amended and how, whereas the actual amendment of these procedures is beyond the scope of the R&D phase;
 
 (e) bid information exchanges and governance of operation activities between NEMOs and TSOs, including data governance.
 
