@@ -82,7 +82,7 @@ The Authority shares considerations related to this Decision.
 
 (12) On 19 August 2024, NVE-RME submitted to the Authority its Request (also including a detailed assessment from ACM as an annex),[7] requesting that the Authority takes a decision on the matter (Documents No. 1496288 and 1496287), in accordance with
 
-7 Shared by email of 22 August 2024 (Document No. 1477707).
+7 Shared by e-mail of 22 August 2024 (Document No. 1477707).
 
 point 47(d)(i) of Annex IV to the EEA Agreement, adapting Article 8(1)(b) of the ACER Regulation, considering that NVE-RME could not reach an agreement with ACM under Article 30(5) of the FCA Regulation.
 
