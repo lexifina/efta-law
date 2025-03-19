@@ -138,7 +138,7 @@ need for infrastructure investments and the prospects for the natural gas and bi
 
 (32) With regard to the need for infrastructure investments, the NVE-RME Decision noted, on the one hand, that Lyse Neo had no plans to further expand its network and that the network could therefore be considered fully developed. On the other hand, the NVE-RME Decision noted that there would be a need for investments in new gas meters in 2025, due to the shutdown of the 2G network as of 2026, and possibly in storage capacity depending on the evolution of demand in gas supplied through the network.[17] The NVE-RME Decision further noted that, according to Lyse Neo, third-party access might trigger the need for additional investments to handle balancing constraints.[18] Lyse Neo also aims to eventually replace all natural gas with biogas, in which case additional costs associated with quality control equipment and additional needs for storage capacity may be expected. On this basis, NVE-RME found that it could not assess with certainty the investments needed for Lyse Neo to operate the network. NVE-RME therefore saw the need to further investigate the necessary infrastructure investments before taking a longer-term decision.
 
-(33) With regard to the level and payback prospects of investments required, NVE-RME noted that it could not assess the profitability of Lyse Neo’s past investments and that it had only considered future investments. It highlighted the following input from Lyse Neo. Lyse Neo estimated the total investments referred to in paragraph (32) above to amount to NOK 50-60 million.[19] Lyse Neo also explained that third-party access might lead to higher operating costs and tariffs and thus fewer customers. The NVE-RME Decision noted that the estimates were not based on specific offers and that it was unclear how any investment costs would be distributed between Lyse Neo and any third-party actors. On this basis, NVE-RME found the need to conduct further investigations, including as regards the impact on the tariff, before taking a longer-term decision.
+(33) With regard to the level and pay-back prospects of investments required, NVE-RME noted that it could not assess the profitability of Lyse Neo’s past investments and that it had only considered future investments. It highlighted the following input from Lyse Neo. Lyse Neo estimated the total investments referred to in paragraph (32) above to amount to NOK 50-60 million.[19] Lyse Neo also explained that third-party access might lead to higher operating costs and tariffs and thus fewer customers. The NVE-RME Decision noted that the estimates were not based on specific offers and that it was unclear how any investment costs would be distributed between Lyse Neo and any third-party actors. On this basis, NVE-RME found the need to conduct further investigations, including as regards the impact on the tariff, before taking a longer-term decision.
 
 (34) With regard to the size and maturity of the gas system in the area concerned, the NVE-RME Decision noted that Lyse Neo’s distribution system was considerably larger than the distribution system of Gasnor,[20] but small compared to similar systems in Europe. The NVE-RME Decision found that the small size of Lyse Neo’s network and declining volumes could create balancing challenges and require investments in storage capacity.
 
@@ -178,7 +178,7 @@ noted that it was uncertain how the prices would develop for other energy source
 
 - the need for infrastructure investments, which would not be economic to operate in a competitive market environment,
 
-- the level and payback prospects of investments required,
+- the level and pay-back prospects of investments required,
 
 - the size and maturity of the gas system in the area concerned,
 
@@ -208,7 +208,7 @@ noted that it was uncertain how the prices would develop for other energy source
 
 (49) Firstly, the Authority finds that the reasoning in the NVE-RME Decision lacks clarity and detail to demonstrate the need for a continued derogation for Lyse Neo, in line with the requirements under Articles 49(4) and 49(5) of the Gas Directive.
 
-(50) The NVE-RME Decision lacks detailed information and analysis of the need for infrastructure investments, the planned timing for those investments, and whether the investments would be economic to operate in a competitive environment, as reflected in Article 49(5) first indent of the Gas Directive. The NVE-RME Decision further lacks information on the level and payback prospects of the necessary investments, required by Article 49(5) second indent of the Gas Directive.
+(50) The NVE-RME Decision lacks detailed information and analysis of the need for infrastructure investments, the planned timing for those investments, and whether the investments would be economic to operate in a competitive environment, as reflected in Article 49(5) first indent of the Gas Directive. The NVE-RME Decision further lacks information on the level and pay-back prospects of the necessary investments, required by Article 49(5) second indent of the Gas Directive.
 
 (51) With regard to the items identified by the NVE-RME Decision and outlined above in paragraphs (32) to (39), the Authority finds that the following elements are lacking:
 
@@ -226,7 +226,7 @@ noted that it was uncertain how the prices would develop for other energy source
 
 - The expected costs of each investment, and the underlying assumptions;
 
-- The payback prospects for the investments, in both scenarios with and without third-party access; and
+- The pay-back prospects for the investments, in both scenarios with and without third-party access; and
 
 - The potential impact on competition in the gas market.
 
