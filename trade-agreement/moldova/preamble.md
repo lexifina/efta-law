@@ -32,7 +32,7 @@ entschlossen, dieses Abkommen in Übereinstimmung mit dem Ziel zu verwirklichen,
 
 eingedenk ihrer Rechte und Pflichten aus den multilateralen Umweltübereinkommen, die sie unterzeichnet haben, und der Einhaltung der grundlegenden Prinzipien und Rechte bei der Arbeit, einschliesslich der Grundsätze der massgebenden Übereinkommen der Internationalen Arbeitsorganisation (nachfolgend als "IAO" bezeichnet), die sie unterzeichnet haben; in Anerkennung der Bedeutung, für die Handelstreibenden der Vertragsparteien Vorhersehbarkeit sicherzustellen;
 
-in Bekräftigung ihres Bekenntnisses zur Förderung eines inklusiven Wirt-schaftswachstums durch die Gewährleistung der Chancengleichheit für alle;
+in Bekräftigung ihres Bekenntnisses zur Förderung eines inklusiven Wirtschaftswachstums durch die Gewährleistung der Chancengleichheit für alle;
 
 in Bekräftigung ihres Bekenntnisses zur Verhinderung und Bekämpfung von Korruption im internationalen Handel und bei internationalen Investitionen sowie zur Förderung der Grundsätze von Transparenz und guter Regierungsführung;
 
