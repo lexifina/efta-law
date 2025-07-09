@@ -46,7 +46,7 @@ The Directorate has informed the complainant of its intention to propose to the 
 
 The complainant was invited by pre-closure letter of 20 May 2025 to submit any observations on the Directorate’s assessment, or present any pertinent new information, by 20 June 2025. The complainant was also notified that the information set out in his complaints and other correspondence would be used by the Authority as evidence to establish the factual and legal issues addressed in the lead case. Moreover, the complainant was informed by the Directorate as to how he could submit additional evidence in the future.
 
-By email of 20 May 2025, the complainant replied to the pre-closure letter. He accepted the closure of this complaint on the understanding that the Authority will continue its investigation of the underlying issue under case 93965.
+By e-mail of 20 May 2025, the complainant replied to the pre-closure letter. He accepted the closure of this complaint on the understanding that the Authority will continue its investigation of the underlying issue under case 93965.
 
 It is emphasised that the Authority’s view as set out in the present Decision is a decision made upon policy grounds alone. It does not constitute any indication that the Authority considers that either national law or administrative practice are in compliance with EEA law.
 
