@@ -136,7 +136,7 @@ When defining the relevant wholesale markets which may be susceptible to ex ante
 
 (28)
 
-The most upstream market may, depending on national circumstances, consist of or include more generic cross-market wholesale products such as physical infrastructure access (e.g. duct access) or passive access products. In particular, where civil engineering infrastructure exists and is reusable, effective access to such infrastructure may significantly facilitate the rollout of very high capacity networks and encourage development of infrastructure-based competition to the benefit of end-users.
+The most upstream market may, depending on national circumstances, consist of or include more generic cross-market wholesale products such as physical infrastructure access (e.g. duct access) or passive access products. In particular, where civil engineering infrastructure exists and is reusable, effective access to such infrastructure may significantly facilitate the roll-out of very high capacity networks and encourage development of infrastructure-based competition to the benefit of end-users.
 
 (29)
 
@@ -144,7 +144,7 @@ For these reasons, the Authority has considered the appropriateness of including
 
 (30)
 
-Furthermore, Article 72 of the Code allows national regulatory authorities to impose access to civil engineering as a standalone remedy on any relevant wholesale market. Such obligation to provide access to civil engineering may be justified irrespective of whether the physical infrastructure to which access is granted is part of the regulated relevant market and should be considered by national regulatory authorities before other access obligations are imposed downstream, if proportionate and sufficient to promote competition in the benefit of the end-users.
+Furthermore, Article 72 of the Code allows national regulatory authorities to impose access to civil engineering as a stand-alone remedy on any relevant wholesale market. Such obligation to provide access to civil engineering may be justified irrespective of whether the physical infrastructure to which access is granted is part of the regulated relevant market and should be considered by national regulatory authorities before other access obligations are imposed downstream, if proportionate and sufficient to promote competition in the benefit of the end-users.
 
 (31)
 
