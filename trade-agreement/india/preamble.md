@@ -6,7 +6,7 @@ Liechtensteinisches Landesgesetzblatt
 
 Jahrgang 2025 Nr. 434 ausgegeben am 12. September 2025
 
-Handels- und Wirtschaftspartnerschafts-abkommen zwischen den EFTA-Staaten und Indien[1]
+Handels- und Wirtschaftspartnerschaftsabkommen zwischen den EFTA-Staaten und Indien[1]
 
 Abgeschlossen in Neu-Delhi am 10. März 2024
 
@@ -38,7 +38,7 @@ in Bekräftigung ihres Bekenntnisses zur Förderung des Grundsatzes der Transpar
 
 in Anerkennung der Bedeutung von guter Unternehmensführung und verantwortungsvollem Unternehmensverhalten und in Bekräftigung ihres Bekenntnisses, ihre Unternehmen zur Berücksichtigung dieser Grundsätze zu ermutigen;
 
-in Bekräftigung des Rechts ihrer Regierungen, ihre Politiken und Prioritäten im Bereich der nachhaltigen Entwicklung zu regeln und festzulegen; haben vereinbart, folgendes Handels- und Wirtschaftspartnerschaftsab-kommen (nachfolgend als "dieses Abkommen" bezeichnet) abzuschliessen:
+in Bekräftigung des Rechts ihrer Regierungen, ihre Politiken und Prioritäten im Bereich der nachhaltigen Entwicklung zu regeln und festzulegen; haben vereinbart, folgendes Handels- und Wirtschaftspartnerschaftsabkommen (nachfolgend als "dieses Abkommen" bezeichnet) abzuschliessen:
 
 Kapitel 1
 
