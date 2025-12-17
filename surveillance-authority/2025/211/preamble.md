@@ -652,7 +652,7 @@ Norway commits to report to the Authority at regular intervals on the various im
 
 2) The First Report and the Subsequent Reports shall contain any information needed to allow the Authority to assess Norway’s compliance with the remaining implementation milestones and to ensure the timely progress of the implementation of the New Trading Solution for the NSL Interconnector by the Go-Live Date.
 
-3) Norway commits, as soon as it becomes aware, to promptly notify the Authority in writing of potential non-compliance with the implementation milestones, setting out the reasons for the delay, remedies to address the delay, the duration of the expected delay and the implications on the other implementation milestones.
+3) Norway commits, as soon as it becomes aware, to promptly notify the Authority in writing of potential noncompliance with the implementation milestones, setting out the reasons for the delay, remedies to address the delay, the duration of the expected delay and the implications on the other implementation milestones.
 
 96 According to Norway, the Authority was incorrectly assuming that a multi-NEMO solution could have been put in place within a reasonable time after the UK voted in 2016 to leave the EU. Norway also argued that given the use of an open tender procedure, Article 59(1) EEA does not apply in this case. Furthermore, in the opinion of Norway, the application of Article 59(1) EEA would also require an abuse by Nord Pool of its the dominant position and finally Article 59(2) EEA would normally apply to a case such as the NSL Interconnector. With regard to procedural aspects, Norway raised questions about the potential use by the Authority of Article 59(3) EEA as a legal basis for a decision establishing an infringement.
 
