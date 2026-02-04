@@ -40,7 +40,7 @@ Against this background, the Authority is unable to identify sufficient grounds 
 
 By letter of 28 October 2025, the Internal Market Affairs Directorate informed the complainant of its intention to propose to the Authority that the case be closed. The complainant was invited to submit any observations on the Internal Market Affairs Directorate’s assessment of the complaint or present any new information by 28 November 2025.
 
-By an email of 29 October 2025, the complainant replied to this letter. The complainant’s reply largely restated his previous arguments and added that it was possible that his case
+By an e-mail of 29 October 2025, the complainant replied to this letter. The complainant’s reply largely restated his previous arguments and added that it was possible that his case
 
 1 See, for example, Order of the EFTA Court of 23 October 2013 in Case E-2/13, Bentzen Transport v EFTA Surveillance Authority, EFTA Ct. Rep [2013] p. 802, point 40, and further, the Order of the EFTA Court in Case E-13/10 Aleris Ungplan AS v ESA [2011] EFTA Ct. Rep. 3.
 
