@@ -122,7 +122,7 @@ Avenue des Arts 19H, 1000 Brussels, tel: +32 2 286 18 11, www.eftasurv.int
 
 - the need for infrastructure investments, which would not be economic to operate in a competitive market environment,
 
-- the level and payback prospects of investments required,
+- the level and pay-back prospects of investments required,
 
 - the size and maturity of the gas system in the area concerned,
 
@@ -168,7 +168,7 @@ Avenue des Arts 19H, 1000 Brussels, tel: +32 2 286 18 11, www.eftasurv.int
 
 - investments for adjustment in the systems for settlement and invoicing will be required, estimated at 10 million NOK.
 
-5.1.2 The level and payback prospects of investments required
+5.1.2 The level and pay-back prospects of investments required
 
 (31) RME noted that the high prices for natural gas in recent years led to a loss of customers and decline in sales volumes, reducing the operating profit for Lyse Neo.[24] Therefore, RME considered that there is great uncertainty associated with the economic lifetime of Lyse Neo’s distribution system, making it difficult for Lyse Neo to recover both historic and future investments, even with the derogation from third-party access requirements.
 
@@ -288,11 +288,11 @@ Avenue des Arts 19H, 1000 Brussels, tel: +32 2 286 18 11, www.eftasurv.int
 
 (49) Firstly, with regard to “the need for infrastructure investments” and whether these “would not be economic to operate in a competitive market environment”, in accordance with the first criterion listed in Article 49(5) of the Gas Directive (the Authority’s emphasis), RME noted several uncertainties as regards market and regulatory developments. The Authority notes, however, that the RME Decision does not clearly explain whether RME considers the investments outlined by Lyse Neo[33] to be needed in light of the market outlook.
 
-33 The RME Decision uses different wording in this respect, referring to Lyse Neo as both “investigating” and “planning to” undertake certain investments, which raises uncertainty as to whether those (50) Secondly, the Authority considers that the RME Decision does not clearly explain whether Lyse Neo would be able to recover its investment costs through tariffs in case of third-party access, with reference to “the level and payback prospects of investments required” in the second criteria listed in Article 49(5) of the Gas Directive (the Authority’s emphasis).
+33 The RME Decision uses different wording in this respect, referring to Lyse Neo as both “investigating” and “planning to” undertake certain investments, which raises uncertainty as to whether those (50) Secondly, the Authority considers that the RME Decision does not clearly explain whether Lyse Neo would be able to recover its investment costs through tariffs in case of third-party access, with reference to “the level and pay-back prospects of investments required” in the second criteria listed in Article 49(5) of the Gas Directive (the Authority’s emphasis).
 
 The Authority notes, in this regard, that regulated tariffs allow a margin to recover costs and that third-party access does not necessarily exclude profitability.
 
-(51) While RME considered that it would be less profitable for Lyse Neo to undertake the relevant investments if the distribution system were opened for third-party access, it did not substantiate these considerations. The Authority further notes that RME considered it doubtful whether other actors would be interested in supplying gas through Lyse Neo’s system, inter alia because the tariffs estimated for Lyse Neo would be higher than those for Molgas. However, in light of the number of stakeholders (e.g., biogas producers) who expressed an interest in accessing Lyse Neo’s distribution system during the public consultation on RME’s preliminary decision, the RME Decision does not fully explain these considerations. The RME Decision also lacks internal consistency: if no, or only a limited number of, third-party actors are expected to seek access, this assumption should be reflected in RME’s assessment of the investment needs and payback prospects.
+(51) While RME considered that it would be less profitable for Lyse Neo to undertake the relevant investments if the distribution system were opened for third-party access, it did not substantiate these considerations. The Authority further notes that RME considered it doubtful whether other actors would be interested in supplying gas through Lyse Neo’s system, inter alia because the tariffs estimated for Lyse Neo would be higher than those for Molgas. However, in light of the number of stakeholders (e.g., biogas producers) who expressed an interest in accessing Lyse Neo’s distribution system during the public consultation on RME’s preliminary decision, the RME Decision does not fully explain these considerations. The RME Decision also lacks internal consistency: if no, or only a limited number of, third-party actors are expected to seek access, this assumption should be reflected in RME’s assessment of the investment needs and pay-back prospects.
 
 (52) Further to the above, the Authority notes that the RME Decision does not fully address the elements highlighted by the Authority as lacking in its Decision No. 025/25/COL. Given RME’s commitment to address these, inter alia through commissioning a consultant’s report,[34] the Authority invites RME to reflect, where relevant, its findings in the RME Decision to clarify its considerations and to enhance transparency.
 
