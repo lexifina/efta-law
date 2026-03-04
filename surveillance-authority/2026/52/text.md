@@ -162,7 +162,7 @@ Point (55)(a) is replaced by the following:
 
 ‘(a)
 
-implement recommendations of the audit report, to the extent that the payback time for the relevant investments does not exceed 3 years or the payback time referred to in Article 10a(1), 3rd subparagraph of Directive 2003/87/EC, whichever is longer, and that the costs of their investments is proportionate; or alternatively’.
+implement recommendations of the audit report, to the extent that the pay-back time for the relevant investments does not exceed 3 years or the pay-back time referred to in Article 10a(1), 3rd subparagraph of Directive 2003/87/EC, whichever is longer, and that the costs of their investments is proportionate; or alternatively’.
 
 6.
 
