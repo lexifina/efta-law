@@ -48,7 +48,7 @@ At the Package Meeting of 7-8 May 2025, the Icelandic Government confirmed to th
 
 In the same meeting, the Icelandic Government informed that the permits for Elkem Ísland ehf. and Norðurál Grundartangi ehf. were being revised to remove references to ‘dilution zones’. The proposed permit amendments had been submitted for public consultation on 7 May 2025, and a decision was expected within 8 weeks thereafter.
 
-By email of 23 June 2025, the Icelandic Government informed the Directorate that the permit revisions had been adopted, and that, consequently, all air pollution dilution zones have been eliminated from permits in Iceland (Doc No 1544893).
+By e-mail of 23 June 2025, the Icelandic Government informed the Directorate that the permit revisions had been adopted, and that, consequently, all air pollution dilution zones have been eliminated from permits in Iceland (Doc No 1544893).
 
 Considering the actions taken by the Icelandic Government, the Authority considers that the legal issue at the core of the complaint is no longer relevant to pursue.
 
