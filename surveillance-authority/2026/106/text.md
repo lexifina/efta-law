@@ -26,7 +26,7 @@ The case was subsequently discussed at the Package Meeting in Liechtenstein on 2
 
 Avenue des Arts 19H, B-1000 Brussels, tel: +32 2 286 18 11, www.eftasurv.int
 
-By email dated 24 November 2022 (Doc No: 1331457), the Authority requested an update on the process of setting up the Liechtenstein PSC. By letter dated 2 December 2022 (Doc No 1334174), the Liechtenstein Government submitted the requested information stating that the technical implementation of the PSC had been completed. As to the launch of the service portal, it had been decided not to carry this out gradually, but to first finalise the migration of different offices’ websites to the service portal before the portal went live. It was envisaged to launch the portal on 9 March 2023.
+By e-mail dated 24 November 2022 (Doc No: 1331457), the Authority requested an update on the process of setting up the Liechtenstein PSC. By letter dated 2 December 2022 (Doc No 1334174), the Liechtenstein Government submitted the requested information stating that the technical implementation of the PSC had been completed. As to the launch of the service portal, it had been decided not to carry this out gradually, but to first finalise the migration of different offices’ websites to the service portal before the portal went live. It was envisaged to launch the portal on 9 March 2023.
 
 Following those exchanges with the Liechtenstein Government and the information received, the Authority considered that some elements of the implementation of the PSC in Liechtenstein were still lacking and were thus in breach of EEA law.
 
