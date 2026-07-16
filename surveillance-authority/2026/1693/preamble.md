@@ -348,7 +348,7 @@ compensation paid to Farice for carrying out a seabed survey as an intermediary 
 
 3.
 
-non-compliance with the standstill obligation in relation to the rollout of the IRIS cable, i.e. Measure 2.
+non-compliance with the standstill obligation in relation to the roll-out of the IRIS cable, i.e. Measure 2.
 
 (69)
 
@@ -364,11 +364,11 @@ Sýn argued in its complaint that the compensation for the seabed research did n
 
 (72)
 
-As regards Measure 2, Sýn asserted in its complaint that the Icelandic authorities seemed to have entrusted Farice with the rollout of a new submarine cable funded by the State. In Sýn´s view, this constituted a breach of the EEA State aid rules. Sýn was unaware that at the time it submitted the complaint, ESA and the Icelandic authorities were engaged in pre-notification discussions regarding the rollout of the IRIS cable (45).
+As regards Measure 2, Sýn asserted in its complaint that the Icelandic authorities seemed to have entrusted Farice with the roll-out of a new submarine cable funded by the State. In Sýn´s view, this constituted a breach of the EEA State aid rules. Sýn was unaware that at the time it submitted the complaint, ESA and the Icelandic authorities were engaged in pre-notification discussions regarding the roll-out of the IRIS cable (45).
 
 (73)
 
-Therefore, Sýn submitted that the actions of the Icelandic authorities related to the rollout of the IRIS cable, including the payment for seabed research under the auspices of a PSO, constituted a breach of the EEA State aid rules, which called for action by ESA.
+Therefore, Sýn submitted that the actions of the Icelandic authorities related to the roll-out of the IRIS cable, including the payment for seabed research under the auspices of a PSO, constituted a breach of the EEA State aid rules, which called for action by ESA.
 
 2.5. The initial approval decision
 
@@ -764,7 +764,7 @@ However, according to Sýn, there is nothing to suggest that the Icelandic autho
 
 (159)
 
-Sýn further claims that there is nothing in the available evidence suggesting that any other providers than Farice were ever considered, be it for the performance of the seabed survey or the rollout of the cable. Therefore, there should be no doubt as to the presence of State aid with regard to Measure 1.
+Sýn further claims that there is nothing in the available evidence suggesting that any other providers than Farice were ever considered, be it for the performance of the seabed survey or the roll-out of the cable. Therefore, there should be no doubt as to the presence of State aid with regard to Measure 1.
 
 4.1.4. Compatibility Assessment
 
@@ -796,7 +796,7 @@ Sýn submits that the 2014 Broadband Guidelines apply to the compatibility asses
 
 (165)
 
-According to Sýn, although the stated objective of the Icelandic authorities is increased redundancy, security and robustness of international connectivity, it cannot be overlooked that the IRIS cable is fully integrated in the service offer of Farice (69). Capacity demands have risen exponentially from the rollout of the DANICE cable in 2008 with the take-up of cloud computing and rollout of data centre services. Therefore, Sýn submits that Measure 2 and the aid measure in the Baltic Sea Cable case (70), which was assessed by the European Commission (‘the Commission’) under the 2014 Broadband Guidelines, are not at all that different in nature and purpose. Consequently, in order to ensure a homogeneous application of the State aid rules in the EEA, ESA should apply the 2014 Broadband Guidelines in this case.
+According to Sýn, although the stated objective of the Icelandic authorities is increased redundancy, security and robustness of international connectivity, it cannot be overlooked that the IRIS cable is fully integrated in the service offer of Farice (69). Capacity demands have risen exponentially from the roll-out of the DANICE cable in 2008 with the take-up of cloud computing and roll-out of data centre services. Therefore, Sýn submits that Measure 2 and the aid measure in the Baltic Sea Cable case (70), which was assessed by the European Commission (‘the Commission’) under the 2014 Broadband Guidelines, are not at all that different in nature and purpose. Consequently, in order to ensure a homogeneous application of the State aid rules in the EEA, ESA should apply the 2014 Broadband Guidelines in this case.
 
 (166)
 
@@ -814,11 +814,11 @@ As regards incentive effect, Sýn refers to paragraphs 38 and 39 of the 2023 Bro
 
 (169)
 
-Sýn further refers to the letter from the Icelandic Ministry of Transport and Local Government to Farice of 29 April 2020, stating that the Ministry expected Farice to be responsible for the rollout of the new submarine cable which it would own and operate, and an email from the Ministry to Sýn of May 2020 stating that it was presumed that Farice as a company owned and controlled by the State would be responsible for the rollout and operations of submarine cables owned by the State (71).
+Sýn further refers to the letter from the Icelandic Ministry of Transport and Local Government to Farice of 29 April 2020, stating that the Ministry expected Farice to be responsible for the roll-out of the new submarine cable which it would own and operate, and an email from the Ministry to Sýn of May 2020 stating that it was presumed that Farice as a company owned and controlled by the State would be responsible for the roll-out and operations of submarine cables owned by the State (71).
 
 (170)
 
-Sýn submits that the facts of the case thus demonstrate that the Icelandic authorities already in 2020 decided to entrust the rollout and operation of the new submarine cable to Farice. That decision was not preceded by any mapping and analysis of the market or hearing of stakeholders. However, according to Sýn, the Icelandic authorities were at that time aware of several projects where private actors had been exploring the possibility for the rollout of a new submarine cable (72). One of the main obstacles of the realisation of such projects was the lack of access to redundancy, as the Icelandic authorities themselves admitted.
+Sýn submits that the facts of the case thus demonstrate that the Icelandic authorities already in 2020 decided to entrust the roll-out and operation of the new submarine cable to Farice. That decision was not preceded by any mapping and analysis of the market or hearing of stakeholders. However, according to Sýn, the Icelandic authorities were at that time aware of several projects where private actors had been exploring the possibility for the roll-out of a new submarine cable (72). One of the main obstacles of the realisation of such projects was the lack of access to redundancy, as the Icelandic authorities themselves admitted.
 
 (171)
 
@@ -864,7 +864,7 @@ Furthermore, Sýn submits that the fact that private actors such as Sýn had sho
 
 (180)
 
-According to Sýn, it is not key whether Sýn’s offer was entirely comparable to the plans of Farice. What falls to be assessed is whether the same outcome, i.e., the rollout of a third submarine cable could have been achieved in the absence of the measure in question, i.e. the capital injection to Farice. Sýn points out in that respect that its offer was more advantageous than the plans presented by Farice (75).
+According to Sýn, it is not key whether Sýn’s offer was entirely comparable to the plans of Farice. What falls to be assessed is whether the same outcome, i.e., the roll-out of a third submarine cable could have been achieved in the absence of the measure in question, i.e. the capital injection to Farice. Sýn points out in that respect that its offer was more advantageous than the plans presented by Farice (75).
 
 4.1.4.2.6. Proportionality of the aid
 
@@ -1028,11 +1028,11 @@ Sýn submits that since submarine cables are in general operated on commercial t
 
 (215)
 
-Sýn has on multiple occasions requested access to redundancy on Farice’s network. However, according to Sýn, these requests have been refused, and the only product on offer is the capacity-based connection Farice offers to local electronic communications operators, i.e. wavelength services (10G/bs or 100Gb/s.) This entails that an operator such as Sýn would need to pay the full price for the backup connection irrespective of the extent to which the services are actually used.
+Sýn has on multiple occasions requested access to redundancy on Farice’s network. However, according to Sýn, these requests have been refused, and the only product on offer is the capacity-based connection Farice offers to local electronic communications operators, i.e. wavelength services (10G/bs or 100Gb/s.) This entails that an operator such as Sýn would need to pay the full price for the back-up connection irrespective of the extent to which the services are actually used.
 
 (216)
 
-Sýn submits that it is quite clear that a connection provided on a backup basis, where the use or even the period of use is uncertain (and may be equal to zero), should be priced at a different and lower price than a full capacity 10Gb/s or 100 Gb/s wave. According to Sýn, it is quite common, in the market of international connectivity, to offer a range of connection products, from the purchase of a fibre pair to IRU contracts (83) or, on a smaller scale, wavelength services. Pricing of wholesale access will be dependant both on capacity, priority rights if applicable, length of contract and colocation services.
+Sýn submits that it is quite clear that a connection provided on a back-up basis, where the use or even the period of use is uncertain (and may be equal to zero), should be priced at a different and lower price than a full capacity 10Gb/s or 100 Gb/s wave. According to Sýn, it is quite common, in the market of international connectivity, to offer a range of connection products, from the purchase of a fibre pair to IRU contracts (83) or, on a smaller scale, wavelength services. Pricing of wholesale access will be dependant both on capacity, priority rights if applicable, length of contract and colocation services.
 
 II. ASSESSMENT
 
@@ -1300,7 +1300,7 @@ The 2014 Broadband Guidelines do not specifically lay down compatibility conditi
 
 (275)
 
-Furthermore, paragraph 4 of the 2014 Broadband Guidelines states that ‘[t]hese guidelines summarise the principles of the Authority’s policy in applying the state aid rules of the EEA Agreement to measures that support the deployment of broadband networks in general (section 2). They explain the application of these principles in the assessment of aid measures for the rapid rollout of basic broadband and very high speed, next generation access (NGA) networks (in Section 3).’ Therefore, the wording and structure of the 2014 Broadband Guidelines clearly indicate that they concern the deployment of access networks for increased end-user connectivity, and not backbone infrastructure for international connectivity. This is further supported by paragraphs 52-54 of the 2014 Broadband Guidelines which, in describing different types of networks, only mention technologies and network elements forming part of basic and NGA access networks.
+Furthermore, paragraph 4 of the 2014 Broadband Guidelines states that ‘[t]hese guidelines summarise the principles of the Authority’s policy in applying the state aid rules of the EEA Agreement to measures that support the deployment of broadband networks in general (section 2). They explain the application of these principles in the assessment of aid measures for the rapid roll-out of basic broadband and very high speed, next generation access (NGA) networks (in Section 3).’ Therefore, the wording and structure of the 2014 Broadband Guidelines clearly indicate that they concern the deployment of access networks for increased end-user connectivity, and not backbone infrastructure for international connectivity. This is further supported by paragraphs 52-54 of the 2014 Broadband Guidelines which, in describing different types of networks, only mention technologies and network elements forming part of basic and NGA access networks.
 
 (276)
 
