@@ -40,7 +40,7 @@ eingedenk ihrer Rechte und Pflichten aus den multilateralen Umweltübereinkommen
 
 in Anerkennung der Bedeutung, für die Handelstreibenden der Vertragsparteien Vorhersehbarkeit sicherzustellen;
 
-in Bekräftigung ihres Bekenntnisses zur Förderung eines inklusiven Wirt-schaftswachstums durch die Gewährleistung der Chancengleichheit für alle;
+in Bekräftigung ihres Bekenntnisses zur Förderung eines inklusiven Wirtschaftswachstums durch die Gewährleistung der Chancengleichheit für alle;
 
 in Bekräftigung ihres Bekenntnisses zur Verhinderung und Bekämpfung von Korruption im internationalen Handel und bei internationalen Investitionen sowie zur Förderung der Grundsätze von Transparenz und guter Regierungsführung;
 
