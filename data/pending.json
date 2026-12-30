@@ -1,0 +1,33 @@
+{
+ "note": "Known acts not in this record, each with the reason.",
+ "acts": [
+  {
+   "id": "LI-LGBl-2020051",
+   "reason": "Abkommen zwischen Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und dem Vereinigten Königreich Grossbritannien und Nordirland über den Austritt des Vereinigten Königreichs aus der Europäischen Union, dem EWR-Abkommen und anderen Abkommen, die zwischen dem Vereinigten Königreich und den EWR/EFTA-Staaten aufgrund der Mitgliedschaft des Vereinigten Königreichs in der Europäischen Union gelten: no day of entry into force found"
+  },
+  {
+   "id": "EFTA-KR-AGRI-IS-2005",
+   "reason": "Agreement on Agriculture between the Republic of Korea and Iceland: no day of entry into force found"
+  },
+  {
+   "id": "EFTA-KR-AGRI-NO-2005",
+   "reason": "Agreement on Agriculture between the Republic of Korea and Norway: no day of entry into force found"
+  },
+  {
+   "id": "EFTA-KR-AGRI-CH-2005",
+   "reason": "Agreement on Agriculture between the Republic of Korea and Switzerland: no day of entry into force found"
+  },
+  {
+   "id": "EFTA-KR-INV-2005",
+   "reason": "Agreement on Investment between Korea, Iceland, Liechtenstein and Switzerland: no day of entry into force found"
+  },
+  {
+   "id": "EFTA-UA-FTA-2010",
+   "reason": "no readable text in the published file"
+  },
+  {
+   "id": "EFTA-UA-FTA-2025",
+   "reason": "Free Trade Agreement between the EFTA States and Ukraine (2025 modernised agreement): no day of entry into force found"
+  }
+ ]
+}

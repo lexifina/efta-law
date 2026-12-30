@@ -1,0 +1,17 @@
+{
+ "corpus": "international/efta/acts",
+ "path": "international/efta/acts",
+ "name": "European Free Trade Association",
+ "code": "INT-EFTA",
+ "language": "en",
+ "acts": 940,
+ "publisher": "European Free Trade Association",
+ "coverage": "940 acts, 1970 to 2026: decisions of the EFTA Surveillance Authority, trade agreements of the EFTA states, the agreements that set up the EFTA institutions, and a few EFTA Council decisions",
+ "history": "in-force",
+ "history_from": "1970-03-01",
+ "record_to": "2026-12-09",
+ "checked_on": "2026-12-14",
+ "record_note": "Texts are as adopted, not consolidated. Decisions are in English; most trade agreements are the German text of the Liechtenstein Law Gazette, dated by their entry into force for Liechtenstein. The EEA Agreement is in the European Union repository.",
+ "in_force_trailer": "In-force",
+ "timezone": "Europe/Brussels"
+}
