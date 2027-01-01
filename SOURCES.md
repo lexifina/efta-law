@@ -9,7 +9,7 @@
 
 | How the text was read | Acts |
 | --- | ---: |
-| text layer of the published PDF | 720 |
+| text layer of the published PDF | 721 |
 | the published web page | 223 |
 | the publisher's XML | 2 |
 

@@ -5,14 +5,14 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 | Folder | What it holds | Acts |
 | --- | --- | ---: |
 | `surveillance-authority/` | decisions of the EFTA Surveillance Authority, by year and number | 882 |
-| `trade-agreement/` | trade agreements, by partner | 45 |
+| `trade-agreement/` | trade agreements, by partner | 46 |
 | `joint-committee-decision/` | decisions of joint committees under trade agreements | 8 |
 | `agreement/` | agreements on the EFTA institutions and with the United Kingdom | 6 |
 | `council/` | decisions of the EFTA Council | 4 |
 
 Each act is one commit, credited to the act and dated by the day it took effect. 1 of the acts have ended: a second commit marks the day after the last day in force and leaves a short note in the folder. To read an act on a day: `python tools/on.py 2020-06-17 surveillance-authority/2020/20`.
 
-Language: English (904), German (38), Spanish (3).
+Language: English (904), German (38), Spanish (3), French (1).
 
 ## Limits of this record
 
@@ -21,4 +21,4 @@ Language: English (904), German (38), Spanish (3).
 - The Agreement on the European Economic Area is in [european-union-law](https://github.com/lexifina/european-union-law), under `agreement/1994/`.
 - The 1960 EFTA Convention itself is not held yet.
 - Only a few decisions of the EFTA Council are held.
-- 2 known acts are left out, each with the reason, in `data/pending.json`.
+- 1 known acts are left out, each with the reason, in `data/pending.json`.

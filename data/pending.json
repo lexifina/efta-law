@@ -2,10 +2,6 @@
  "note": "Known acts not in this record, each with the reason.",
  "acts": [
   {
-   "id": "EFTA-UA-FTA-2010",
-   "reason": "no readable text in the published file"
-  },
-  {
    "id": "EFTA-UA-FTA-2025",
    "reason": "Free Trade Agreement between the EFTA States and Ukraine (2025 modernised agreement): not in force, according to regjeringen.no"
   }
